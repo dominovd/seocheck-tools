@@ -136,7 +136,7 @@ const FAQS = [
     a: "Yes. Enter the Shorts topic the same way you would describe a regular video. Keep in mind that Shorts discovery relies heavily on viewer behavior, captions, audio, and topic relevance, so tags are only a supporting signal.",
   },
   {
-    q: "Should I copy competitor tags?",
+    q: "Should I copy competitor tags instead of using a tag generator?",
     a: "No. Use competitor tags as research, not as a list to copy blindly. Copy only terms that accurately match your own video, and combine them with tags generated from your actual topic.",
   },
   {
@@ -256,7 +256,7 @@ export default function YouTubeTagGeneratorPage() {
               </ul>
             </div>
             <div className="rounded-xl border border-gray-200 p-6">
-              <h3 className="text-lg font-semibold text-gray-900">Get better tags with better input</h3>
+              <h3 className="text-lg font-semibold text-gray-900">Get better results from the tag generator with better input</h3>
               <dl className="mt-3 space-y-3">
                 {INPUT_PAIRS.map((p) => (
                   <div key={p.weak} className="grid grid-cols-[64px_minmax(0,1fr)] gap-x-3 gap-y-1 text-sm">
@@ -280,7 +280,7 @@ export default function YouTubeTagGeneratorPage() {
         {/* The full tag workflow */}
         <section className="border-t border-gray-100 py-14 sm:py-16">
           <h2 className="text-2xl font-bold tracking-tight text-gray-900 sm:text-3xl">
-            The full tag workflow
+            How the YouTube tag generator fits the full tag workflow
           </h2>
           <ol className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
             {WORKFLOW.map((s, i) => (
@@ -376,7 +376,7 @@ export default function YouTubeTagGeneratorPage() {
             Ready to generate YouTube tags?
           </h2>
           <p className="mt-3 text-base text-gray-600">
-            Enter your topic, keep the tags that fit your video and paste them into YouTube Studio.
+            Enter your topic in the YouTube tag generator, keep the tags that fit your video and paste them into YouTube Studio.
           </p>
           <a
             href="#tag-tool"

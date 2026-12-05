@@ -178,7 +178,7 @@ const FAQS = [
   },
   {
     q: "How do I check if a YouTube channel name is taken?",
-    a: "The tool can help you search candidate names, but you should verify availability manually. Search YouTube, try youtube.com/@name for the handle, look for similar channels, and check broader brand or trademark conflicts before committing.",
+    a: "The YouTube channel name generator gives you candidate names, but you should verify availability manually. Search YouTube, try youtube.com/@name for the handle, look for similar channels, and check broader brand or trademark conflicts before committing.",
   },
   {
     q: "Should I use my real name for my YouTube channel?",
@@ -201,7 +201,7 @@ const FAQS = [
     a: "Yes. You can change your channel name twice within a 14-day period. Changing the name removes the verification badge, and the new name may take a few days to show across YouTube. If the name won't update, delete any channel name translations first.",
   },
   {
-    q: "Are generated channel names copyrightable?",
+    q: "Are names from the channel name generator copyrightable?",
     a: "Short names and phrases are usually not protected by copyright in the same way full creative works are, but trademarks and brand conflicts can still matter. Treat generated names as ideas and check for conflicts before using one commercially.",
   },
   {
@@ -317,8 +317,8 @@ export default function YouTubeChannelNameGeneratorPage() {
           <p className="mt-5 text-base text-gray-700 leading-relaxed">
             The AI YouTube Channel Name Generator helps new creators, rebrands,
             and content teams turn a niche into practical channel name ideas.
-            It works as a YouTube name generator, YouTube channel name
-            generator, username generator, and handle brainstorming tool.
+            Use it as a YouTube name generator for the channel name, the
+            username and the @handle.
           </p>
           <p className="mt-4 text-base text-gray-700 leading-relaxed">
             Describe your channel, choose a style, optionally add your own
@@ -327,7 +327,7 @@ export default function YouTubeChannelNameGeneratorPage() {
             social profiles, and trademarks before choosing your final name.
           </p>
           <p className="mt-4 text-base text-gray-700 leading-relaxed">
-            The tool is best used early in the creator workflow, before you
+            The YouTube channel name generator is best used early in the creator workflow, before you
             design branding, publish videos, or build a content calendar
             around a name.
           </p>

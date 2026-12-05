@@ -236,14 +236,14 @@ const RELATED_TOOLS = [
 const FAQS = [
   {
     q: "Is this YouTube video idea generator free?",
-    a: "Yes. The tool is free to use with a daily fair-use limit. There is no signup, no subscription, and no credit card required.",
+    a: "Yes. The YouTube video idea generator is free to use with a daily limit of 15 generations per IP. There is no signup, no subscription, and no credit card required.",
   },
   {
     q: "How do I come up with ideas for YouTube videos?",
     a: 'Give the tool a specific audience, problem, niche, and constraint. "Cooking" will produce broad ideas. "Cheap high-protein meals for college students with no oven" will produce ideas that are much easier to film.',
   },
   {
-    q: "Does the tool generate titles or full video ideas?",
+    q: "Does the YouTube video idea generator write titles or full video ideas?",
     a: "It generates video ideas with a working direction and premise. Some ideas may include title-style phrasing, but the main goal is to help you decide what the video is about. Use the Title Generator after you choose an idea.",
   },
   {
@@ -268,7 +268,7 @@ const FAQS = [
   },
   {
     q: "Can I use generated ideas commercially?",
-    a: "Yes. You can turn generated ideas into videos for your channel. The tool does not claim ownership over what it generates.",
+    a: "Yes. You can turn generated ideas into videos for your channel. The YouTube video idea generator does not claim ownership over what it generates.",
   },
   {
     q: "Does YouTube have its own video idea generator?",
@@ -388,7 +388,7 @@ export default function YouTubeVideoIdeaGeneratorPage() {
       <section className="border-t border-gray-100 bg-gray-50/40 py-16 sm:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl font-semibold tracking-tight text-gray-900 sm:text-3xl">
-            How to get better ideas from the tool
+            How to get better ideas from the YouTube video idea generator
           </h2>
           <p className="mt-5 text-base text-gray-700 leading-relaxed">
             The quality of the input controls the quality of the output. Name the niche, the keywords viewers search, and the working title you have in mind, and the ideas come back closer to something you can film.
@@ -551,7 +551,7 @@ export default function YouTubeVideoIdeaGeneratorPage() {
       <section className="border-t border-gray-100 bg-white py-16 sm:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl font-semibold tracking-tight text-gray-900 sm:text-3xl">
-            Best use cases
+            Best use cases for YouTube video ideas
           </h2>
 
           <div className="mt-8 grid gap-4 sm:grid-cols-2">
@@ -576,10 +576,10 @@ export default function YouTubeVideoIdeaGeneratorPage() {
       <section className="border-t border-gray-100 bg-gray-50/40 py-16 sm:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl font-semibold tracking-tight text-gray-900 sm:text-3xl">
-            How the AI works
+            How the AI video idea generator works
           </h2>
           <p className="mt-5 text-base text-gray-700 leading-relaxed">
-            The tool sends your niche, audience, and selected format to an
+            The YouTube video idea generator sends your niche, audience, and selected format to an
             AI prompt designed for YouTube ideation. The output is not
             just titles. It asks for ideas with a premise: what the video
             contains, why the viewer would care, and what angle makes it

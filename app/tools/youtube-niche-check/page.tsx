@@ -229,7 +229,7 @@ const FAQS = [
   },
   {
     q: "Is this YouTube niche finder free?",
-    a: "Yes. You can run 5 niche checks per IP per day for free. Cached results refresh every 24 hours and help keep the tool available without signup or payment.",
+    a: "Yes. The YouTube niche checker is free: you can run 5 checks per IP per day. Cached results refresh every 24 hours and help keep the tool available without signup or payment.",
   },
   {
     q: "What does ENTER NOW mean?",
@@ -261,7 +261,7 @@ const FAQS = [
   },
   {
     q: "Does it work for non-English topics?",
-    a: "Yes. The tool analyzes public YouTube results for the query you enter. Autocomplete suggestions may lean US English, but the niche verdict works with topics YouTube can index.",
+    a: "Yes. The YouTube niche checker analyzes public YouTube results for the query you enter. Autocomplete suggestions may lean US English, but the niche verdict works with topics YouTube can index.",
   },
   {
     q: "How do I check a YouTube niche before starting a channel?",
@@ -365,7 +365,7 @@ export default function YouTubeNicheCheckPage() {
             <div>
               <p className="text-base font-semibold text-gray-900">Verdict</p>
               <p className="mt-1.5 text-sm text-gray-700 leading-relaxed">
-                The tool turns those signals into one clear decision label
+                The YouTube niche checker turns those signals into one clear decision label
                 and a categorical verdict from the top-20 results. It gives a
                 verdict and the raw evidence, not a 0-100 viability score.
               </p>
@@ -480,7 +480,7 @@ export default function YouTubeNicheCheckPage() {
         <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-2xl text-center">
             <h2 className="text-2xl font-semibold tracking-tight text-gray-900 sm:text-3xl">
-              Best use cases
+              Best use cases for a YouTube niche checker
             </h2>
           </div>
 
@@ -509,7 +509,7 @@ export default function YouTubeNicheCheckPage() {
       <section className="border-t border-gray-100 bg-gray-50/40 py-16 sm:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl font-semibold tracking-tight text-gray-900 sm:text-3xl">
-            How the YouTube niche research tool works
+            How the YouTube niche checker works
           </h2>
           <p className="mt-5 text-base text-gray-700 leading-relaxed">
             The tool starts with your topic, pulls related query signals,
@@ -621,10 +621,10 @@ export default function YouTubeNicheCheckPage() {
       <section className="border-t border-gray-100 bg-white py-20 sm:py-24">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl font-semibold tracking-tight text-gray-900 sm:text-4xl">
-            Ready to check a YouTube niche?
+            Ready to run the YouTube niche checker?
           </h2>
           <p className="mt-4 text-base text-gray-600 sm:text-lg leading-relaxed">
-            Type the topic and get a free verdict from the YouTube niche checker before you commit production time.
+            Type the topic and get a free verdict before you commit production time.
           </p>
           <div className="mt-10">
             <a

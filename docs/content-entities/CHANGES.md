@@ -41,7 +41,48 @@ DeepSeek (`deepseek-chat`, scripts/content-drafts.mjs, задачи в briefs.js
 
 Ниже цели (6-10 на 1000, 4-6 заголовков, 3-5 FAQ) после итерации: плотность у niche-check, outlier-finder, thumbnail-preview, channel-id-finder, embed-code-generator, chapter-generator, description-generator, tag-generator, video-idea-generator, channel-name-generator; заголовки у thumbnail-preview, tag-extractor, embed, description, tag-generator, video-idea, title-generator; FAQ у 9 страниц.
 
-Найдено вне контента страниц:
+Найдено вне контента страниц (исправлено в итерации 2):
 - lib/tools-catalog.ts, outlier-finder: description и metaDescription с «3x or more» / «3× or more».
 - lib/youtube/title-score.ts: сообщения сигналов с длинным тире, «CTR drops 20-30% on average», «High stop-word ratio (N%)» (процент против нашего порога).
 - app/tools/{analyze,optimize,publish}/page.tsx: длинное тире в meta description хабов.
+
+
+## 2026-12-05, итерация 2 (вручную)
+
+Добивка до целей keyword-rules.md на 17 страницах: около 60 замен. Заголовки секций и FAQ переформулированы с ключом, core-фразой или вариантом, «the tool» / «the generator» в ответах FAQ и шагах заменены на название тулзы. Новых секций и вопросов нет.
+
+Убран переспам, который был на страницах до прохода: перечисление вариантов ключа в одном предложении на title-generator («a YouTube title generator, AI YouTube title generator, YouTube video title generator...») и channel-name-generator. Убраны повторы ключа в соседних предложениях в CTA niche-check и video-audit.
+
+Комплаенс вне страниц:
+- lib/tools-catalog.ts, outlier-finder: «3x or more» и «3× or more» заменены на «well above the channel's median».
+- lib/youtube/title-score.ts: тексты сигналов Title Analyzer без длинного тире, без «CTR drops 20-30%», «CTR lift 15-25%», без процента стоп-слов; «Enter a title to start the analysis» вместо «start scoring». Логика сигналов не менялась.
+- app/tools/{analyze,optimize,publish,research}/page.tsx: длинное тире в meta description заменено двоеточием.
+
+Итог (scripts/content-audit.mjs, рендер без шапки и футера):
+
+| Страница | На 1000 до | На 1000 после | В первых 120 словах | H2/H3 с ключом | FAQ с ключом | Слов |
+|---|---|---|---|---|---|---|
+| niche-check | 2.6 | 6.4 | 2 | 5 of 19 | 3 of 11 | 1706 |
+| outlier-finder | 1.3 | 6.5 | 2 | 4 of 9 | 4 of 10 | 1684 |
+| competitor-analyzer | 3.1 | 8.3 | 2 | 4 of 23 | 3 of 10 | 1439 |
+| channel-audit | 5.2 | 9.7 | 3 | 5 of 24 | 3 of 13 | 1543 |
+| video-audit | 4.3 | 11.1 | 3 | 5 of 19 | 5 of 12 | 1256 |
+| thumbnail-preview | 2.4 | 7.4 | 2 | 4 of 9 | 3 of 10 | 1344 |
+| thumbnail-downloader | 2 | 7.8 | 2 | 5 of 10 | 3 of 10 | 1161 |
+| money-calculator | 1.9 | 6.7 | 2 | 4 of 15 | 4 of 12 | 1781 |
+| tag-extractor | 2.9 | 7.1 | 2 | 4 of 10 | 3 of 10 | 1405 |
+| keyword-tool | 6.2 | 8.2 | 3 | 7 of 26 | 7 of 13 | 1464 |
+| channel-id-finder | 1.8 | 6.7 | 2 | 5 of 10 | 3 of 10 | 1349 |
+| embed-code-generator | 2.2 | 7 | 2 | 4 of 12 | 4 of 12 | 1567 |
+| chapter-generator | 2.6 | 6.7 | 2 | 6 of 12 | 3 of 11 | 1338 |
+| title-generator | 8.8 | 9 | 3 | 4 of 25 | 3 of 12 | 1451 |
+| description-generator | 2.5 | 6.6 | 2 | 4 of 11 | 3 of 11 | 1510 |
+| tag-generator | 1.7 | 6.9 | 2 | 4 of 31 | 3 of 7 | 1312 |
+| hashtag-generator | 2.7 | 7.1 | 2 | 4 of 10 | 3 of 10 | 1264 |
+| video-idea-generator | 2.1 | 6.9 | 2 | 4 of 11 | 3 of 10 | 1601 |
+| title-score-checker | 3.4 | 6.6 | 2 | 4 of 9 | 3 of 10 | 1362 |
+| channel-name-generator | 6.4 | 6 | 3 | 4 of 26 | 3 of 12 | 1672 |
+
+Все 20 страниц: 6.5-11.9 точной фразы на 1000 слов, 2-3 в первых 120 словах, 4-7 заголовков, 3-7 вопросов FAQ.
+
+Не тронуто: таблица «CPM ranges by niche (USD)» на money-calculator (числа из констант страницы, официального источника нет).

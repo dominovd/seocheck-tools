@@ -172,7 +172,7 @@ const FAQS = [
     a: "Yes. You can use it as a YouTube Shorts title generator. For better results, mention that the video is a Short and describe the hook, topic, or moment the Short is built around.",
   },
   {
-    q: "What title style should I choose?",
+    q: "What title style should I choose in the title generator?",
     a: "Use Mixed if you want variety. Choose How-to for tutorials, List for numbered ideas, Comparison for versus videos, Curiosity for mystery-driven hooks, Contrarian for hot takes, and Story for personal or narrative videos.",
   },
   {
@@ -317,9 +317,7 @@ export default function YouTubeTitleGeneratorPage() {
             suggested videos, or Shorts.
           </p>
           <p className="mt-4 text-base text-gray-700 leading-relaxed">
-            You can use it as a YouTube title generator, AI YouTube title
-            generator, YouTube video title generator, or free title idea tool
-            before publishing. Enter your topic, choose a style, and generate a
+            Use it before publishing whenever you need title ideas. Enter your topic, choose a style, and generate a
             batch of titles you can compare before choosing one.
           </p>
           <p className="mt-4 text-base text-gray-700 leading-relaxed">
@@ -358,7 +356,7 @@ export default function YouTubeTitleGeneratorPage() {
       <section className="border-t border-gray-100 bg-gray-50/40 py-16 sm:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl font-semibold tracking-tight text-gray-900 sm:text-3xl text-center">
-            Frequently asked
+            YouTube title generator FAQ
           </h2>
           <dl className="mt-10 divide-y divide-gray-200 rounded-2xl border border-gray-200 bg-white">
             {FAQS.map((item) => (

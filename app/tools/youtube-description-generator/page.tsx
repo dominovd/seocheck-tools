@@ -195,7 +195,7 @@ const FAQS = [
   },
   {
     q: "Is there a YouTube description template I can copy?",
-    a: "The generator builds one for you: an opening hook, a short summary, a chapter placeholder, a call to action, a links section, and hashtags. Paste the output into YouTube Studio and edit it to match the final video.",
+    a: "The YouTube description generator builds one for you: an opening hook, a short summary, a chapter placeholder, a call to action, a links section, and hashtags. Paste the output into YouTube Studio and edit it to match the final video.",
   },
 ];
 
@@ -271,7 +271,7 @@ export default function YouTubeDescriptionGeneratorPage() {
       <section className="border-t border-gray-100 bg-white py-16 sm:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl font-semibold tracking-tight text-gray-900 sm:text-3xl">
-            What the generated description includes
+            What the YouTube description generator writes
           </h2>
           <p className="mt-5 text-base text-gray-700 leading-relaxed">
             The output is built around the parts most creators need at
@@ -384,7 +384,7 @@ export default function YouTubeDescriptionGeneratorPage() {
       <section className="border-t border-gray-100 bg-gray-50/40 py-16 sm:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl font-semibold tracking-tight text-gray-900 sm:text-3xl">
-            How to get better descriptions from the generator
+            How to get better results from the YouTube description generator
           </h2>
 
           <div className="mt-8 grid gap-4 sm:grid-cols-2">

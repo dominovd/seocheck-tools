@@ -236,7 +236,7 @@ export default function YouTubeTagExtractorPage() {
       <section className="border-t border-gray-100 bg-white py-16 sm:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl font-semibold tracking-tight text-gray-900 sm:text-3xl">
-            What this tool helps you find
+            What the YouTube tag extractor helps you find
           </h2>
           <p className="mt-5 text-base text-gray-700 leading-relaxed">
             The tool is useful when you want to answer questions like:
@@ -420,7 +420,7 @@ export default function YouTubeTagExtractorPage() {
       <section className="border-t border-gray-100 bg-white py-16 sm:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl font-semibold tracking-tight text-gray-900 sm:text-3xl">
-            How the extractor works
+            How the tag extractor works
           </h2>
 
           <ol className="mt-8 space-y-4">

@@ -107,9 +107,9 @@ export const TOOLS: Tool[] = [
     shortTitle: "Outlier Finder",
     taskLabel: "Find a channel's outlier videos",
     description:
-      "Find the videos that beat a channel's normal baseline by 3x or more, with AI notes on what changed in topic, title, and format.",
+      "Find the videos that performed well above a channel's own median, with AI notes on what changed in topic, title, and format.",
     metaDescription:
-      "Free YouTube outlier finder. Paste any channel — see which videos overperformed the channel's median by 3× or more, with AI analysis of what made them outliers vs average videos.",
+      "Free YouTube outlier finder. Paste any channel to see which videos performed well above the channel's median, with AI notes on what made them stand out.",
     category: "ai",
     stage: "research",
     Icon: TrendingUp,

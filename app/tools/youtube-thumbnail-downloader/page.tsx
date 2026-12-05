@@ -188,7 +188,7 @@ const FAQS = [
     a: "Yes. The tool supports youtu.be short links, regular watch URLs, Shorts URLs, embed URLs, live URLs, and raw video IDs.",
   },
   {
-    q: "Does this download the video too?",
+    q: "Can the YouTube thumbnail downloader save the video too?",
     a: "No. This tool only downloads thumbnail images, saved as JPG files. It does not download YouTube videos or audio.",
   },
   {

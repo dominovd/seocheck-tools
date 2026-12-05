@@ -119,7 +119,7 @@ const HOW_IT_WORKS_STEPS = [
   "The tool detects the input type.",
   "Direct UC... IDs and /channel/UC... URLs are resolved immediately.",
   "Other formats are checked against public YouTube metadata.",
-  "The tool returns the permanent channel ID and related URLs.",
+  "The YouTube channel ID finder returns the permanent channel ID and related URLs.",
 ];
 
 const RELATED_TOOLS = [
@@ -182,14 +182,14 @@ const FAQS = [
   },
   {
     q: "Is a YouTube channel ID public?",
-    a: "Yes. Channel IDs are public identifiers used by YouTube's own pages, feeds, and APIs. This tool only reads public metadata.",
+    a: "Yes. Channel IDs are public identifiers used by YouTube's own pages, feeds, and APIs. The YouTube channel ID finder only reads public metadata.",
   },
   {
-    q: "Does this work with old /c/ and /user/ URLs?",
+    q: "Does the YouTube channel ID finder work with old /c/ and /user/ URLs?",
     a: "Yes. Legacy custom URLs and username URLs are supported when YouTube still exposes enough metadata to resolve the channel.",
   },
   {
-    q: "Why is the channel not found?",
+    q: "Why can't the channel ID finder find a channel?",
     a: "Check for a typo, and make sure you pasted a handle or URL rather than a channel name. The channel may also be deleted or terminated, the video may be private or unavailable, or YouTube may not expose enough metadata for that page. Try a different public video or the channel's handle URL.",
   },
   {
@@ -436,7 +436,7 @@ export default function YouTubeChannelIdFinderPage() {
       <section className="border-t border-gray-100 bg-white py-16 sm:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl font-semibold tracking-tight text-gray-900 sm:text-3xl">
-            How to find a YouTube channel ID with this tool
+            How to find a YouTube channel ID with the YouTube channel ID finder
           </h2>
 
           <ol className="mt-8 space-y-4">

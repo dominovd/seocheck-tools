@@ -165,7 +165,7 @@ const FAQS = [
     a: "Paste a direct image URL for the thumbnail and enter the title you plan to use. The image stays in your browser and is not uploaded, so you can test a YouTube thumbnail before upload.",
   },
   {
-    q: "Does this tool generate thumbnails?",
+    q: "Does the YouTube thumbnail preview tool generate thumbnails?",
     a: "No. This tool previews and checks an existing thumbnail concept. Use your design tool or thumbnail generator first, then use this preview to test how the thumbnail and title read in YouTube-style layouts.",
   },
   {
@@ -263,7 +263,7 @@ export default function YouTubeThumbnailPreviewPage() {
       <section className="border-t border-gray-100 bg-white py-16 sm:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl font-semibold tracking-tight text-gray-900 sm:text-3xl">
-            What this tool previews
+            What the YouTube thumbnail preview shows
           </h2>
           <p className="mt-5 text-base text-gray-700 leading-relaxed">
             The tool simulates the places where your video packaging has
@@ -303,7 +303,7 @@ export default function YouTubeThumbnailPreviewPage() {
       <section className="border-t border-gray-100 bg-gray-50/40 py-16 sm:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl font-semibold tracking-tight text-gray-900 sm:text-3xl">
-            What to check before publishing
+            What to check in the thumbnail preview before publishing
           </h2>
           <p className="mt-5 text-base text-gray-700 leading-relaxed">
             Use the preview to answer five questions:
@@ -387,7 +387,7 @@ export default function YouTubeThumbnailPreviewPage() {
       <section className="border-t border-gray-100 bg-gray-50/40 py-16 sm:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl font-semibold tracking-tight text-gray-900 sm:text-3xl">
-            How to use the preview
+            How to use the YouTube thumbnail tester
           </h2>
 
           <ol className="mt-8 space-y-4">
@@ -461,7 +461,7 @@ export default function YouTubeThumbnailPreviewPage() {
       <section className="border-t border-gray-100 bg-gray-50/40 py-16 sm:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl font-semibold tracking-tight text-gray-900 sm:text-3xl text-center">
-            Frequently asked
+            YouTube thumbnail preview FAQ
           </h2>
           <dl className="mt-10 divide-y divide-gray-200 rounded-2xl border border-gray-200 bg-white">
             {FAQS.map((item) => (
@@ -545,7 +545,7 @@ export default function YouTubeThumbnailPreviewPage() {
       <section className="border-t border-gray-100 bg-gray-50/40 py-20 sm:py-24">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl font-semibold tracking-tight text-gray-900 sm:text-4xl">
-            Ready to test your packaging?
+            Ready to preview your YouTube thumbnail?
           </h2>
           <p className="mt-4 text-base text-gray-600 sm:text-lg leading-relaxed">
             Paste your thumbnail and title, then scan five real YouTube

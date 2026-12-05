@@ -126,7 +126,7 @@ function scoreLength(length: number): {
   if (length === 0) {
     return {
       delta: 0,
-      signal: { kind: "info", message: "Enter a title to start scoring." },
+      signal: { kind: "info", message: "Enter a title to start the analysis." },
     };
   }
   if (length < 30) {
@@ -134,7 +134,7 @@ function scoreLength(length: number): {
       delta: -10,
       signal: {
         kind: "warn",
-        message: `Length ${length} chars — too short. The sweet spot is 40-70 chars; below 30 you can't pack enough keyword + curiosity.`,
+        message: `${length} characters. Short: there is little room for both the topic and a reason to click.`,
       },
     };
   }
@@ -143,7 +143,7 @@ function scoreLength(length: number): {
       delta: -3,
       signal: {
         kind: "warn",
-        message: `Length ${length} chars — on the short side. Aim for 40-70 chars to fill the SERP display fully.`,
+        message: `${length} characters. On the short side: there is room to add who it is for or what they get.`,
       },
     };
   }
@@ -152,7 +152,7 @@ function scoreLength(length: number): {
       delta: 25,
       signal: {
         kind: "good",
-        message: `Length ${length} chars — in the 40-70 sweet spot. Displays fully in search and browse feeds.`,
+        message: `${length} characters. A comfortable length for most surfaces.`,
       },
     };
   }
@@ -161,7 +161,7 @@ function scoreLength(length: number): {
       delta: -15,
       signal: {
         kind: "bad",
-        message: `Length ${length} chars — YouTube will truncate with "…" in SERP and browse feeds. Cut to ≤70.`,
+        message: `${length} characters. Likely to be cut off with "…" on mobile and in the sidebar. Put the key words first.`,
       },
     };
   }
@@ -169,7 +169,7 @@ function scoreLength(length: number): {
     delta: -25,
     signal: {
       kind: "bad",
-      message: `Length ${length} chars — drastically over the SERP cutoff. Most viewers will see only the first 70 chars.`,
+      message: `${length} characters. YouTube titles allow up to 100 characters, and most surfaces show far less, so the end will be hidden.`,
     },
   };
 }
@@ -186,7 +186,7 @@ export function scoreTitle(rawTitle: string): TitleScoreResult {
       band: "weak",
       length: 0,
       signals: [
-        { kind: "info", message: "Enter a title to start scoring." },
+        { kind: "info", message: "Enter a title to start the analysis." },
       ],
       detectedAngle: "unclear",
     };
@@ -208,13 +208,13 @@ export function scoreTitle(rawTitle: string): TitleScoreResult {
     score -= 20;
     signals.push({
       kind: "bad",
-      message: `Detected ${allCapsWords.length} all-caps word${allCapsWords.length === 1 ? "" : "s"} — YouTube's spam classifier penalises shouting; CTR drops 20-30% on average.`,
+      message: `Has all-caps word${allCapsWords.length === 1 ? "" : "s"}. Capitals read as shouting; keep them for acronyms.`,
     });
   } else if (title === title.toUpperCase() && length > 4) {
     score -= 25;
     signals.push({
       kind: "bad",
-      message: "Entire title in ALL CAPS — strong spam signal to both viewers and the algorithm.",
+      message: "Entire title in all caps. It reads as shouting and as spam.",
     });
   }
 
@@ -225,13 +225,13 @@ export function scoreTitle(rawTitle: string): TitleScoreResult {
     score -= 12;
     signals.push({
       kind: "bad",
-      message: 'Multiple "!" or "?" in a row — reads as desperate. Use one or zero.',
+      message: 'Several "!" or "?" in a row. It reads as desperate: use one or none.',
     });
   } else if (exclamCount + questionCount > 2) {
     score -= 6;
     signals.push({
       kind: "warn",
-      message: "More than 2 punctuation marks — typically reads as low-effort.",
+      message: "A lot of punctuation. It tends to read as low-effort.",
     });
   }
 
@@ -240,7 +240,7 @@ export function scoreTitle(rawTitle: string): TitleScoreResult {
     score += 8;
     signals.push({
       kind: "good",
-      message: "Contains a number — listicle/specific format. CTR lift typically 15-25% vs. equivalent non-numeric.",
+      message: "Contains a number. It signals a list or a specific result.",
     });
   }
 
@@ -253,13 +253,13 @@ export function scoreTitle(rawTitle: string): TitleScoreResult {
     score += 2;
     signals.push({
       kind: "good",
-      message: `Uses 1-2 power words (${powerHits.slice(0, 3).join(", ")}) — adds curiosity without crossing into clickbait.`,
+      message: `Uses a power word or two (${powerHits.slice(0, 3).join(", ")}). Adds curiosity without crossing into clickbait.`,
     });
   } else {
     score -= 10;
     signals.push({
       kind: "bad",
-      message: `${powerHits.length} power words detected (${powerHits.slice(0, 4).join(", ")}…) — reads as clickbait. Retention drops sharply when titles oversell.`,
+      message: `Stacks power words (${powerHits.slice(0, 4).join(", ")}…). It reads as clickbait, and viewers leave when a title oversells.`,
     });
   }
 
@@ -275,17 +275,17 @@ export function scoreTitle(rawTitle: string): TitleScoreResult {
       story: "First-person story",
       review: "Review",
       contrarian: "Contrarian / hot-take",
-      unclear: "—",
+      unclear: "unclear",
     };
     signals.push({
       kind: "good",
-      message: `Clear angle detected: ${angleNames[angle]}. YouTube places the video in a specific format cluster.`,
+      message: `Clear angle: ${angleNames[angle]}. Viewers know what kind of video to expect.`,
     });
   } else if (length > 20) {
     score -= 5;
     signals.push({
       kind: "warn",
-      message: "No clear angle detected (curiosity / listicle / how-to / comparison / story). Pick one — undefined angles get flattened in browse feeds.",
+      message: "No clear angle (curiosity, list, how-to, comparison, story). Pick one so viewers know what kind of video it is.",
     });
   }
 
@@ -294,7 +294,7 @@ export function scoreTitle(rawTitle: string): TitleScoreResult {
     score += 4;
     signals.push({
       kind: "good",
-      message: "Question format — opens a loop the viewer wants to close.",
+      message: "Question format. It opens a loop the viewer wants to close.",
     });
   }
 
@@ -315,7 +315,7 @@ export function scoreTitle(rawTitle: string): TitleScoreResult {
     score += 3;
     signals.push({
       kind: "good",
-      message: "Active verb in the first 5 words — promises action, not abstraction.",
+      message: "Active verb near the start. It promises action, not abstraction.",
     });
   }
 
@@ -330,7 +330,7 @@ export function scoreTitle(rawTitle: string): TitleScoreResult {
       score -= 6;
       signals.push({
         kind: "warn",
-        message: `High stop-word ratio (${Math.round(ratio * 100)}%) — reads as generic. Cut filler words.`,
+        message: "Many filler words. It reads as generic: cut words that carry no meaning.",
       });
     }
   }
@@ -345,7 +345,7 @@ export function scoreTitle(rawTitle: string): TitleScoreResult {
     score += 3;
     signals.push({
       kind: "good",
-      message: "Specific (proper noun + number) — algorithm and viewers love specificity.",
+      message: "Specific: a name and a number. Viewers know exactly what they get.",
     });
   }
 
@@ -354,7 +354,7 @@ export function scoreTitle(rawTitle: string): TitleScoreResult {
     score -= 4;
     signals.push({
       kind: "warn",
-      message: "Very short title — usually undersells. Add specificity (who/why/which).",
+      message: "Very short title. It usually undersells: add who, why or which.",
     });
   }
 

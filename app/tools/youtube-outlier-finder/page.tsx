@@ -208,7 +208,7 @@ const FAQS = [
   },
   {
     q: "Does this outlier video finder use private YouTube analytics?",
-    a: "No. The tool only uses public YouTube data: channel, upload, title, publish date, and view-count information available through YouTube's public Data API. It cannot see private CTR, retention, revenue, or traffic-source data.",
+    a: "No. The YouTube outlier finder only uses public YouTube data: channel, upload, title, publish date, and view-count information available through YouTube's public Data API. It cannot see private CTR, retention, revenue, or traffic-source data.",
   },
   {
     q: "Why is the daily limit 5?",
@@ -277,7 +277,7 @@ export default function YouTubeOutlierFinderPage() {
             they did?
           </p>
           <p className="mt-4 text-base text-gray-700 leading-relaxed">
-            That makes the tool useful for your own channel and for
+            That makes the YouTube outlier finder useful for your own channel and for
             competitor research. On your own channel, outliers show where
             the audience already gave you permission to go deeper. On a{" "}
             <Link
@@ -297,7 +297,7 @@ export default function YouTubeOutlierFinderPage() {
       <section className="border-t border-gray-100 bg-white py-16 sm:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl font-semibold tracking-tight text-gray-900 sm:text-3xl">
-            What the Outlier Finder shows
+            What the YouTube outlier finder shows
           </h2>
           <p className="mt-5 text-base text-gray-700 leading-relaxed">
             For each channel, the outlier finder analyzes recent uploads and
@@ -331,7 +331,7 @@ export default function YouTubeOutlierFinderPage() {
       <section className="border-t border-gray-100 bg-gray-50/40 py-16 sm:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl font-semibold tracking-tight text-gray-900 sm:text-3xl">
-            When to use it
+            When to use a YouTube outlier finder
           </h2>
           <p className="mt-5 text-base text-gray-700 leading-relaxed">
             Use the outlier finder when you need evidence for what to make

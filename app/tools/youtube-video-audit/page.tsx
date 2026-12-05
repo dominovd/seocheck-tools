@@ -517,7 +517,7 @@ export default function YouTubeVideoAuditPage() {
             Ready to run a YouTube video audit?
           </h2>
           <p className="mt-4 text-base text-gray-600 sm:text-lg leading-relaxed">
-            Paste a public YouTube URL and get a free YouTube video audit in
+            Paste a public YouTube URL and get a free video audit in
             seconds.
           </p>
           <div className="mt-10">

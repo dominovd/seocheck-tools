@@ -385,7 +385,7 @@ export default function YouTubeMoneyCalculatorPage() {
             revenue unless they share it.
           </p>
           <p className="mt-4 text-base text-gray-700 leading-relaxed">
-            Use this tool for planning, benchmarking, and rough
+            Use the YouTube money calculator for planning, benchmarking, and rough
             competitor research. Do not treat public estimates as
             confirmed earnings.
           </p>

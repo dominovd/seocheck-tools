@@ -185,8 +185,8 @@ const FAQS = [
     a: "Out of the hashtags in the description, up to three considered most engaging appear by the video title. The rest still show in the description, but those three are the most visible and should be chosen carefully.",
   },
   {
-    q: "Should I use #shorts?",
-    a: "Use #shorts when the video is actually a YouTube Short. Do not add the tag to regular long-form videos just to chase Shorts traffic.",
+    q: "Which YouTube hashtags for Shorts should I use, and do I need #shorts?",
+    a: "Use the same topic hashtags you would use for a regular video, and add #shorts only when the video is actually a YouTube Short. Do not add it to regular long-form videos just to chase Shorts traffic.",
   },
   {
     q: "What is the difference between YouTube tags and hashtags?",
@@ -201,7 +201,7 @@ const FAQS = [
     a: "Use a mix. One broad hashtag can help categorize the video, but niche and long-tail hashtags are usually more useful for relevance. The top 3 should make the topic clear at a glance.",
   },
   {
-    q: "Can I use this for YouTube Shorts?",
+    q: "Can I use the hashtag generator for YouTube Shorts?",
     a: "Yes. Enter the Shorts topic and include that it is a Short if relevant. This YouTube hashtag generator can produce Shorts-friendly hashtags alongside normal topic hashtags.",
   },
 ];
@@ -467,7 +467,7 @@ export default function YouTubeHashtagGeneratorPage() {
       <section className="border-t border-gray-100 bg-white py-16 sm:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl font-semibold tracking-tight text-gray-900 sm:text-3xl">
-            How to use the generated hashtags
+            How to use hashtags from the YouTube hashtag generator
           </h2>
 
           <ol className="mt-8 space-y-4">

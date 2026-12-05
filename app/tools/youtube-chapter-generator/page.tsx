@@ -67,7 +67,7 @@ const NAVIGATION_EXAMPLES = [
 
 const HOW_IT_WORKS = [
   "Paste your chapter lines in timestamp order.",
-  "The tool parses timestamps and titles from each line.",
+  "The YouTube chapter generator parses timestamps and titles from each line.",
   "It checks YouTube's chapter rules: 0:00 start, 3+ sections, 10-second minimum, and ascending order.",
   "It flags any line that prevents chapters from rendering.",
   "Choose plain or dash-separated output.",
@@ -170,7 +170,7 @@ const FAQS = [
   },
   {
     q: "Can I generate timestamps for a YouTube video automatically?",
-    a: "This tool formats and validates timestamp lines you provide. If you need fully automatic timestamps, start from a transcript or outline, then paste the draft here to clean and validate it.",
+    a: "The YouTube chapter generator formats and validates timestamp lines you provide. If you need fully automatic timestamps, start from a transcript or outline, then paste the draft here to clean and validate it.",
   },
   {
     q: "Can I turn off automatic chapters?",
@@ -189,7 +189,7 @@ const FAQS = [
     a: "If your manual chapter block is invalid, YouTube may still show auto-generated chapters. Check the manual timestamp rules first, then review the Allow automatic chapters setting in YouTube Studio if needed. Chapters you add manually override automatic chapters.",
   },
   {
-    q: "Do you store my chapter text?",
+    q: "Does the YouTube chapter generator store my chapter text?",
     a: "No. The formatting and validation happen in your browser.",
   },
 ];

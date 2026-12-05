@@ -152,7 +152,7 @@ const RELATED_TOOLS = [
 const FAQS = [
   {
     q: "Is this YouTube embed code generator free?",
-    a: "Yes. The tool is free and does not require signup. Paste a YouTube URL, choose your options, preview the player, and copy the generated HTML.",
+    a: "Yes. The YouTube embed code generator is free and does not require signup. Paste a YouTube URL, choose your options, preview the player, and copy the generated HTML.",
   },
   {
     q: "What YouTube URLs can I paste into the embed code generator?",
@@ -172,7 +172,7 @@ const FAQS = [
   },
   {
     q: "How do I start an embedded YouTube video at a specific time?",
-    a: "The generator converts your timestamp into YouTube embed parameters. You can enter seconds, such as 90, or timestamp format, such as 1:30.",
+    a: "The YouTube embed code generator converts your timestamp into embed parameters. You can enter seconds, such as 90, or timestamp format, such as 1:30.",
   },
   {
     q: "How do I loop an embedded YouTube video?",
@@ -188,7 +188,7 @@ const FAQS = [
   },
   {
     q: "Does the embed code generator work with YouTube Shorts?",
-    a: "Yes. Paste a Shorts URL and the tool extracts the video ID for the embed code. The embed output still uses YouTube's standard iframe player.",
+    a: "Yes. Paste a Shorts URL and the YouTube embed code generator extracts the video ID. The embed output still uses YouTube's standard iframe player.",
   },
   {
     q: "Plain iframe or responsive wrapper: which should I use?",
@@ -266,7 +266,7 @@ export default function YouTubeEmbedCodeGeneratorPage() {
       <section className="border-t border-gray-100 bg-white py-16 sm:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl font-semibold tracking-tight text-gray-900 sm:text-3xl">
-            What you can customize
+            What you can customize in the YouTube embed code generator
           </h2>
 
           <div className="mt-8 grid gap-3 sm:grid-cols-2">
@@ -400,7 +400,7 @@ export default function YouTubeEmbedCodeGeneratorPage() {
       <section className="border-t border-gray-100 bg-gray-50/40 py-16 sm:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl font-semibold tracking-tight text-gray-900 sm:text-3xl">
-            How it works
+            How the YouTube embed code generator works
           </h2>
 
           <ol className="mt-8 space-y-4">
@@ -533,7 +533,7 @@ export default function YouTubeEmbedCodeGeneratorPage() {
       <section className="border-t border-gray-100 bg-gray-50/40 py-20 sm:py-24">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl font-semibold tracking-tight text-gray-900 sm:text-4xl">
-            Ready to build your YouTube embed code?
+            Ready to use the YouTube embed code generator?
           </h2>
           <p className="mt-4 text-base text-gray-600 sm:text-lg leading-relaxed">
             Paste a video URL and pick the options you need. The HTML is
