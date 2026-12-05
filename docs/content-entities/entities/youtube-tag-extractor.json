@@ -1,0 +1,100 @@
+{
+  "slug": "youtube-tag-extractor",
+  "keyword": "youtube tag extractor",
+  "keyword_note": "Candidate confirmed; 'YouTube Tag Extractor' is the H1 on most tool pages (Keywords Everywhere, Comment Picker, Geekflare, miniwebtool). 'tags extractor' appears mainly on Apify actors. Chrome extensions take 2-3 top slots, so the SERP mixes extension and web-tool intent.",
+  "variants": [
+    "free youtube tag extractor",
+    "youtube tags extractor",
+    "extract tags from youtube video",
+    "see any video's tags",
+    "youtube video tag finder",
+    "check youtube video tags"
+  ],
+  "pages_read": [
+    {
+      "url": "https://vidiq.com/youtube-tag-extractor/",
+      "h1": "Free YouTube Tag Extractor: See Any Video's Tags",
+      "h2": ["How to Extract Tags From a YouTube Video", "What video tags actually do", "FAQs"],
+      "faq": ["Is it allowed to look at another video's tags?", "Why do some videos show no tags?", "Do YouTube tags still matter?", "Should I copy a competitor's tags exactly?", "How many tags can a YouTube video have?"]
+    },
+    {
+      "url": "https://keywordseverywhere.com/tools/youtube-tag-extractor/",
+      "h1": "YouTube Tag Extractor",
+      "h2": ["How it works", "What you will see", "Frequently asked questions", "Related tools"],
+      "faq": ["How do I see the tags of a YouTube video?", "Do YouTube tags still matter for ranking?", "What is the 500-character tag limit?", "What is the difference between tags and hashtags?", "Can I see a channel's keywords too?", "How do I check the search volume of extracted tags?", "Why does a video show no tags?", "Is it free?"]
+    },
+    {
+      "url": "https://commentpicker.com/youtube-tag-extractor.php",
+      "h1": "YouTube Tag Extractor",
+      "h2": ["Extract YouTube Video tags", "How to extract tags from a YouTube video?", "What is a YouTube Tag Extractor?", "Frequently Asked Questions"],
+      "faq": ["Is YouTube Tag Extractor free to use?", "Does it support YouTube Shorts?", "How does the Tag Extractor get the tags?", "Do you have an API or extension?"]
+    },
+    {
+      "url": "https://geekflare.com/tools/youtube-tag-extractor/",
+      "h1": "YouTube Tag Extractor",
+      "h2": ["What Is a YouTube Tag Extractor?", "What This Tool Shows", "Supported URLs", "Frequently Asked Questions"],
+      "faq": ["Why are no tags returned?", "Which YouTube URLs are supported?"]
+    },
+    {
+      "url": "https://www.submagic.co/tools/youtube-tag-extractor",
+      "h1": "Extract any YouTube video's public tags",
+      "h2": ["Pull any video's tags in three steps", "What you can learn from your tags", "What you can do with the tag extractor", "Questions about extracting tags"],
+      "faq": ["Are a video's tags visible to viewers?", "Can I see which keywords a video is targeting?", "How do I check another YouTuber's tags?", "How do I copy the tags from a video?", "Can I pull tags from a whole channel at once?", "Does it work on Shorts?", "Do I need a browser extension?", "Are these the real tags the creator set?", "Is it worth copying tags from other videos?"]
+    }
+  ],
+  "entities": [
+    {"name": "Hidden tags (not shown on watch page)", "why": "Core reason the tool exists", "coverage": "3 of 5", "use": "yes", "note": "Not confirmed on an official page; phrase carefully."},
+    {"name": "Public video metadata / YouTube Data API (videos.list, snippet.tags)", "why": "Trust: data comes from the official API, nothing scraped", "coverage": "3 of 5", "use": "yes", "note": ""},
+    {"name": "Supported inputs: watch URL, youtu.be, Shorts, embed, 11-char video ID", "why": "Users ask which links work", "coverage": "3 of 5", "use": "yes", "note": ""},
+    {"name": "YouTube Shorts", "why": "Shorts carry tags too; frequent FAQ", "coverage": "3 of 5", "use": "yes", "note": ""},
+    {"name": "Videos with no tags", "why": "Common outcome; tags are optional", "coverage": "4 of 5", "use": "yes", "note": ""},
+    {"name": "500-character tag limit", "why": "Context for reading extracted sets", "coverage": "3 of 5", "use": "yes", "note": "Character counts per tag are fine; avoid framing as a pass/fail ratio."},
+    {"name": "Tags play a minimal role / misspellings", "why": "Honest framing YouTube states", "coverage": "3 of 5", "use": "yes", "note": ""},
+    {"name": "Don't copy competitor tags wholesale; skip their branded tags", "why": "Ethics and usefulness advice", "coverage": "2 of 5", "use": "yes", "note": ""},
+    {"name": "Competitor / keyword research use case", "why": "Main reason people extract tags", "coverage": "5 of 5", "use": "yes", "note": ""},
+    {"name": "Tags vs hashtags (hashtags parsed from description)", "why": "Users confuse them; some tools show both", "coverage": "2 of 5", "use": "yes", "note": ""},
+    {"name": "Copy all / per-tag copy / export CSV", "why": "Expected output UX", "coverage": "4 of 5", "use": "yes", "note": ""},
+    {"name": "Channel keywords (brandingSettings)", "why": "Adjacent hidden metadata some tools show", "coverage": "1 of 5", "use": "optional", "note": "Space-separated, 500-char field (official)."},
+    {"name": "Title, channel, thumbnail, view count shown with tags", "why": "Context fields returned alongside", "coverage": "2 of 5", "use": "optional", "note": "Show live only; no storage beyond 30 days."},
+    {"name": "Private / age-restricted / region-blocked videos", "why": "Explains failures", "coverage": "1 of 5", "use": "optional", "note": ""},
+    {"name": "Search volume of extracted tags", "why": "Next step offered by KE", "coverage": "1 of 5", "use": "optional", "note": "Link to keyword tool; no score."},
+    {"name": "Browser extension vs web tool", "why": "Extensions rank in SERP; FAQ", "coverage": "2 of 5", "use": "optional", "note": ""},
+    {"name": "Channel-wide bulk extraction / tag history", "why": "Some ask for it", "coverage": "1 of 5", "use": "no", "note": "no (compliance) for stored history; bulk optional only if live"},
+    {"name": "Tag score / SEO score of a video", "why": "Sold by extensions", "coverage": "0 of 5", "use": "no", "note": "no (compliance)"}
+  ],
+  "facts": [
+    {"fact": "snippet.tags[] has a maximum total length of 500 characters; tags with spaces count as quoted (+2), separators count.", "source": "https://developers.google.com/youtube/v3/docs/videos"},
+    {"fact": "Tags over 100 characters, single-character ASCII/Latin-1 tags and duplicates are silently dropped.", "source": "https://developers.google.com/youtube/v3/docs/videos"},
+    {"fact": "The video resource 'id' is the ID YouTube uses to uniquely identify the video.", "source": "https://developers.google.com/youtube/v3/docs/videos"},
+    {"fact": "Tags play a minimal role in discovery; they can help when content is commonly misspelled.", "source": "https://support.google.com/youtube/answer/146402?hl=en"},
+    {"fact": "Channel keywords (brandingSettings.channel.keywords) are space-separated, multi-word keywords in quotes, max 500 characters.", "source": "https://developers.google.com/youtube/v3/docs/channels"},
+    {"fact": "Shorts: square or vertical videos up to three minutes (uploaded after Oct 15, 2024).", "source": "https://support.google.com/youtube/answer/15424877?hl=en"}
+  ],
+  "unverified": [
+    {"claim": "Tags are no longer shown on the watch page, viewers can't see them", "seen_at": "https://www.submagic.co/tools/youtube-tag-extractor"},
+    {"claim": "Channel keywords are never displayed on the channel page", "seen_at": "https://keywordseverywhere.com/tools/youtube-tag-extractor/"},
+    {"claim": "Video ID is 11 characters", "seen_at": "https://www.submagic.co/tools/youtube-tag-extractor"},
+    {"claim": "Most videos have 5-8 tags", "seen_at": "https://commentpicker.com/youtube-tag-extractor.php"}
+  ],
+  "faq_common": [
+    "how to see tags on a youtube video",
+    "is it allowed to see other youtubers' tags",
+    "why does a youtube video show no tags",
+    "do youtube tags still matter",
+    "does the tag extractor work on youtube shorts",
+    "should i copy a competitor's youtube tags",
+    "what is the youtube tag character limit",
+    "difference between tags and hashtags",
+    "is the youtube tag extractor free"
+  ],
+  "blocks": [
+    "3-step how-to (5 of 5)",
+    "FAQ (5 of 5)",
+    "what the output shows list/table (3 of 5)",
+    "supported URL formats list (2 of 5)",
+    "how to find the video link mobile/desktop (1 of 5)",
+    "use cases / what you can learn cards (2 of 5)",
+    "related tools links (4 of 5)",
+    "API / programmatic note (2 of 5)"
+  ]
+}

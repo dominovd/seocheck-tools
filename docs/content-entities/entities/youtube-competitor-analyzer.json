@@ -1,0 +1,264 @@
+{
+ "slug": "youtube-competitor-analyzer",
+ "keyword": "youtube competitor analysis tool",
+ "keyword_note": "SERP is dominated by guides titled 'YouTube competitor analysis' (Shopify, Sprout, Metricool, Fanpage Karma, AgencyAnalytics listicle); vidIQ Competitors is the only tool landing page in the top results. Keep the candidate, but the page needs a how-to section to match guide intent; 'youtube competitor analysis' is the head phrasing.",
+ "variants": [
+  "youtube competitor analysis",
+  "youtube competitor analysis tools",
+  "youtube competitive analysis",
+  "analyze youtube competitors",
+  "track youtube competitors",
+  "youtube channel benchmarking"
+ ],
+ "pages_read": [
+  {
+   "url": "https://vidiq.com/features/competitors/",
+   "h1": "Track and Analyze your YouTube Competitors",
+   "h2": [
+    "Why Use vidIQ's Competitor Tools?",
+    "Why is competitor analysis crucial?",
+    "FAQs"
+   ],
+   "faq": [
+    "How do I add competitors to track?",
+    "What metrics can I compare?",
+    "How does Views Per Hour work?",
+    "Can I export competitor data?",
+    "Can I track competitors across time periods?"
+   ]
+  },
+  {
+   "url": "https://agencyanalytics.com/blog/youtube-competitor-analysis-tools",
+   "h1": "Top 4 YouTube competitor analysis tools",
+   "h2": [
+    "What is a YouTube competitor analysis tool?",
+    "Why it matters",
+    "The top tools",
+    "How to choose the right tool"
+   ],
+   "faq": []
+  },
+  {
+   "url": "https://sproutsocial.com/insights/youtube-competitor-analysis/",
+   "h1": "YouTube competitor analysis: Turn insights into strategic growth",
+   "h2": [
+    "What is YouTube competitor analysis?",
+    "Why it matters",
+    "How to conduct one (5 steps)",
+    "The metrics that matter"
+   ],
+   "faq": []
+  },
+  {
+   "url": "https://metricool.com/youtube-competitor-analysis/",
+   "h1": "How to Conduct a YouTube Competitor Analysis in 7 Steps",
+   "h2": [
+    "What it is",
+    "The 7 steps",
+    "Which metrics compare across channels (and which don't)",
+    "How to track competitors",
+    "Advanced tips"
+   ],
+   "faq": []
+  },
+  {
+   "url": "https://www.shopify.com/blog/youtube-competitor-analysis",
+   "h1": "YouTube Channel Benchmarking: Analyze Competitors",
+   "h2": [
+    "What is YouTube competitor analysis?",
+    "How to analyze a competitor's channel (6 steps)",
+    "FAQ"
+   ],
+   "faq": [
+    "How do you look at other YouTubers' analytics?",
+    "How do you check niche competition?",
+    "What tools are there for competitor research?",
+    "How do I find competitors in my niche?"
+   ]
+  }
+ ],
+ "entities": [
+  {
+   "name": "Identifying competitors (search results, same niche, similar audience)",
+   "why": "Step 1 on every guide",
+   "coverage": "5 of 5",
+   "use": "yes"
+  },
+  {
+   "name": "Top-performing videos (sorted by views)",
+   "why": "Most-cited output",
+   "coverage": "5 of 5",
+   "use": "yes",
+   "note": "Sorting raw view counts is fine"
+  },
+  {
+   "name": "Upload frequency / posting cadence",
+   "why": "Every page compares it",
+   "coverage": "5 of 5",
+   "use": "yes",
+   "note": "Show upload dates and counts in a window, no rating"
+  },
+  {
+   "name": "Titles and thumbnails (packaging)",
+   "why": "What to learn from rivals",
+   "coverage": "4 of 5",
+   "use": "yes"
+  },
+  {
+   "name": "Keywords and tags",
+   "why": "SEO angle of the analysis",
+   "coverage": "5 of 5",
+   "use": "yes",
+   "note": "Tags are public via API for public videos"
+  },
+  {
+   "name": "Video length",
+   "why": "Format pattern",
+   "coverage": "3 of 5",
+   "use": "yes"
+  },
+  {
+   "name": "Content themes and gaps",
+   "why": "Turning analysis into a plan",
+   "coverage": "4 of 5",
+   "use": "yes"
+  },
+  {
+   "name": "Subscriber count (current)",
+   "why": "Basic size context",
+   "coverage": "5 of 5",
+   "use": "yes",
+   "note": "Rounded by YouTube; may be hidden"
+  },
+  {
+   "name": "Comments and audience sentiment",
+   "why": "Qualitative signal",
+   "coverage": "3 of 5",
+   "use": "optional"
+  },
+  {
+   "name": "Private metrics you cannot see (watch time, CTR, retention, earnings)",
+   "why": "FAQ: can I see others' analytics",
+   "coverage": "3 of 5",
+   "use": "yes"
+  },
+  {
+   "name": "Shorts vs long-form mix",
+   "why": "Format comparison",
+   "coverage": "2 of 5",
+   "use": "optional"
+  },
+  {
+   "name": "Playlists, end screens, chapters, hashtags",
+   "why": "Channel optimization details",
+   "coverage": "3 of 5",
+   "use": "optional"
+  },
+  {
+   "name": "Named tools (vidIQ, TubeBuddy, Social Blade)",
+   "why": "Listicle context",
+   "coverage": "4 of 5",
+   "use": "optional",
+   "note": "Mention neutrally, no logos"
+  },
+  {
+   "name": "Average views per video",
+   "why": "Common benchmark",
+   "coverage": "4 of 5",
+   "use": "no (compliance)",
+   "note": "Derived metric from API data"
+  },
+  {
+   "name": "Engagement rate (likes+comments / views)",
+   "why": "Common benchmark",
+   "coverage": "4 of 5",
+   "use": "no (compliance)"
+  },
+  {
+   "name": "Subscriber growth trend over 30-90 days / historical tracking",
+   "why": "Core of tracking tools",
+   "coverage": "5 of 5",
+   "use": "no (compliance)",
+   "note": "Needs history beyond 30 days"
+  },
+  {
+   "name": "Views per hour",
+   "why": "vidIQ feature",
+   "coverage": "1 of 5",
+   "use": "no (compliance)"
+  },
+  {
+   "name": "Competitor scorecard / scores",
+   "why": "Agency reports",
+   "coverage": "2 of 5",
+   "use": "no (compliance)"
+  },
+  {
+   "name": "Content efficiency (share of uploads beating channel average)",
+   "why": "Metricool metric",
+   "coverage": "1 of 5",
+   "use": "no (compliance)"
+  }
+ ],
+ "facts": [
+  {
+   "fact": "Public subscriberCount is rounded down to three significant figures; channels can hide it (hiddenSubscriberCount)",
+   "source": "https://developers.google.com/youtube/v3/docs/channels"
+  },
+  {
+   "fact": "Channel videoCount counts public videos only (private and unlisted excluded)",
+   "source": "https://developers.google.com/youtube/v3/docs/channels"
+  },
+  {
+   "fact": "A view is counted in viewCount when a video starts playing, including autoplay and hover-to-play",
+   "source": "https://developers.google.com/youtube/v3/docs/videos"
+  },
+  {
+   "fact": "Tags are capped at 500 characters total; separators count, tags with spaces count +2 for quotes; tags over 100 characters, single-character tags and duplicates are dropped",
+   "source": "https://developers.google.com/youtube/v3/docs/videos"
+  },
+  {
+   "fact": "Video duration is returned as ISO 8601 (e.g. PT#M#S); definition is hd or sd; caption is true/false; madeForKids flag is exposed",
+   "source": "https://developers.google.com/youtube/v3/docs/videos"
+  },
+  {
+   "fact": "search.list order options: date, rating, relevance, title, videoCount, viewCount; publishedAfter/publishedBefore take RFC 3339 timestamps",
+   "source": "https://developers.google.com/youtube/v3/docs/search/list"
+  },
+  {
+   "fact": "Impressions CTR = how often viewers watched after a registered impression; half of channels and videos have impressions CTR between 2% and 10%",
+   "source": "https://support.google.com/youtube/answer/7628154"
+  }
+ ],
+ "unverified": [
+  {
+   "claim": "About 6 in 10 views come from the Shorts feed (Metricool 2026 study)",
+   "seen_at": "https://metricool.com/youtube-competitor-analysis/"
+  },
+  {
+   "claim": "YouTube gets 70 billion views a day",
+   "seen_at": "https://sproutsocial.com/insights/youtube-competitor-analysis/"
+  },
+  {
+   "claim": "About 500 hours of video are uploaded every minute",
+   "seen_at": "https://agencyanalytics.com/blog/youtube-competitor-analysis-tools"
+  }
+ ],
+ "faq_common": [
+  "How do I find my YouTube competitors?",
+  "Can I see another YouTuber's analytics?",
+  "What metrics should I compare with competitors?",
+  "How do I check competition in my niche?",
+  "What are the best YouTube competitor analysis tools?",
+  "How often should I analyze competitors?",
+  "Can I export competitor data?"
+ ],
+ "blocks": [
+  "step-by-step guide (4 of 5)",
+  "metrics list (5 of 5)",
+  "tool list / comparison (3 of 5)",
+  "FAQ (2 of 5)",
+  "worked example of a competitor (2 of 5)",
+  "template / report presentation tips (2 of 5)"
+ ]
+}

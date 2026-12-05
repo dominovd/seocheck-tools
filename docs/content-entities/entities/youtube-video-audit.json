@@ -1,0 +1,317 @@
+{
+ "slug": "youtube-video-audit",
+ "keyword": "youtube video audit",
+ "keyword_note": "SERP for 'youtube video audit' is mostly channel-audit guides (Brandwatch, vidIQ, Sprout); only wildandfreetools and vidio.ai are video-level tools. 'youtube video seo checker' has a cleaner tool SERP (Keywords Everywhere, CollabPals, vidIQ, VideoDubber). Keep the candidate but use 'youtube video seo checker' as the main secondary in H2/meta.",
+ "variants": [
+  "youtube video seo checker",
+  "youtube seo checker",
+  "audit a youtube video",
+  "youtube video analyzer",
+  "youtube video seo analyzer",
+  "check youtube video seo"
+ ],
+ "pages_read": [
+  {
+   "url": "https://wildandfreetools.com/youtube-tools/youtube-video-audit/",
+   "h1": "YouTube Video Audit",
+   "h2": [
+    "What does a YouTube video audit check?",
+    "What's a good like rate?",
+    "Can I audit someone else's video?",
+    "Why does tag count matter?"
+   ],
+   "faq": [
+    "What does a video audit check?",
+    "What's a good like rate?",
+    "Can I audit someone else's video?",
+    "Why does tag count matter?"
+   ]
+  },
+  {
+   "url": "https://www.vidio.ai/en-AU/tools/youtube-video-audit",
+   "h1": "Audit any YouTube video in seconds",
+   "h2": [
+    "Run a video audit in three steps",
+    "A complete audit of a single video",
+    "Turn your audit into action",
+    "FAQ"
+   ],
+   "faq": [
+    "Is it free?",
+    "Can I analyze any channel or video?",
+    "What do the scores mean?",
+    "How do I follow a channel over time?"
+   ]
+  },
+  {
+   "url": "https://keywordseverywhere.com/tools/youtube-video-seo-checker/",
+   "h1": "YouTube Video SEO Checker",
+   "h2": [
+    "How it works",
+    "What the statuses mean",
+    "FAQ"
+   ],
+   "faq": [
+    "What does the checker check?",
+    "How is the score calculated?",
+    "Does YouTube SEO still matter when the algorithm drives views?",
+    "Why does it flag a video with no chapters?",
+    "Does it work on other people's videos?"
+   ]
+  },
+  {
+   "url": "https://www.collabpals.com/tools/youtube-video-seo-checker",
+   "h1": "YouTube Video SEO Checker",
+   "h2": [
+    "How YouTube Search Rankings Work",
+    "How to Write SEO-Optimized Titles",
+    "Writing Descriptions That Rank",
+    "Tag Strategy",
+    "Mobile SEO: first characters matter",
+    "FAQ"
+   ],
+   "faq": [
+    "Can I check SEO before publishing?",
+    "What makes a good title?",
+    "How long should my description be?",
+    "How many tags should I use?",
+    "Does SEO matter with watch-time ranking?"
+   ]
+  },
+  {
+   "url": "https://videodubber.ai/tools/youtube/video-seo-score-checker/",
+   "h1": "YouTube Video SEO Score Checker",
+   "h2": [
+    "How It Works",
+    "Key Features",
+    "Who Can Benefit",
+    "FAQ"
+   ],
+   "faq": [
+    "Is it free?",
+    "What factors do you analyze?",
+    "Do you access my YouTube account?",
+    "Can I check unlisted videos?"
+   ]
+  }
+ ],
+ "entities": [
+  {
+   "name": "Title length and limit",
+   "why": "Universal check",
+   "coverage": "4 of 5",
+   "use": "yes",
+   "note": "Official limit 100 characters"
+  },
+  {
+   "name": "Keyword placement in title and description opening",
+   "why": "SEO core",
+   "coverage": "2 of 5",
+   "use": "yes"
+  },
+  {
+   "name": "Description length and first lines",
+   "why": "Universal check",
+   "coverage": "4 of 5",
+   "use": "yes"
+  },
+  {
+   "name": "Tags and the 500-character budget",
+   "why": "Universal check",
+   "coverage": "4 of 5",
+   "use": "yes"
+  },
+  {
+   "name": "Hashtags (3 shown, over 60 ignored)",
+   "why": "Often misstated by competitors",
+   "coverage": "3 of 5",
+   "use": "yes"
+  },
+  {
+   "name": "Chapters / timestamps",
+   "why": "Flagged by checkers",
+   "coverage": "2 of 5",
+   "use": "yes"
+  },
+  {
+   "name": "Captions available",
+   "why": "Accessibility and search",
+   "coverage": "3 of 5",
+   "use": "yes"
+  },
+  {
+   "name": "Custom thumbnail",
+   "why": "Click appeal",
+   "coverage": "3 of 5",
+   "use": "yes"
+  },
+  {
+   "name": "Category",
+   "why": "Metadata check",
+   "coverage": "2 of 5",
+   "use": "yes"
+  },
+  {
+   "name": "Made for kids flag",
+   "why": "Affects features like comments",
+   "coverage": "2 of 5",
+   "use": "optional"
+  },
+  {
+   "name": "HD definition",
+   "why": "Quality flag in API",
+   "coverage": "1 of 5",
+   "use": "optional"
+  },
+  {
+   "name": "Video duration",
+   "why": "Context",
+   "coverage": "2 of 5",
+   "use": "optional"
+  },
+  {
+   "name": "Default language, embeddable",
+   "why": "Settings checks",
+   "coverage": "1 of 5",
+   "use": "optional"
+  },
+  {
+   "name": "Auditing other people's videos",
+   "why": "Common FAQ",
+   "coverage": "3 of 5",
+   "use": "yes"
+  },
+  {
+   "name": "Checking metadata before publishing",
+   "why": "Pre-publish use case",
+   "coverage": "1 of 5",
+   "use": "optional"
+  },
+  {
+   "name": "Dislikes are private",
+   "why": "Answers like-ratio questions",
+   "coverage": "0 of 5",
+   "use": "optional"
+  },
+  {
+   "name": "SEO score / health score 0-100",
+   "why": "Headline of all five tools",
+   "coverage": "5 of 5",
+   "use": "no (compliance)"
+  },
+  {
+   "name": "Pass / Warn / Fail statuses per check",
+   "why": "Keywords Everywhere grading",
+   "coverage": "1 of 5",
+   "use": "no (compliance)",
+   "note": "Use neutral observations"
+  },
+  {
+   "name": "Like rate / engagement rate vs average",
+   "why": "Wildandfreetools, vidio",
+   "coverage": "3 of 5",
+   "use": "no (compliance)"
+  },
+  {
+   "name": "Benchmark vs channel's typical video",
+   "why": "vidio.ai",
+   "coverage": "1 of 5",
+   "use": "no (compliance)"
+  },
+  {
+   "name": "Predicted view increase",
+   "why": "VideoDubber",
+   "coverage": "1 of 5",
+   "use": "no",
+   "note": "Unsupported claim"
+  },
+  {
+   "name": "Score history / tracking over time",
+   "why": "CollabPals, vidio",
+   "coverage": "2 of 5",
+   "use": "no (compliance)"
+  }
+ ],
+ "facts": [
+  {
+   "fact": "Video title limit: 100 characters; < and > not allowed",
+   "source": "https://support.google.com/youtube/answer/57404"
+  },
+  {
+   "fact": "Video description limit: 5,000 characters",
+   "source": "https://support.google.com/youtube/answer/57404"
+  },
+  {
+   "fact": "Tags are capped at 500 characters total; separators count, tags with spaces count +2 for quotes; tags over 100 characters, single-character tags and duplicates are dropped",
+   "source": "https://developers.google.com/youtube/v3/docs/videos"
+  },
+  {
+   "fact": "Up to 3 hashtags show by the video title; with more than 60 hashtags YouTube ignores all of them",
+   "source": "https://support.google.com/youtube/answer/6390658"
+  },
+  {
+   "fact": "Chapters: first timestamp 00:00, at least 3 timestamps in ascending order, each chapter at least 10 seconds",
+   "source": "https://support.google.com/youtube/answer/9884579"
+  },
+  {
+   "fact": "Custom thumbnails: 3840x2160 recommended for videos (2160x3840 Shorts), min width 640 px, 16:9, JPG/PNG, up to 50 MB on desktop; requires a verified account",
+   "source": "https://support.google.com/youtube/answer/72431"
+  },
+  {
+   "fact": "End screens need a video of 25 seconds or longer",
+   "source": "https://support.google.com/youtube/answer/57404"
+  },
+  {
+   "fact": "Video duration is returned as ISO 8601 (e.g. PT#M#S); definition is hd or sd; caption is true/false; madeForKids flag is exposed",
+   "source": "https://developers.google.com/youtube/v3/docs/videos"
+  },
+  {
+   "fact": "status.embeddable defaults to true on upload",
+   "source": "https://developers.google.com/youtube/v3/docs/videos"
+  },
+  {
+   "fact": "dislikeCount has been private since December 13, 2021; only the video owner can see it",
+   "source": "https://developers.google.com/youtube/v3/docs/videos"
+  },
+  {
+   "fact": "A view is counted in viewCount when a video starts playing, including autoplay and hover-to-play",
+   "source": "https://developers.google.com/youtube/v3/docs/videos"
+  }
+ ],
+ "unverified": [
+  {
+   "claim": "Only the first 45 title characters show in mobile search; first 150 description characters appear in search",
+   "seen_at": "https://www.collabpals.com/tools/youtube-video-seo-checker"
+  },
+  {
+   "claim": "More than 15 hashtags is a fail (conflicts with the official 60-hashtag rule)",
+   "seen_at": "https://keywordseverywhere.com/tools/youtube-video-seo-checker/"
+  },
+  {
+   "claim": "Average like rate about 4-5% of views; tag sweet spot 10-25",
+   "seen_at": "https://wildandfreetools.com/youtube-tools/youtube-video-audit/"
+  },
+  {
+   "claim": "Video IDs are 11 characters",
+   "seen_at": "https://www.vidio.ai/en-AU/tools/youtube-video-audit"
+  }
+ ],
+ "faq_common": [
+  "What does a YouTube video audit check?",
+  "Can I audit someone else's YouTube video?",
+  "How many tags should a YouTube video have?",
+  "How long should a YouTube title and description be?",
+  "Why add chapters to a YouTube video?",
+  "Does YouTube SEO still matter?",
+  "Is the video SEO checker free?",
+  "Can I check a video before publishing?"
+ ],
+ "blocks": [
+  "FAQ (5 of 5)",
+  "how-it-works steps (4 of 5)",
+  "list of checks (4 of 5)",
+  "score explanation (4 of 5)",
+  "title/description/tag writing tips (1 of 5)",
+  "related tools (3 of 5)"
+ ]
+}

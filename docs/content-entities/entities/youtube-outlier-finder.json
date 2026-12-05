@@ -1,0 +1,273 @@
+{
+ "slug": "youtube-outlier-finder",
+ "keyword": "youtube outlier finder",
+ "keyword_note": "Exact phrase is the dominant H1 wording (faceless.so, touhfa.art, Apify actors, OutlierKit). Keep it.",
+ "variants": [
+  "youtube outlier videos",
+  "find outlier videos on youtube",
+  "outlier video finder",
+  "youtube outliers",
+  "viral video finder",
+  "videos that beat their channel"
+ ],
+ "pages_read": [
+  {
+   "url": "https://support.vidiq.com/en/articles/9660010-uncover-top-performers-outliers",
+   "h1": "Outliers",
+   "h2": [
+    "What are Outliers?",
+    "How to Get Started",
+    "Selecting a topic or keyword",
+    "Filters",
+    "Video Details",
+    "FAQ"
+   ],
+   "faq": [
+    "Why do I see irrelevant videos?",
+    "What are the color brackets?",
+    "How can a video with fewer views have a higher outlier score?"
+   ]
+  },
+  {
+   "url": "https://outlierkit.com/resources/outlier-finder-tool/",
+   "h1": "Find Videos That Went Unexpectedly Viral",
+   "h2": [
+    "How Outlier Finder Surfaces Breakout Videos",
+    "Comparison with other research tools",
+    "Plans",
+    "FAQ"
+   ],
+   "faq": [
+    "What is an outlier video on YouTube?",
+    "Why are outlier videos important?",
+    "Why look at small channel outliers?",
+    "How do I find outliers in my niche?",
+    "Outlier vs trending video?",
+    "How do I turn outlier insights into ideas?"
+   ]
+  },
+  {
+   "url": "https://faceless.so/tools/youtube-outlier-finder",
+   "h1": "YouTube Outlier Finder",
+   "h2": [
+    "What is a YouTube outlier, actually?",
+    "Why do most outlier scores get the number wrong?",
+    "FAQ"
+   ],
+   "faq": [
+    "How is the outlier score calculated?",
+    "Why median rather than average?",
+    "How are videos from the last few days handled?",
+    "Channel mode vs topic mode?",
+    "What multiple is worth attention?",
+    "Does it need an API key or login?"
+   ]
+  },
+  {
+   "url": "https://touhfa.art/blog/seo/youtube-outlier-finder-guide/",
+   "h1": "YouTube Outlier Finder: Discover Viral Videos Before They Trend",
+   "h2": [
+    "What Is a YouTube Outlier Finder?",
+    "Why Outlier Videos Matter",
+    "How Is the Outlier Score Calculated?",
+    "How to Find Outlier Videos (3 Steps)",
+    "Outlier Finder vs Other Tools",
+    "Tips to Turn an Outlier Into Your Own Video",
+    "FAQ"
+   ],
+   "faq": [
+    "Is it free?",
+    "Can I search by keyword instead of a channel?",
+    "Does it work for Shorts?",
+    "How far back does the search go?",
+    "What is a good outlier score?"
+   ]
+  },
+  {
+   "url": "https://apify.com/zaiq/youtube-outlier-finder",
+   "h1": "YouTube Outlier Finder: Videos That Beat Their Channel",
+   "h2": [
+    "What you get",
+    "How to use it",
+    "Input",
+    "Output",
+    "Tips",
+    "Limits",
+    "FAQ"
+   ],
+   "faq": [
+    "What is an outlier score?",
+    "Do I need a YouTube API key?",
+    "Why does a small channel rank above a big one?",
+    "Does it work for Shorts?"
+   ]
+  }
+ ],
+ "entities": [
+  {
+   "name": "Outlier video (definition)",
+   "why": "A video that performs far above its own channel's usual level; every page defines it",
+   "coverage": "5 of 5",
+   "use": "yes",
+   "note": "Define in words; let users compare raw view counts themselves"
+  },
+  {
+   "name": "Channel baseline: median vs average views",
+   "why": "Pages explain why median beats average",
+   "coverage": "5 of 5",
+   "use": "optional",
+   "note": "OK to explain the concept in copy; do not display a computed baseline"
+  },
+  {
+   "name": "Outlier score / multiplier (10x, 100x)",
+   "why": "Headline number of every competitor",
+   "coverage": "5 of 5",
+   "use": "no (compliance)",
+   "note": "Ratio derived from API data; barred by Developer Policies III.E.4.h"
+  },
+  {
+   "name": "Score tiers / color brackets (viral, outlier, above average)",
+   "why": "Labels on top of the multiplier",
+   "coverage": "3 of 5",
+   "use": "no (compliance)"
+  },
+  {
+   "name": "Minimum score filter (3x+, 5x+, 10x+)",
+   "why": "Common filter",
+   "coverage": "4 of 5",
+   "use": "no (compliance)"
+  },
+  {
+   "name": "Views per hour / views per day",
+   "why": "Velocity metric on several tools",
+   "coverage": "3 of 5",
+   "use": "no (compliance)",
+   "note": "Derived metric"
+  },
+  {
+   "name": "Publish date and video age",
+   "why": "Fresh uploads need context; several exclude very new videos",
+   "coverage": "5 of 5",
+   "use": "yes",
+   "note": "Show raw date"
+  },
+  {
+   "name": "Time range filter (last month, 3/6/12 months, all time)",
+   "why": "Standard control",
+   "coverage": "5 of 5",
+   "use": "yes"
+  },
+  {
+   "name": "Channel mode vs keyword/topic mode",
+   "why": "Two ways to search: one channel or a topic",
+   "coverage": "5 of 5",
+   "use": "yes"
+  },
+  {
+   "name": "Shorts vs long-form separated",
+   "why": "Shorts views skew comparisons",
+   "coverage": "4 of 5",
+   "use": "yes"
+  },
+  {
+   "name": "Input formats: @handle, channel URL, channel ID",
+   "why": "How users start",
+   "coverage": "3 of 5",
+   "use": "yes"
+  },
+  {
+   "name": "Small-channel outliers / channel size",
+   "why": "Shows newcomers can win; subscriber filter",
+   "coverage": "2 of 5",
+   "use": "optional",
+   "note": "subscriberCount is rounded by YouTube"
+  },
+  {
+   "name": "Outlier vs trending videos",
+   "why": "Common FAQ distinction",
+   "coverage": "2 of 5",
+   "use": "optional"
+  },
+  {
+   "name": "Turning outliers into ideas (title, thumbnail, format, hook patterns)",
+   "why": "The payoff users want",
+   "coverage": "3 of 5",
+   "use": "yes"
+  },
+  {
+   "name": "YouTube Data API / no API key needed",
+   "why": "Trust and setup FAQ",
+   "coverage": "3 of 5",
+   "use": "yes"
+  },
+  {
+   "name": "CSV export",
+   "why": "Workflow feature",
+   "coverage": "1 of 5",
+   "use": "optional",
+   "note": "Export must not keep statistics beyond 30 days"
+  },
+  {
+   "name": "Engagement metric in results",
+   "why": "vidIQ shows an engagement figure",
+   "coverage": "1 of 5",
+   "use": "no (compliance)"
+  }
+ ],
+ "facts": [
+  {
+   "fact": "A view is counted in viewCount when a video starts playing, including autoplay and hover-to-play",
+   "source": "https://developers.google.com/youtube/v3/docs/videos"
+  },
+  {
+   "fact": "Public subscriberCount is rounded down to three significant figures; channels can hide it (hiddenSubscriberCount)",
+   "source": "https://developers.google.com/youtube/v3/docs/channels"
+  },
+  {
+   "fact": "Channel videoCount counts public videos only (private and unlisted excluded)",
+   "source": "https://developers.google.com/youtube/v3/docs/channels"
+  },
+  {
+   "fact": "search.list order options: date, rating, relevance, title, videoCount, viewCount; publishedAfter/publishedBefore take RFC 3339 timestamps",
+   "source": "https://developers.google.com/youtube/v3/docs/search/list"
+  },
+  {
+   "fact": "Each channel has an uploads playlist (contentDetails.relatedPlaylists.uploads) listing its uploaded videos",
+   "source": "https://developers.google.com/youtube/v3/docs/channels"
+  },
+  {
+   "fact": "dislikeCount has been private since December 13, 2021; only the video owner can see it",
+   "source": "https://developers.google.com/youtube/v3/docs/videos"
+  }
+ ],
+ "unverified": [
+  {
+   "claim": "The public channel feed exposes only the 15 most recent uploads",
+   "seen_at": "https://faceless.so/tools/youtube-outlier-finder"
+  },
+  {
+   "claim": "Uploads-list view counts are rounded (e.g. 120K) while search shows exact views",
+   "seen_at": "https://apify.com/zaiq/youtube-outlier-finder"
+  }
+ ],
+ "faq_common": [
+  "What is an outlier video on YouTube?",
+  "How do you find outlier videos on YouTube?",
+  "Why use the median instead of the average?",
+  "Does it work for YouTube Shorts?",
+  "Can I search by keyword instead of a channel?",
+  "How far back does the search go?",
+  "Why does a small channel show up above a big one?",
+  "Is the outlier finder free and does it need an API key?",
+  "How do I turn an outlier into my own video idea?"
+ ],
+ "blocks": [
+  "FAQ (5 of 5)",
+  "calculation explanation (median vs average) (4 of 5)",
+  "how-to steps (3 of 5)",
+  "worked example with numbers (3 of 5)",
+  "comparison with other research tools (2 of 5)",
+  "tips to reuse outlier patterns (2 of 5)",
+  "input/output spec (1 of 5)"
+ ]
+}

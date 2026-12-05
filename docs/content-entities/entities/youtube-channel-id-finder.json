@@ -1,0 +1,60 @@
+{
+  "slug": "youtube-channel-id-finder",
+  "keyword": "youtube channel id finder",
+  "keyword_note": "Keep candidate: tool H1s read 'YouTube Channel ID Finder' (3 of 4). The SERP top spots are YouTube Help 'Find your YouTube user & channel IDs' (support.google.com/youtube/answer/3250431), so 'find youtube channel id' / 'how to find youtube channel id' is a strong informational variant. Chrome extensions also rank. Only 4 tool pages read; the StreamWeasels result had a malformed URL.",
+  "variants": ["find youtube channel id", "how to find youtube channel id", "youtube channel id lookup", "youtube id finder", "youtube handle to channel id", "youtube user id and channel id"],
+  "pages_read": [
+    {"url": "https://commentpicker.com/youtube-channel-id.php", "h1": "YouTube Channel ID Finder", "h2": ["Find YouTube Channel ID", "How to find a YouTube channel ID?", "What is YouTube Channel ID Finder?", "FAQ"], "faq": ["Is it free?", "What is a YouTube Channel ID?", "Can I get a channel ID from a username, handle or custom URL?", "Do you show realtime subscriber or view count?", "Why is it showing the wrong channel?", "Which channel info can you get?"]},
+    {"url": "https://www.modash.io/youtube-id-finder", "h1": "YouTube channel ID finder", "h2": ["Example result for a handle", "What can you do with a YouTube channel ID?", "Get IDs at scale", "Get creator data via API", "FAQ"], "faq": ["How do I find my YouTube channel ID?", "Can I search YouTube by ID?", "Difference between a channel ID and a handle?", "Can I find a channel ID from a video link?", "Why doesn't my /c/ or /user/ link work?", "Can I look up channel IDs in bulk?"]},
+    {"url": "https://www.tunepocket.com/youtube-channel-id-finder/", "h1": "YouTube Channel ID Finder", "h2": ["What is a channel ID / handle / channel name? (H3)", "Why you may need the channel ID (H3)", "How to find a channel's handle (H3)", "Can I see my channel ID in YouTube Studio? (H3)", "Troubleshooting 'Channel Not Found' errors"], "faq": ["Why was my channel not found?", "What can I do?"]},
+    {"url": "https://finsweet.com/components/youtube-feed/how-to-find-youtube-channel-id", "h1": "How to find a Youtube Channel ID", "h2": ["Step-by-step guide", "Find your own channel ID (H3)", "Find the channel ID of a channel you don't own (H3)", "Test your API key in the app (H3)"], "faq": []}
+  ],
+  "entities": [
+    {"name": "Channel ID (starts with UC)", "why": "The output; permanent unique identifier", "coverage": "4 of 4", "use": "yes", "note": "UC prefix shown in examples 4 of 4, stated as rule 1 of 4; not stated on an official page, so phrase as 'usually starts with UC' or show an official example"},
+    {"name": "Handle (@name)", "why": "Main input today; differs from ID", "coverage": "4 of 4", "use": "yes", "note": "Official rules: 3-30 chars, not case-sensitive, one per channel"},
+    {"name": "Channel ID vs handle vs channel name", "why": "Top confusion; handles can change, ID cannot", "coverage": "3 of 4", "use": "yes", "note": ""},
+    {"name": "Channel URL types: /channel/UC..., /@handle, legacy /c/ custom URL, legacy /user/ username", "why": "Inputs users paste", "coverage": "3 of 4", "use": "yes", "note": "Official: new custom URLs can no longer be set up"},
+    {"name": "Find channel ID from a video URL", "why": "Fallback input", "coverage": "3 of 4", "use": "yes", "note": ""},
+    {"name": "User ID (separate from channel ID)", "why": "Shown next to channel ID in Advanced settings", "coverage": "2 of 4", "use": "yes", "note": "Official help covers both"},
+    {"name": "Settings > Advanced settings (own channel)", "why": "Official manual method", "coverage": "3 of 4", "use": "yes", "note": "Must be signed in as primary owner"},
+    {"name": "YouTube Studio (manage name and handle)", "why": "Where creators edit handle", "coverage": "2 of 4", "use": "optional", "note": ""},
+    {"name": "YouTube Data API (channels.list forHandle / forUsername / id)", "why": "How the lookup works; developer audience", "coverage": "3 of 4", "use": "optional", "note": "forHandle accepts with or without @"},
+    {"name": "Use cases: API integrations, embeds/feeds, analytics tools, Content ID or ad targeting, contacting support", "why": "Why users need the ID", "coverage": "3 of 4", "use": "yes", "note": ""},
+    {"name": "Channel not found troubleshooting (typo, name vs handle, deleted/terminated channel)", "why": "Common failure", "coverage": "2 of 4", "use": "yes", "note": ""},
+    {"name": "Copy button / ID to channel URL conversion", "why": "UX", "coverage": "3 of 4", "use": "yes", "note": ""},
+    {"name": "Bulk lookup", "why": "Agency use", "coverage": "1 of 4", "use": "optional", "note": ""},
+    {"name": "Channel stats in result (subscribers, views, video count, start date)", "why": "Competitors add stats", "coverage": "2 of 4", "use": "optional", "note": "Raw public counts only, no grades, no stored history beyond 30 days"},
+    {"name": "Uploads playlist ID (UU...)", "why": "Developer detail", "coverage": "0 of 4", "use": "optional", "note": "Unverified, skip unless sourced"},
+    {"name": "RSS feed by channel ID", "why": "Developer detail", "coverage": "0 of 4", "use": "no", "note": "No official source found"},
+    {"name": "Page source / view-source method", "why": "Manual hack", "coverage": "0 of 4", "use": "no", "note": ""},
+    {"name": "Free, no signup, daily limits", "why": "Commentpicker limits free use to 2 per day", "coverage": "2 of 4", "use": "yes", "note": "Differentiator if ours is unlimited"},
+    {"name": "Realtime subscriber count", "why": "Commentpicker FAQ", "coverage": "1 of 4", "use": "no", "note": "Off-topic"}
+  ],
+  "facts": [
+    {"fact": "To find your own channel ID and user ID: sign in, click your profile picture, Settings, then Advanced settings; you must be signed in as the channel's primary owner", "source": "https://support.google.com/youtube/answer/3250431?hl=en"},
+    {"fact": "Channel URL types: channel URL youtube.com/channel/<ID> uses the unique channel ID at the end of the URL; handle URL youtube.com/@handle; legacy custom URL youtube.com/c/...; legacy username URL youtube.com/user/...", "source": "https://support.google.com/youtube/answer/6180214?hl=en"},
+    {"fact": "New custom URLs can no longer be set up or changed; existing custom URLs keep working; usernames are no longer required but the /user/ URL still works", "source": "https://support.google.com/youtube/answer/6180214?hl=en"},
+    {"fact": "Handles start with @, are 3-30 characters (1-10 for Han/Hangul, 2-20 for Ethiopic/Hiragana/Katakana), use letters or numbers from 75 supported languages plus underscores, hyphens, periods and Latin middle dots (not at start or end), are not case-sensitive, and each channel has one handle", "source": "https://support.google.com/youtube/answer/11585688?hl=en"},
+    {"fact": "A handle automatically becomes the channel's new YouTube URL; YouTube may change, reclaim or remove a handle; sale and transfer of handles is not allowed", "source": "https://support.google.com/youtube/answer/11585688?hl=en"},
+    {"fact": "channels.list requires exactly one filter: forHandle, forUsername, id, managedByMe or mine; id accepts up to 50 comma-separated IDs; forHandle may optionally begin with @", "source": "https://developers.google.com/youtube/v3/docs/channels/list"},
+    {"fact": "Official example channel ID URL: youtube.com/channel/UCUZHFZ9jIKrLroW8LcyJEQQ", "source": "https://support.google.com/youtube/answer/6180214?hl=en"}
+  ],
+  "unverified": [
+    {"claim": "Channel IDs always start with UC and are 24 characters", "seen_at": "https://www.tunepocket.com/youtube-channel-id-finder/"},
+    {"claim": "A channel ID cannot be changed", "seen_at": "https://commentpicker.com/youtube-channel-id.php"},
+    {"claim": "YouTube has no official handle endpoint, so handle lookups can return the wrong channel (contradicted: channels.list now has forHandle)", "seen_at": "https://commentpicker.com/youtube-channel-id.php"},
+    {"claim": "Direct link youtube.com/account_advanced shows Channel ID and User ID", "seen_at": "https://www.tunepocket.com/youtube-channel-id-finder/"},
+    {"claim": "Creators once needed 100 subscribers to set a username", "seen_at": "https://www.tunepocket.com/youtube-channel-id-finder/"}
+  ],
+  "faq_common": [
+    "How do I find my YouTube channel ID?",
+    "How do I find the channel ID of someone else's channel?",
+    "What is the difference between a channel ID and a handle?",
+    "Can I get a channel ID from a handle, username or custom URL?",
+    "Can I find a channel ID from a video link?",
+    "Why doesn't my /c/ or /user/ link work?",
+    "Why is the channel not found?",
+    "Can I look up channel IDs in bulk?"
+  ],
+  "blocks": ["lookup input with result card (4 of 4)", "manual steps for own channel via Advanced settings (3 of 4)", "FAQ (2 of 4)", "definitions of ID / handle / name (2 of 4)", "use cases section (2 of 4)", "troubleshooting list (1 of 4)", "API request example (1 of 4)", "app vs browser steps (1 of 4)"]
+}

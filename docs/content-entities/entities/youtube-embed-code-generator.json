@@ -1,0 +1,85 @@
+{
+  "slug": "youtube-embed-code-generator",
+  "keyword": "youtube embed code generator",
+  "keyword_note": "Candidate confirmed: Elfsight, Keywords Everywhere and embed.tube all use exactly 'YouTube Embed Code Generator' as H1. TunePocket uses 'YouTube Embedder' and Elfsight's FAQ uses 'YouTube embedder'. Only 4 tool pages read; the 5th organic result (MiniTool) is a 'best generators' listicle, skipped.",
+  "variants": [
+    "youtube embedder",
+    "embed youtube video",
+    "youtube iframe generator",
+    "responsive youtube embed",
+    "how to embed a youtube video on a website",
+    "youtube embed code"
+  ],
+  "pages_read": [
+    {"url": "https://elfsight.com/tools/youtube-embed-code-generator/", "h1": "YouTube Embed Code Generator", "h2": ["YouTube's Share > Embed vs. this generator", "How to use the YouTube Embed Code generator", "YouTube embed parameters", "Embedded YouTube video not working? Common fixes", "Why autoplay doesn't work", "Frequently asked questions"], "faq": ["How do I get the embed code for a YouTube video?", "How do I make a YouTube embed responsive?", "Why doesn't autoplay work?", "How do I loop a YouTube video?", "Can I embed a whole YouTube channel?"]},
+    {"url": "https://keywordseverywhere.com/tools/youtube-embed-code-generator/", "h1": "YouTube Embed Code Generator", "h2": ["How it works", "What the options mean", "Frequently asked questions"], "faq": ["How do I embed a YouTube video on my website?", "How do I make a YouTube embed responsive?", "Why will my embedded video not autoplay?", "What is youtube-nocookie.com?", "How do I start an embedded video at a specific time?", "Can I remove the YouTube logo or related videos from an embed?", "Does embedding a video slow my page down?"]},
+    {"url": "https://embed.tube/embed-code-generator/youtube/", "h1": "YouTube Embed Code Generator", "h2": ["How to embed YouTube content using this tool?", "Supported YouTube embed generator options", "Supported YouTube URLs"], "faq": []},
+    {"url": "https://www.tunepocket.com/youtube-embedder/", "h1": "YouTube Embedder", "h2": ["How to get the embedded code from YouTube?", "How to use the easy YouTube video embedder tool?", "Why Autoplay isn't working?"], "faq": ["What is a YouTube embed code?", "Why won't my video start at the selected time?", "Can I embed Shorts using this tool?", "Why does my video not appear after embedding?", "Can I customize the video size?"]}
+  ],
+  "entities": [
+    {"name": "iframe embed code", "why": "The output itself", "coverage": "4 of 4", "use": "yes", "note": "Official sample attrs: width, height, src, frameborder, allow, allowfullscreen"},
+    {"name": "supported URL formats / video ID (watch, youtu.be, shorts)", "why": "Users paste any link; tool must extract the ID", "coverage": "3 of 4", "use": "yes", "note": ""},
+    {"name": "native Share > Embed method", "why": "Baseline users compare against", "coverage": "2 of 4", "use": "yes", "note": ""},
+    {"name": "autoplay (needs mute)", "why": "Top FAQ: why autoplay does not work", "coverage": "4 of 4", "use": "yes", "note": "Browser policy: muted autoplay always allowed"},
+    {"name": "autoplayed embeds do not count views", "why": "Creators care; official fact nobody mentions", "coverage": "0 of 4", "use": "yes", "note": "Differentiator"},
+    {"name": "mute", "why": "Option paired with autoplay", "coverage": "4 of 4", "use": "yes", "note": ""},
+    {"name": "loop (loop=1 plus playlist=VIDEO_ID)", "why": "Common FAQ; non-obvious trick", "coverage": "4 of 4", "use": "yes", "note": ""},
+    {"name": "start and end time (seconds)", "why": "Core option", "coverage": "4 of 4", "use": "yes", "note": "Start may land up to about 2 s early (keyframe)"},
+    {"name": "controls=0 (hide controls)", "why": "Core option", "coverage": "4 of 4", "use": "yes", "note": ""},
+    {"name": "rel=0 behavior since 2018", "why": "Users expect it to hide related videos; it now limits them to the same channel", "coverage": "4 of 4", "use": "yes", "note": ""},
+    {"name": "privacy-enhanced mode (youtube-nocookie.com)", "why": "GDPR-minded site owners ask", "coverage": "3 of 4", "use": "yes", "note": ""},
+    {"name": "responsive embed / 16:9 aspect ratio", "why": "Top FAQ", "coverage": "4 of 4", "use": "yes", "note": "CSS aspect-ratio or 56.25% padding wrapper"},
+    {"name": "captions (cc_load_policy, cc_lang_pref)", "why": "Accessibility option", "coverage": "3 of 4", "use": "yes", "note": ""},
+    {"name": "playlist embed (listType, list)", "why": "Second most common embed type", "coverage": "2 of 4", "use": "yes", "note": ""},
+    {"name": "lazy loading (loading=\"lazy\") / page speed", "why": "Performance question", "coverage": "2 of 4", "use": "yes", "note": ""},
+    {"name": "Shorts embeds (vertical 9:16)", "why": "Shorts URLs are pasted often", "coverage": "3 of 4", "use": "optional", "note": "Vertical ratio advice is unverified"},
+    {"name": "modestbranding deprecated / removing YouTube logo", "why": "FAQ: can I remove the logo", "coverage": "2 of 4", "use": "yes", "note": "Answer: no; branding is decided by YouTube. Do not offer brand hiding"},
+    {"name": "embedding disabled by owner (Allow embedding)", "why": "Reason an embed shows an error", "coverage": "2 of 4", "use": "yes", "note": ""},
+    {"name": "Error 153 / missing HTTP Referer", "why": "Current troubleshooting item", "coverage": "1 of 4", "use": "yes", "note": ""},
+    {"name": "age-restricted videos redirect to YouTube", "why": "Troubleshooting", "coverage": "1 of 4", "use": "optional", "note": ""},
+    {"name": "minimum player size 200x200, recommended 480x270", "why": "Sizing guidance", "coverage": "1 of 4", "use": "optional", "note": ""},
+    {"name": "other parameters (playsinline, fs, hl, color, disablekb, iv_load_policy, enablejsapi, origin)", "why": "Advanced options table", "coverage": "2 of 4", "use": "optional", "note": ""},
+    {"name": "platform guides (WordPress, Shopify, etc.)", "why": "Where to paste the code", "coverage": "2 of 4", "use": "optional", "note": ""},
+    {"name": "whole-channel / gallery widget", "why": "Elfsight upsell", "coverage": "1 of 4", "use": "no", "note": "Not our product"}
+  ],
+  "facts": [
+    {"fact": "Embed code is found on a computer via Share > Embed under the video or playlist.", "source": "https://support.google.com/youtube/answer/171780?hl=en"},
+    {"fact": "Embed URL formats: https://www.youtube.com/embed/VIDEO_ID; playlist: https://www.youtube.com/embed?listType=playlist&list=PLAYLIST_ID.", "source": "https://developers.google.com/youtube/player_parameters"},
+    {"fact": "Privacy-enhanced mode uses the domain https://www.youtube-nocookie.com instead of https://www.youtube.com.", "source": "https://support.google.com/youtube/answer/171780?hl=en"},
+    {"fact": "Autoplayed embedded videos do not increment the view count.", "source": "https://support.google.com/youtube/answer/171780?hl=en"},
+    {"fact": "In Chrome, muted autoplay is always allowed; autoplay with sound needs prior user interaction or engagement, and a page can delegate it to an iframe with allow=\"autoplay\".", "source": "https://developer.chrome.com/blog/autoplay"},
+    {"fact": "start and end take whole seconds; start may seek to a keyframe up to about 2 seconds earlier.", "source": "https://developers.google.com/youtube/player_parameters"},
+    {"fact": "To loop a single video set loop=1 and playlist=VIDEO_ID.", "source": "https://developers.google.com/youtube/player_parameters"},
+    {"fact": "Since 25 Sept 2018 related videos cannot be disabled; rel=0 limits them to the same channel.", "source": "https://developers.google.com/youtube/player_parameters"},
+    {"fact": "modestbranding has no effect since 15 Aug 2023; showinfo was removed in 2018.", "source": "https://developers.google.com/youtube/player_parameters"},
+    {"fact": "controls=0 hides controls; cc_load_policy=1 shows captions; cc_lang_pref sets caption language (ISO 639-1); color accepts red or white; fs=0 hides fullscreen; playsinline=1 plays inline on iOS.", "source": "https://developers.google.com/youtube/player_parameters"},
+    {"fact": "Embedded player must be at least 200x200 px; at least 480x270 px recommended for 16:9.", "source": "https://developers.google.com/youtube/player_parameters"},
+    {"fact": "Owners can turn off embedding in YouTube Studio (Details > Show more > Allow embedding); age-restricted videos redirect viewers to YouTube.", "source": "https://support.google.com/youtube/answer/171780?hl=en"},
+    {"fact": "Embedders must send an HTTP Referer; without it viewers see error 153.", "source": "https://support.google.com/youtube/answer/171780?hl=en"}
+  ],
+  "unverified": [
+    {"claim": "Shorts should be embedded with a 9:16 vertical box", "seen_at": "https://keywordseverywhere.com/tools/youtube-embed-code-generator/"},
+    {"claim": "A player that loads immediately adds several hundred KB of script", "seen_at": "https://keywordseverywhere.com/tools/youtube-embed-code-generator/"},
+    {"claim": "youtube-nocookie avoids advertising cookies for visitors who don't press play", "seen_at": "https://keywordseverywhere.com/tools/youtube-embed-code-generator/"}
+  ],
+  "faq_common": [
+    "How do I embed a YouTube video on my website?",
+    "How do I make a YouTube embed responsive?",
+    "Why doesn't my embedded video autoplay?",
+    "How do I loop an embedded YouTube video?",
+    "How do I start an embed at a specific time?",
+    "What is youtube-nocookie.com / privacy-enhanced mode?",
+    "Can I hide related videos or the YouTube logo?",
+    "Why is my embedded video not showing?",
+    "Can I embed YouTube Shorts?",
+    "Does embedding slow down my page?"
+  ],
+  "blocks": [
+    "how-to steps (4 of 4)",
+    "options / parameters reference list or table (4 of 4)",
+    "FAQ section (3 of 4)",
+    "troubleshooting list (autoplay, not showing) (3 of 4)",
+    "supported URL formats list (2 of 4)",
+    "Share > Embed vs generator comparison table (1 of 4)"
+  ]
+}

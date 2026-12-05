@@ -1,0 +1,79 @@
+{
+  "slug": "youtube-description-generator",
+  "keyword": "youtube description generator",
+  "keyword_note": "Candidate confirmed: vidIQ, Descript, QuillBot, Canva and most of the SERP use 'YouTube description generator' in H1/title. Hootsuite and Ahrefs use 'YouTube video description generator' (exact H1). 'YouTube channel description generator' is a separate intent (channel About text, 1,000-char limit) and should not be targeted on this page.",
+  "variants": [
+    "youtube video description generator",
+    "AI youtube description generator",
+    "free youtube description generator",
+    "youtube description template",
+    "how to write a youtube description",
+    "SEO youtube description"
+  ],
+  "pages_read": [
+    {"url": "https://vidiq.com/ai-description-generator/", "h1": "Free AI YouTube Description Generator", "h2": ["What makes a good YouTube description", "YouTube description templates by video type", "FAQs", "Guides for this tool"], "faq": ["How do I write SEO-optimized YouTube video descriptions?", "Can I use the description generator for Shorts and long-form videos?", "What are some common mistakes to avoid in YouTube video descriptions?", "How do I add chapters to a YouTube description?", "Where should hashtags go in a YouTube description?", "Is there a YouTube description template I can copy?", "Is the YouTube description generator really free to use?"]},
+    {"url": "https://www.hootsuite.com/en-gb/social-media-tools/youtube-video-description-generator", "h1": "Boost views with this free YouTube video description generator", "h2": ["What is a YouTube video description?", "What can I use this YouTube Description Generator for?", "How to use this YouTube Video Description Generator", "Tips for writing a great YouTube video description"], "faq": []},
+    {"url": "https://www.canva.com/features/youtube-description-generator/", "h1": "Drive views fast with the best YouTube description generator", "h2": ["Better YouTube descriptions for better search results", "On-brand descriptions that reflect your voice", "How to create a YouTube description", "Frequently asked questions"], "faq": ["What does the generator do", "What does a good description include", "How long can a description be", "Do descriptions affect views"]},
+    {"url": "https://descript.com/features/youtube-description-generator", "h1": "YouTube description generator", "h2": ["How To Generate YouTube descriptions for more views", "Ready-to-publish YouTube descriptions fast", "Beyond a YouTube description generator", "Questions? We have answers"], "faq": ["Will the YouTube description include timestamps to key moments?", "Can these YouTube descriptions help me with YouTube SEO?", "What if I don't like the AI-generated YouTube description?", "What are the best AI prompts for making YouTube videos?"]},
+    {"url": "https://quillbot.com/ai-writing-tools/ai-youtube-description-generator", "h1": "Free AI YouTube Description Generator", "h2": ["How QuillBot's AI YouTube description generator works?", "Why use an AI YouTube description generator?", "How to get the best results from QuillBot's AI YouTube description generator?", "AI YouTube description generator FAQs"], "faq": ["(questions not extractable; answers cover: what it is, why descriptions matter, what to put in the prompt, keywords and hashtags, editing output, common mistakes)"]}
+  ],
+  "entities": [
+    {"name": "keywords (1-2 main words shared with the title)", "why": "Core SEO purpose of a description; YouTube itself advises matching title and description words", "coverage": "5 of 5", "use": "yes", "note": "Official tip: pick 1-2 main words, use in both title and description"},
+    {"name": "Show more / more cutoff (first few lines)", "why": "Only the first lines show before expansion, so the hook and main keyword go there", "coverage": "2 of 5", "use": "yes", "note": "Do not state a character count (150/157) as fact; unverified"},
+    {"name": "5,000-character description limit", "why": "Hard platform limit users ask about", "coverage": "1 of 5", "use": "yes", "note": "Verified on help center and Data API docs"},
+    {"name": "hashtags (placement, 3 shown above title, 60 cap)", "why": "Most pages tell users to add hashtags; official rules are concrete", "coverage": "4 of 5", "use": "yes", "note": "No spaces inside a hashtag; irrelevant hashtags can lead to removal"},
+    {"name": "timestamps / video chapters", "why": "Descriptions are where chapters live", "coverage": "4 of 5", "use": "yes", "note": "Link to our chapter generator; state 00:00, 3 timestamps, 10 s rules"},
+    {"name": "links (playlists, related videos, channel profile links)", "why": "Every page recommends linking; official tips name playlists and profile links", "coverage": "5 of 5", "use": "yes", "note": ""},
+    {"name": "call to action (subscribe, comment, link click)", "why": "Standard section of a generated description", "coverage": "5 of 5", "use": "yes", "note": ""},
+    {"name": "YouTube SEO / search discoverability", "why": "Main promised benefit", "coverage": "5 of 5", "use": "yes", "note": "Avoid promising rankings or views"},
+    {"name": "YouTube Shorts descriptions", "why": "Users ask whether the tool works for Shorts", "coverage": "3 of 5", "use": "yes", "note": ""},
+    {"name": "templates / examples by video type (tutorial, review, vlog, gaming, podcast)", "why": "vidIQ's strongest block; QuillBot shows a sample", "coverage": "2 of 5", "use": "yes", "note": "Good for an examples block"},
+    {"name": "tone / brand voice / language choice", "why": "Input options on several tools", "coverage": "3 of 5", "use": "optional", "note": ""},
+    {"name": "mobile vs desktop preview", "why": "Cutoff differs; official tip says check search, watch page and mobile", "coverage": "1 of 5", "use": "optional", "note": ""},
+    {"name": "description formatting (bold, italic, strikethrough, bullets)", "why": "Official feature few competitors mention, easy differentiator", "coverage": "0 of 5", "use": "optional", "note": "Bullets start with *, + or - and a space"},
+    {"name": "default description (upload defaults) in YouTube Studio", "why": "Saves repeating channel boilerplate", "coverage": "0 of 5", "use": "optional", "note": "From official tips page"},
+    {"name": "credits for collaborators", "why": "Official tip, rarely covered", "coverage": "0 of 5", "use": "optional", "note": ""},
+    {"name": "YouTube Analytics search terms / Research tab", "why": "Official way to find keywords to add", "coverage": "0 of 5", "use": "optional", "note": "Mention as a manual step, no data display"},
+    {"name": "transcript-based generation", "why": "Descript generates from the video itself", "coverage": "1 of 5", "use": "optional", "note": "Only if our tool accepts a transcript"},
+    {"name": "unique description per video / no keyword stuffing", "why": "Official tip; tag-like lists in descriptions are against policy", "coverage": "1 of 5", "use": "yes", "note": ""},
+    {"name": "description SEO score / grading", "why": "vidIQ scores descriptions for SEO, clarity, engagement", "coverage": "1 of 5", "use": "no", "note": "no (compliance)"}
+  ],
+  "facts": [
+    {"fact": "Video descriptions can be up to 5,000 characters.", "source": "https://support.google.com/youtube/answer/12948449?hl=en"},
+    {"fact": "Description (and title) may not contain the characters < and >.", "source": "https://developers.google.com/youtube/v3/docs/videos"},
+    {"fact": "Only the first part of the description shows before 'Show more' (desktop) or 'more' (mobile); put key information in the first few lines.", "source": "https://support.google.com/youtube/answer/12948449?hl=en"},
+    {"fact": "YouTube suggests choosing 1-2 main words that describe the video and using them in both title and description; each video should have a unique description.", "source": "https://support.google.com/youtube/answer/12948449?hl=en"},
+    {"fact": "Descriptions support bold, italic and strikethrough; a line starting with *, + or - plus a space becomes a bullet.", "source": "https://support.google.com/youtube/answer/12948449?hl=en"},
+    {"fact": "Up to three hashtags from the description, the ones considered most engaging, appear by the video title.", "source": "https://support.google.com/youtube/answer/6390658?hl=en"},
+    {"fact": "If a video has more than 60 hashtags, YouTube ignores all hashtags on it.", "source": "https://support.google.com/youtube/answer/6390658?hl=en"},
+    {"fact": "Hashtags contain no spaces; unrelated or misleading hashtags may lead to removal of the video.", "source": "https://support.google.com/youtube/answer/6390658?hl=en"},
+    {"fact": "Chapters from description timestamps need a first timestamp of 00:00, at least three timestamps in ascending order, and chapters of at least 10 seconds.", "source": "https://support.google.com/youtube/answer/9884579?hl=en"}
+  ],
+  "unverified": [
+    {"claim": "Roughly the first 150 characters are visible before the cutoff; keyword should be in the first 25 words", "seen_at": "https://vidiq.com/ai-description-generator/"},
+    {"claim": "The first 200 words of a description show up in search results", "seen_at": "https://www.hootsuite.com/en-gb/social-media-tools/youtube-video-description-generator"},
+    {"claim": "Recommended length 1,500 to 2,000 characters; 5,000 chars is about 800 words", "seen_at": "https://www.canva.com/features/youtube-description-generator/"},
+    {"claim": "Aim for 200+ words; under 50 words is a common mistake", "seen_at": "https://vidiq.com/ai-description-generator/"},
+    {"claim": "Mobile users watch twice as many videos as desktop users", "seen_at": "https://www.hootsuite.com/en-gb/social-media-tools/youtube-video-description-generator"}
+  ],
+  "faq_common": [
+    "Is the YouTube description generator free?",
+    "How long can a YouTube description be?",
+    "How do I write an SEO-friendly YouTube description?",
+    "Where should hashtags go in a YouTube description?",
+    "How do I add timestamps or chapters to a description?",
+    "Does it work for YouTube Shorts?",
+    "Can I edit the generated description?",
+    "Is there a YouTube description template I can copy?",
+    "Do descriptions affect views or rankings?"
+  ],
+  "blocks": [
+    "how-to steps (4 of 5)",
+    "FAQ section (4 of 5)",
+    "tips / best practices list (4 of 5)",
+    "use cases by video type (2 of 5)",
+    "copyable templates or sample description (2 of 5)",
+    "related tools links (5 of 5)",
+    "testimonials (3 of 5)"
+  ]
+}

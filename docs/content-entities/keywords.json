@@ -1,0 +1,22 @@
+{
+  "youtube-niche-check": { "keyword": "youtube niche checker", "core": "niche checker" },
+  "youtube-outlier-finder": { "keyword": "youtube outlier finder", "core": "outlier finder" },
+  "youtube-competitor-analyzer": { "keyword": "youtube competitor analysis", "core": "competitor analysis" },
+  "youtube-channel-audit": { "keyword": "youtube channel audit", "core": "channel audit" },
+  "youtube-video-audit": { "keyword": "youtube video audit", "core": "video audit" },
+  "youtube-thumbnail-preview": { "keyword": "youtube thumbnail preview", "core": "thumbnail preview" },
+  "youtube-thumbnail-downloader": { "keyword": "youtube thumbnail downloader", "core": "thumbnail downloader" },
+  "youtube-money-calculator": { "keyword": "youtube money calculator", "core": "money calculator" },
+  "youtube-tag-extractor": { "keyword": "youtube tag extractor", "core": "tag extractor" },
+  "youtube-keyword-tool": { "keyword": "youtube keyword tool", "core": "keyword tool" },
+  "youtube-channel-id-finder": { "keyword": "youtube channel id finder", "core": "channel id finder" },
+  "youtube-embed-code-generator": { "keyword": "youtube embed code generator", "core": "embed code generator" },
+  "youtube-chapter-generator": { "keyword": "youtube chapter generator", "core": "chapter generator" },
+  "youtube-title-generator": { "keyword": "youtube title generator", "core": "title generator" },
+  "youtube-description-generator": { "keyword": "youtube description generator", "core": "description generator" },
+  "youtube-tag-generator": { "keyword": "youtube tag generator", "core": "tag generator" },
+  "youtube-hashtag-generator": { "keyword": "youtube hashtag generator", "core": "hashtag generator" },
+  "youtube-video-idea-generator": { "keyword": "youtube video idea generator", "core": "video idea generator" },
+  "youtube-title-score-checker": { "keyword": "youtube title analyzer", "core": "title analyzer" },
+  "youtube-channel-name-generator": { "keyword": "youtube channel name generator", "core": "channel name generator" }
+}

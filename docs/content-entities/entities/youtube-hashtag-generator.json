@@ -1,0 +1,100 @@
+{
+  "slug": "youtube-hashtag-generator",
+  "keyword": "youtube hashtag generator",
+  "keyword_note": "Candidate confirmed; exact phrase is the H1/title on nearly every result (vidIQ, Buffer, Keywords Everywhere, SocialBee, Opus, Linktree). SERP is crowded with social-media-suite tool pages, few guides.",
+  "variants": [
+    "free youtube hashtag generator",
+    "ai youtube hashtag generator",
+    "generate youtube hashtags",
+    "youtube hashtags for shorts",
+    "hashtags for youtube videos",
+    "youtube hashtag and tag generator"
+  ],
+  "pages_read": [
+    {
+      "url": "https://vidiq.com/youtube-hashtag-generator/",
+      "h1": "Generate YouTube Hashtags That Fit Your Video",
+      "h2": ["How the hashtag generator works", "YouTube Hashtag Generator FAQs", "Guides for this tool"],
+      "faq": ["What is a YouTube hashtag generator?", "How many hashtags should I use on YouTube?", "Can I generate hashtags from a YouTube URL?", "Does the generator work for YouTube Shorts?", "Is the YouTube hashtag generator free?", "Where should I add hashtags on YouTube?"]
+    },
+    {
+      "url": "https://buffer.com/free-tools/youtube-hashtag-generator",
+      "h1": "Try our AI-powered YouTube hashtag generator",
+      "h2": ["Why use Buffer's YouTube Hashtag Generator?", "Features", "FAQs"],
+      "faq": ["Do hashtags still matter on YouTube?", "How many hashtags should I use on YouTube?", "Are these hashtags based on real YouTube trends?", "Is this tool really free?", "Can I use this for business or branded channels?"]
+    },
+    {
+      "url": "https://keywordseverywhere.com/tools/youtube-hashtag-generator/",
+      "h1": "YouTube Hashtag Generator",
+      "h2": ["How it works", "What you will see", "Frequently asked questions", "Related tools"],
+      "faq": ["How many hashtags should I use on YouTube?", "Where do hashtags go on a YouTube video?", "Do hashtags actually get views on YouTube?", "Do I still need #Shorts on a Short?", "What is the difference between hashtags and tags?", "Can hashtags contain spaces or punctuation?", "Should I use trending hashtags on my video?", "Is it free?"]
+    },
+    {
+      "url": "https://socialbee.com/free-tools/youtube-hashtag-generator",
+      "h1": "Free YouTube hashtag generator: Get instant hashtags and tags for videos",
+      "h2": ["Why use a free YouTube hashtag generator?", "How the YouTube hashtag generator works", "How many hashtags should you use on YouTube?", "Tips to improve your YouTube hashtag strategy", "Frequently asked questions"],
+      "faq": ["What are some common YouTube tagging mistakes?", "Can too many hashtags hurt my YouTube video?", "Should I put hashtags in YouTube Shorts?", "What is the difference between hashtags and tags on YouTube?", "Can irrelevant tags hurt my YouTube video?"]
+    },
+    {
+      "url": "https://descript.com/features/youtube-hashtag-generator",
+      "h1": "Generate YouTube Hashtag",
+      "h2": ["Three Simple Steps to Generate YouTube Hashtags", "Generate Effective YouTube Hashtags Instantly", "More than a YouTube Hashtag Generator", "Questions? We have answers"],
+      "faq": ["What types of hashtags does the generator create?", "Can I customize the generated hashtags?"]
+    }
+  ],
+  "entities": [
+    {"name": "Hashtags shown by the video title (up to three)", "why": "The main visible payoff of hashtags; drives ordering advice", "coverage": "2 of 5", "use": "yes", "note": "Official wording: the three considered most engaging, not strictly the first three."},
+    {"name": "Hashtag limit / over-tagging", "why": "Most-asked FAQ; going over the limit voids all hashtags", "coverage": "3 of 5", "use": "yes", "note": "Competitors say 15; official page says 60. Use 60 (see facts)."},
+    {"name": "Recommended count (3-5)", "why": "Every page gives a small practical range", "coverage": "4 of 5", "use": "yes", "note": "Advice, not a rule."},
+    {"name": "Description vs title placement", "why": "Where to put hashtags", "coverage": "4 of 5", "use": "yes", "note": ""},
+    {"name": "Hashtag results page", "why": "Clicking a hashtag opens a page of videos using it; explains why relevance matters", "coverage": "2 of 5", "use": "yes", "note": ""},
+    {"name": "No spaces; join words (#TwoWords / CamelCase)", "why": "Formatting rule users get wrong", "coverage": "1 of 5", "use": "yes", "note": "Official."},
+    {"name": "Tags vs hashtags", "why": "Frequent confusion; tags are a hidden field", "coverage": "4 of 5", "use": "yes", "note": "Cross-link tag generator."},
+    {"name": "YouTube Shorts", "why": "Big share of hashtag searches; format toggle on top tools", "coverage": "4 of 5", "use": "yes", "note": "Shorts are up to 3 min, square or vertical (official)."},
+    {"name": "#Shorts hashtag myth", "why": "FAQ whether #Shorts is required", "coverage": "1 of 5", "use": "optional", "note": "Official Shorts page classifies by length and aspect ratio, says nothing about a hashtag."},
+    {"name": "Broad vs niche/long-tail hashtags", "why": "Structure of a good set", "coverage": "4 of 5", "use": "yes", "note": ""},
+    {"name": "Misleading / irrelevant hashtags", "why": "Official policy: can lead to removal", "coverage": "3 of 5", "use": "yes", "note": ""},
+    {"name": "Trending hashtags", "why": "Users want trending tags; must stay relevant", "coverage": "4 of 5", "use": "optional", "note": "Do not claim real-time trend data unless we have it."},
+    {"name": "Generate from a video URL", "why": "vidIQ accepts a public URL", "coverage": "1 of 5", "use": "optional", "note": ""},
+    {"name": "Copy / click-to-copy", "why": "Expected output UX", "coverage": "4 of 5", "use": "yes", "note": ""},
+    {"name": "AI-generated, review before use", "why": "Disclaimer seen on several pages", "coverage": "3 of 5", "use": "optional", "note": ""},
+    {"name": "Hashtag popularity/score", "why": "Some tools rank hashtags", "coverage": "0 of 5", "use": "no", "note": "no (compliance) if derived from YouTube data"}
+  ],
+  "facts": [
+    {"fact": "Out of the hashtags in the description, up to three considered most engaging appear by the video title; all still show in the description.", "source": "https://support.google.com/youtube/answer/6390658?hl=en"},
+    {"fact": "If a video or playlist has more than 60 hashtags, YouTube ignores each hashtag on that content.", "source": "https://support.google.com/youtube/answer/6390658?hl=en"},
+    {"fact": "Hashtags don't contain spaces; join words (e.g. #TwoWords).", "source": "https://support.google.com/youtube/answer/6390658?hl=en"},
+    {"fact": "Too many hashtags, misleading/unrelated hashtags, or plain descriptive tags in the description can lead to removal from uploads or search.", "source": "https://support.google.com/youtube/answer/6390658?hl=en"},
+    {"fact": "Hashtags in the title or description link to a results page of other content using that hashtag.", "source": "https://support.google.com/youtube/answer/6390658?hl=en"},
+    {"fact": "To add a hashtag, type # in the title or description; YouTube suggests hashtags as you type.", "source": "https://support.google.com/youtube/answer/6390658?hl=en"},
+    {"fact": "Videos uploaded after Oct 15, 2024 with a square or vertical aspect ratio up to three minutes long are categorized as Shorts.", "source": "https://support.google.com/youtube/answer/15424877?hl=en"},
+    {"fact": "Tags play a minimal role in discovery (hashtags and tags are different fields).", "source": "https://support.google.com/youtube/answer/146402?hl=en"}
+  ],
+  "unverified": [
+    {"claim": "YouTube allows up to 15 hashtags; more than 15 and all are ignored", "seen_at": "https://keywordseverywhere.com/tools/youtube-hashtag-generator/"},
+    {"claim": "Same 15-hashtag limit", "seen_at": "https://buffer.com/free-tools/youtube-hashtag-generator"},
+    {"claim": "#Shorts tag has not been required for years", "seen_at": "https://keywordseverywhere.com/tools/youtube-hashtag-generator/"},
+    {"claim": "Hashtags are case-insensitive", "seen_at": "https://keywordseverywhere.com/tools/youtube-hashtag-generator/"},
+    {"claim": "Put 0-1 hashtag in title, 2-3 in description", "seen_at": "https://socialbee.com/free-tools/youtube-hashtag-generator"}
+  ],
+  "faq_common": [
+    "how many hashtags should i use on youtube",
+    "where do hashtags go on youtube",
+    "do hashtags help youtube views",
+    "do i need #shorts on youtube shorts",
+    "difference between tags and hashtags on youtube",
+    "can too many hashtags hurt a youtube video",
+    "should i use trending hashtags on youtube",
+    "is the youtube hashtag generator free"
+  ],
+  "blocks": [
+    "3-step how-to (5 of 5)",
+    "FAQ (5 of 5)",
+    "feature / benefit cards (4 of 5)",
+    "best-practice tips list (3 of 5)",
+    "placement guidance title vs description (2 of 5)",
+    "good vs bad hashtag examples (1 of 5)",
+    "related tools links (4 of 5)",
+    "AI accuracy disclaimer (3 of 5)"
+  ]
+}

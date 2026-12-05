@@ -1,0 +1,64 @@
+{
+  "slug": "youtube-thumbnail-downloader",
+  "keyword": "youtube thumbnail downloader",
+  "keyword_note": "Dominant phrasing confirmed: every tool page read uses 'YouTube Thumbnail Downloader' as H1 (vidIQ adds 'Free'). Keep candidate. Note: competitors universally call 1280x720 the maximum, but the Data API now documents fhd/qhd/uhd keys (up to 3840x2160) for some non-Shorts videos, and YouTube Help now recommends 3840x2160 uploads.",
+  "variants": ["download youtube thumbnail", "youtube thumbnail download", "how to download a youtube thumbnail", "youtube thumbnail sizes", "youtube thumbnail grabber", "download youtube video image thumbnails"],
+  "pages_read": [
+    {"url": "https://vidiq.com/fr/youtube-thumbnail-downloader/", "h1": "Free YouTube Thumbnail Downloader", "h2": ["How to download a YouTube thumbnail in 3 steps", "All sizes YouTube offers, nothing enlarged", "Create your own version (AI thumbnail maker promo)", "See when competitors change thumbnails", "More free thumbnail tools", "FAQ"], "faq": ["How do I download a YouTube thumbnail?", "Can I download in 4K?", "Shorts and livestreams?", "Is it mobile-friendly?", "Do I need software or an extension?", "Private or unlisted videos?", "Why can't I download a specific thumbnail?", "Is it legal?", "What format are files saved in?"]},
+    {"url": "https://www.miniwebtool.com/youtube-thumbnail-downloader/", "h1": "YouTube Thumbnail Downloader", "h2": ["About (At a Glance, How YouTube Thumbnails Work)", "How to Use", "Supported URL Formats", "Common Use Cases", "FAQ"], "faq": ["What resolutions are available?", "Does it work with Shorts?", "Why is the HD thumbnail sometimes unavailable?", "Private or unlisted videos?", "Is it free?", "What size for a 16:9 presentation or blog preview?", "Why does it look blurry when enlarged?", "Can I reuse another creator's thumbnail?"]},
+    {"url": "https://snappa.com/tools/youtube-thumbnail-downloader", "h1": "YouTube Thumbnail Downloader", "h2": ["How to download a YouTube thumbnail", "YouTube thumbnail sizes", "FAQ", "Want a thumbnail that is all yours?"], "faq": ["Why is there no HD version?", "Why does my thumbnail have black bars?", "Can I download in 4K or 1080p?", "Why can't it find my video?", "Can I reuse a downloaded thumbnail?", "Is the link sent to the server?", "Is it free?", "Can I see how my own thumbnail will look?"]},
+    {"url": "https://commentpicker.com/youtube-thumbnail-downloader.php", "h1": "YouTube Thumbnail Downloader", "h2": ["Download YouTube Thumbnail", "How to download YouTube video image thumbnails?", "YouTube thumbnails / thumbnail image URLs (H3)", "FAQ"], "faq": ["Is it free?", "Can I download thumbnails from any video?", "Which sizes can I download?", "Shorts thumbnails?", "What are the legal restrictions?"]},
+    {"url": "https://www.socialchamp.com/free-social-media-tools/youtube-thumbnail-downloader/", "h1": "YouTube thumbnail downloader", "h2": ["How it works (Paste, Pick a size, Download)", "Size cards", "Planning the next video", "Questions"], "faq": ["How do I download a YouTube thumbnail?", "What size are YouTube thumbnails?", "Why is there no max resolution option?", "Can I use someone else's thumbnail?", "Shorts and live streams?"]}
+  ],
+  "entities": [
+    {"name": "Thumbnail sizes: 1280x720, 640x480, 480x360, 320x180, 120x90", "why": "Core output; every page lists the five sizes", "coverage": "5 of 5", "use": "yes", "note": "Matches API keys maxres/standard/high/medium/default"},
+    {"name": "Quality labels (Max resolution / HD, Standard SD, High quality HQ, Medium MQ, Default)", "why": "How users choose a size", "coverage": "5 of 5", "use": "yes", "note": ""},
+    {"name": "Missing max resolution (HD) for some videos", "why": "Most common FAQ; maxres exists only for some videos", "coverage": "4 of 5", "use": "yes", "note": "API says standard/maxres available for some videos"},
+    {"name": "4:3 vs 16:9 aspect ratio and black bars", "why": "Explains letterboxing on SD/HQ files", "coverage": "4 of 5", "use": "yes", "note": "API: uploaded thumbnails resized without cropping, may include black bars"},
+    {"name": "4K / 1080p thumbnails", "why": "Frequent FAQ; competitors say no 4K", "coverage": "3 of 5", "use": "yes", "note": "API documents fhd 1920x1080, qhd 2560x1440, uhd 3840x2160 for some non-Shorts videos; only one generated. Phrase carefully; differentiator"},
+    {"name": "YouTube Shorts thumbnails", "why": "Users paste /shorts/ links; Shorts may only have small sizes", "coverage": "5 of 5", "use": "yes", "note": "API: Shorts custom thumbnails center-cropped to 9:16"},
+    {"name": "Live stream URLs", "why": "Accepted input type", "coverage": "4 of 5", "use": "yes", "note": ""},
+    {"name": "Supported URL formats (watch?v=, youtu.be, /shorts/, /embed/, /live/)", "why": "Input clarity", "coverage": "3 of 5", "use": "yes", "note": ""},
+    {"name": "Video ID (11 characters)", "why": "Tool parses it; bare ID accepted", "coverage": "4 of 5", "use": "yes", "note": "11-char length not confirmed on an official page; say 'video ID' without the count or keep it under unverified"},
+    {"name": "Image file names (maxresdefault.jpg, hqdefault.jpg, sddefault.jpg, mqdefault.jpg, default.jpg)", "why": "Technical users search these", "coverage": "2 of 5", "use": "optional", "note": "Not on official docs; API uses keys default/medium/high/standard/maxres"},
+    {"name": "Image host URL (img.youtube.com/vi/ID/...)", "why": "Manual download method", "coverage": "1 of 5", "use": "optional", "note": "Unofficial pattern"},
+    {"name": "JPG format", "why": "Saved file format FAQ", "coverage": "3 of 5", "use": "yes", "note": ""},
+    {"name": "Copyright / reuse of another creator's thumbnail", "why": "Legal FAQ on every page", "coverage": "5 of 5", "use": "yes", "note": "Paraphrase: thumbnail belongs to the creator; ask permission before reuse"},
+    {"name": "Fair use", "why": "vidIQ mentions personal/educational/fair-use purposes", "coverage": "1 of 5", "use": "optional", "note": "Avoid legal advice tone"},
+    {"name": "Private and unlisted videos", "why": "FAQ: private not accessible", "coverage": "2 of 5", "use": "yes", "note": ""},
+    {"name": "Free, no signup, no extension/software", "why": "Trust and intent", "coverage": "5 of 5", "use": "yes", "note": ""},
+    {"name": "Mobile use", "why": "FAQ on phone downloads", "coverage": "2 of 5", "use": "optional", "note": ""},
+    {"name": "Use cases (reference, competitor research, blog/presentation preview, recovering your own thumbnail)", "why": "Intent coverage", "coverage": "4 of 5", "use": "yes", "note": ""},
+    {"name": "Upscaling / blurry when enlarged", "why": "Explains quality limits", "coverage": "2 of 5", "use": "optional", "note": ""},
+    {"name": "Custom thumbnail upload specs (3840x2160 recommended, 640 px min width, JPG/PNG, 50 MB)", "why": "Bridge to creating your own", "coverage": "0 of 5", "use": "optional", "note": "Official, competitors still cite 1280x720"},
+    {"name": "Thumbnail maker / tester cross-links", "why": "Next step after download", "coverage": "4 of 5", "use": "optional", "note": ""},
+    {"name": "Competitor thumbnail change tracking", "why": "vidIQ upsell", "coverage": "1 of 5", "use": "no", "note": "no (compliance): long-term tracking beyond 30 days"},
+    {"name": "Tool rating widget (e.g. 9.5/10)", "why": "Seen on commentpicker", "coverage": "1 of 5", "use": "no", "note": "Not needed; avoid scores near YouTube data"}
+  ],
+  "facts": [
+    {"fact": "Data API video thumbnail keys: default 120x90, medium 320x180, high 480x360, standard 640x480 (some videos), maxres 1280x720 (some videos)", "source": "https://developers.google.com/youtube/v3/docs/thumbnails"},
+    {"fact": "Data API also documents fhd 1920x1080, qhd 2560x1440, uhd 3840x2160 for some non-Shorts videos; only one of the three is generated, based on the source image resolution", "source": "https://developers.google.com/youtube/v3/docs/thumbnails"},
+    {"fact": "Standard video thumbnails are resized without cropping and might include black bars; Shorts custom thumbnails are center-cropped to 9:16 (shortsAspectRatio, up to 2160x3840)", "source": "https://developers.google.com/youtube/v3/docs/thumbnails"},
+    {"fact": "Recommended custom thumbnail resolution is 3840x2160 for videos (2160x3840 for Shorts), minimum width 640 px for videos; 16:9 for videos, 9:16 for Shorts", "source": "https://support.google.com/youtube/answer/72431?hl=en"},
+    {"fact": "Thumbnail formats such as JPG or PNG; size limit 50 MB on desktop (video, Shorts, podcast) and on mobile for video thumbnails, 10 MB for podcasts on mobile", "source": "https://support.google.com/youtube/answer/72431?hl=en"},
+    {"fact": "Uploading a custom thumbnail requires a verified account; otherwise creators pick from auto-generated options", "source": "https://support.google.com/youtube/answer/72431?hl=en"}
+  ],
+  "unverified": [
+    {"claim": "Video ID is always 11 characters", "seen_at": "https://www.miniwebtool.com/youtube-thumbnail-downloader/"},
+    {"claim": "Thumbnail URL pattern img.youtube.com/vi/<id>/maxresdefault.jpg and extra files hq720.jpg, oar1-3.jpg for Shorts", "seen_at": "https://commentpicker.com/youtube-thumbnail-downloader.php"},
+    {"claim": "1280x720 is the largest file YouTube stores, no 4K", "seen_at": "https://vidiq.com/fr/youtube-thumbnail-downloader/"},
+    {"claim": "Some Shorts only have smaller thumbnail sizes", "seen_at": "https://www.socialchamp.com/free-social-media-tools/youtube-thumbnail-downloader/"}
+  ],
+  "faq_common": [
+    "How do I download a YouTube thumbnail?",
+    "What size are YouTube thumbnails?",
+    "Why is there no HD / max resolution thumbnail for my video?",
+    "Can I download YouTube thumbnails in 4K or 1080p?",
+    "Can I download thumbnails from YouTube Shorts and live streams?",
+    "Is it legal to download and reuse a YouTube thumbnail?",
+    "Can I download thumbnails from private or unlisted videos?",
+    "Why does my thumbnail have black bars?",
+    "Is the YouTube thumbnail downloader free?"
+  ],
+  "blocks": ["URL input with size results (5 of 5)", "how-to steps, 3 or 4 steps (5 of 5)", "size list or table with resolution and aspect ratio (5 of 5)", "FAQ (5 of 5)", "related tools links (4 of 5)", "supported URL format list (3 of 5)", "use cases section (2 of 5)", "example videos / try-it links (2 of 5)", "upsell to thumbnail maker (3 of 5)"]
+}

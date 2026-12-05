@@ -1,0 +1,69 @@
+{
+  "slug": "youtube-money-calculator",
+  "keyword": "youtube money calculator",
+  "keyword_note": "Dominant phrasing confirmed: all five tool pages read use 'YouTube Money Calculator' as H1 or title. 'YouTube revenue calculator' and 'YouTube earnings calculator' appear as secondary phrasings. Every RPM/CPM number on competitor pages is their own estimate; YouTube Help gives definitions and revenue shares, not typical RPM values.",
+  "variants": ["youtube earnings calculator", "youtube revenue calculator", "how much does youtube pay per 1,000 views", "youtube shorts money calculator", "youtube rpm calculator", "how much do youtubers make"],
+  "pages_read": [
+    {"url": "https://vidiq.com/youtube-money-calculator/", "h1": "YouTube Money Calculator", "h2": ["Estimated YouTube earnings", "YouTube RPM by niche", "How much does YouTube pay per 1,000 views in the US?", "YouTube RPM by country", "How revenue estimates work (RPM vs CPM, what creators keep, what moves RPM)", "Turn an earnings target into a channel plan", "FAQs"], "faq": ["How much does YouTube pay per 1,000 views?", "How are Shorts earnings calculated?", "What does CPM mean?", "What do I need to start earning?", "Which countries have the highest RPM?", "What is a good RPM?", "What is the RPM for Shorts?", "Why does RPM change during the year?", "Where do default rates come from?"]},
+    {"url": "https://www.omnicalculator.com/finance/youtube-money", "h1": "YouTube Money Calculator", "h2": ["How to use", "What's RPM?", "YouTube income equation", "Example", "How much do YouTubers make?"], "faq": []},
+    {"url": "https://influencermarketinghub.com/youtube-money-calculator/", "h1": "YouTube Money Calculator: Calculate Your YouTube Earnings", "h2": ["Estimate earnings from any channel or video", "How to calculate YouTube earnings (CPM vs RPM, formula, find your RPM)", "Views to money conversion table", "How to calculate Shorts earnings", "What affects estimated earnings (location, niche, video length, seasonality)", "Views needed for an income goal", "How accurate are money calculators?", "FAQ"], "faq": ["When does YouTube pay?", "Do all views count toward earnings?", "Can old videos still make money?", "Can I buy views to qualify?", "Live stream earnings?", "Affiliate earnings?"]},
+    {"url": "https://www.commentpicker.com/youtube-money-calculator.php", "h1": "YouTube Money Calculator", "h2": ["YouTube Revenue Calculator", "How much money do you earn with YouTube?", "What is a YouTube Money Calculator? (how to earn, how we calculate)", "FAQ"], "faq": ["Is it free?", "What's the average CPM on YouTube?", "Can it calculate a specific channel?", "How can I see daily views?"]},
+    {"url": "https://socialblade.com/youtube/calculator?afd=0", "h1": "(none; title: Estimated YouTube Money Calculator)", "h2": [], "faq": []}
+  ],
+  "entities": [
+    {"name": "RPM (revenue per mille)", "why": "Core calculator input; creator's take after revenue share", "coverage": "5 of 5", "use": "yes", "note": "Use official definition"},
+    {"name": "CPM / playback-based CPM", "why": "Advertiser cost, often confused with RPM", "coverage": "4 of 5", "use": "yes", "note": "CPM is before revenue share; RPM includes unmonetized views"},
+    {"name": "RPM vs CPM difference", "why": "Top explainer section", "coverage": "3 of 5", "use": "yes", "note": ""},
+    {"name": "Earnings formula: views / 1,000 x RPM", "why": "Calculator logic", "coverage": "4 of 5", "use": "yes", "note": "Show daily/monthly/yearly"},
+    {"name": "Daily views input and daily/monthly/yearly output", "why": "Standard UX", "coverage": "4 of 5", "use": "yes", "note": ""},
+    {"name": "YouTube Partner Program eligibility", "why": "No ad revenue before YPP", "coverage": "3 of 5", "use": "yes", "note": "1,000 subs + 4,000 watch hours/12 mo or 10M Shorts views/90 days"},
+    {"name": "55% long-form ad revenue share", "why": "What creators keep", "coverage": "3 of 5", "use": "yes", "note": "Official: Watch Page Monetization Module"},
+    {"name": "YouTube Shorts revenue (Creator Pool, 45%, music allocation)", "why": "Shorts earn differently", "coverage": "2 of 5", "use": "yes", "note": "Engaged views; 2027 changes official"},
+    {"name": "Shorts toggle / long-form vs Shorts", "why": "Separate rates", "coverage": "2 of 5", "use": "yes", "note": ""},
+    {"name": "Audience country / geography", "why": "Biggest RPM driver", "coverage": "4 of 5", "use": "yes", "note": "Country RPM tables are unverified competitor data"},
+    {"name": "Niche / content category", "why": "RPM varies by topic", "coverage": "3 of 5", "use": "yes", "note": "Niche RPM tables unverified"},
+    {"name": "Seasonality (Q4 higher, January drop)", "why": "Explains swings", "coverage": "2 of 5", "use": "optional", "note": "Official page says CPM varies with time of year"},
+    {"name": "Monetized vs unmonetized views", "why": "Why RPM < CPM", "coverage": "3 of 5", "use": "yes", "note": ""},
+    {"name": "Mid-roll ads on 8+ minute videos", "why": "Video length affects revenue", "coverage": "1 of 5", "use": "optional", "note": "Official"},
+    {"name": "Other revenue: memberships, Super Chat, Super Stickers, Super Thanks, YouTube Premium", "why": "RPM includes these", "coverage": "2 of 5", "use": "yes", "note": "70% share for commerce products is official"},
+    {"name": "Sponsorships, affiliate, merch / YouTube Shopping", "why": "Earnings beyond ads", "coverage": "2 of 5", "use": "optional", "note": "Calculator does not model these"},
+    {"name": "AdSense for YouTube, payment timing and threshold", "why": "When money arrives", "coverage": "1 of 5", "use": "optional", "note": "Paid 21st-26th; threshold is local, no fixed number on official page"},
+    {"name": "YouTube Studio Analytics Revenue tab", "why": "Where creators find real RPM", "coverage": "3 of 5", "use": "yes", "note": ""},
+    {"name": "Estimate disclaimer / accuracy limits", "why": "Trust; numbers are not guarantees", "coverage": "4 of 5", "use": "yes", "note": ""},
+    {"name": "Income goal mode (views needed for target)", "why": "Reverse calculation", "coverage": "2 of 5", "use": "optional", "note": ""},
+    {"name": "Estimate earnings of any channel by URL", "why": "IMH/vidIQ feature", "coverage": "2 of 5", "use": "optional", "note": "If built from API, no stored history, no grades"},
+    {"name": "Top earners lists (Forbes, PewDiePie, MrBeast)", "why": "Omni filler", "coverage": "1 of 5", "use": "no", "note": "Outdated, unsourced"},
+    {"name": "Channel grade / earnings rank / growth score", "why": "Social Blade style", "coverage": "0 of 5 read (Social Blade brand)", "use": "no", "note": "no (compliance)"}
+  ],
+  "facts": [
+    {"fact": "RPM is how much money you've earned per 1,000 video views; it is calculated after YouTube's revenue share and includes ads, channel memberships, YouTube Premium, Super Chat and Super Stickers", "source": "https://support.google.com/youtube/answer/9314357?hl=en"},
+    {"fact": "CPM is the cost per 1,000 ad impressions before revenue share; playback-based CPM is the cost per 1,000 playbacks where an ad is shown; RPM is lower because it includes unmonetized views", "source": "https://support.google.com/youtube/answer/9314357?hl=en"},
+    {"fact": "CPM varies with time of year, viewer geography and ad formats; RPM may go down when unmonetized views increase", "source": "https://support.google.com/youtube/answer/9314357?hl=en"},
+    {"fact": "YouTube pays 55% of net revenue from ads on the watch page (Watch Page Monetization Module), 45% of revenue allocated for Shorts, and 70% of net revenue from memberships, Super Chat, Super Stickers and Super Thanks", "source": "https://support.google.com/youtube/answer/72902?hl=en-GB"},
+    {"fact": "Earnings are paid between the 21st and 26th of the month once the local payment threshold is reached; finalized earnings for the previous month are added to AdSense for YouTube between the 7th and 12th", "source": "https://support.google.com/youtube/answer/72902?hl=en-GB"},
+    {"fact": "YPP eligibility: 1,000 subscribers with 4,000 qualified watch hours in the last 12 months, or 1,000 subscribers with 10 million qualified Shorts views in the last 90 days; plus 2-Step Verification, advanced features, no active Community Guidelines strikes, a linked AdSense for YouTube account, available country", "source": "https://support.google.com/youtube/answer/72851?hl=en"},
+    {"fact": "YPP updates apply starting February 1, 2027; creators should accept updated terms by January 31, 2027", "source": "https://support.google.com/youtube/answer/72851?hl=en"},
+    {"fact": "Shorts Feed ad revenue is pooled monthly, split between the Creator Pool and music licensing; creators get a share based on engaged views and keep 45% of allocated revenue regardless of music use", "source": "https://support.google.com/youtube/answer/12504220?hl=en"},
+    {"fact": "From February 1, 2027, monthly Shorts revenue eligibility requires at least 10 million qualified Shorts views in the last 90 days", "source": "https://support.google.com/youtube/answer/12504220?hl=en"},
+    {"fact": "Mid-roll ads can be turned on for monetized videos 8 minutes or longer", "source": "https://support.google.com/youtube/answer/6175006?hl=en"}
+  ],
+  "unverified": [
+    {"claim": "US long-form RPM about $3.50 (range $2.10-$5.60); Shorts RPM about $0.07; niche RPM table (Business $8, Education $6, Music $1.50); country multipliers (UK/Canada 90% of US, India 12%)", "seen_at": "https://vidiq.com/youtube-money-calculator/"},
+    {"claim": "Median RPM by niche (Education/Science $10.22, Gaming $2.05, Kids $0.33); Shorts RPM 3-14% of long-form; Nov vs Jan seasonal RPM gap", "seen_at": "https://influencermarketinghub.com/youtube-money-calculator/"},
+    {"claim": "Average CPM $0.25-$4.00", "seen_at": "https://www.commentpicker.com/youtube-money-calculator.php"},
+    {"claim": "RPM range $0.25-$4.00 used as estimate formula", "seen_at": "https://socialblade.com/youtube/calculator?afd=0"},
+    {"claim": "Minimum payment threshold is $100", "seen_at": "https://influencermarketinghub.com/youtube-money-calculator/"},
+    {"claim": "YouTube paid over $100 billion to creators over 4 years", "seen_at": "https://influencermarketinghub.com/youtube-money-calculator/"}
+  ],
+  "faq_common": [
+    "How much does YouTube pay per 1,000 views?",
+    "What is the difference between RPM and CPM on YouTube?",
+    "How much do YouTube Shorts pay?",
+    "What do I need to start earning money on YouTube?",
+    "Which countries have the highest YouTube RPM?",
+    "Why does my RPM change during the year?",
+    "When does YouTube pay creators?",
+    "How accurate is a YouTube money calculator?"
+  ],
+  "blocks": ["calculator with views and RPM/CPM inputs (5 of 5)", "daily/monthly/yearly results (4 of 5)", "formula explanation (4 of 5)", "RPM vs CPM explainer (3 of 5)", "FAQ (3 of 5)", "RPM by niche table (2 of 5)", "RPM by country table (1 of 5)", "worked example (2 of 5)", "income goal planner (2 of 5)", "YPP eligibility section (3 of 5)", "accuracy disclaimer (4 of 5)"]
+}

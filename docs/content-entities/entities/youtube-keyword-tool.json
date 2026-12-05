@@ -1,0 +1,99 @@
+{
+  "slug": "youtube-keyword-tool",
+  "keyword": "youtube keyword tool",
+  "keyword_note": "Candidate kept, but the SERP is dominated by 'best YouTube keyword tools' listicles (Shopify, Search Engine Land, Ahrefs, Semrush, SEJ, Wyzowl, Exploding Topics); tool pages (Keywords Everywhere, ContentStudio, Link-Assistant, ryrob) are the minority. ryrob uses 'YouTube Keyword Research Tool'. A short comparison/alternatives section may help match mixed intent. Search Engine Land guide could not be fetched.",
+  "variants": [
+    "free youtube keyword tool",
+    "youtube keyword research tool",
+    "youtube keyword generator",
+    "youtube keyword search volume",
+    "youtube keyword research",
+    "keywords for youtube videos"
+  ],
+  "pages_read": [
+    {
+      "url": "https://keywordseverywhere.com/tools/youtube-keyword-tool/",
+      "h1": "YouTube Keyword Tool",
+      "h2": ["How it works", "What the columns mean", "Frequently asked questions", "Related tools"],
+      "faq": ["What is the YouTube Keyword Tool?", "How does YouTube autosuggest work for keyword research?", "Why do YouTube keywords differ from Google keywords?", "How do I find good keywords for a YouTube video?", "Should I use these as YouTube tags?", "Are the volume numbers actual YouTube search volume?", "Can I find video topic ideas this way?", "Is this a YouTube search volume checker?"]
+    },
+    {
+      "url": "https://www.ryrob.com/YouTube-keyword-tool/",
+      "h1": "YouTube Keyword Research Tool: Free Search Volume (for SEO)",
+      "h2": ["What is a YouTube Keyword Research Tool?", "How to Use the YouTube Keyword Research Tool", "YouTube SEO Checklist", "The Features of This Free YouTube Keyword Research Tool", "YouTube Keyword Research FAQs"],
+      "faq": ["Do keywords matter on YouTube?", "How do I choose the right keywords for my YouTube video?", "Is it suitable for beginners?", "Should I use YouTube hashtags?", "How does this free tool compare to the best YouTube keyword tools?"]
+    },
+    {
+      "url": "https://contentstudio.io/tools/youtube-keyword-tool",
+      "h1": "Free YouTube keyword tool",
+      "h2": ["How to Use the YouTube Keyword Generator", "What you can find with this YouTube keyword generator", "How to Find the Best Keywords for YouTube Videos", "YouTube keyword research in 5 steps", "Where to add keywords to a YouTube video", "YouTube keyword examples: seed to long-tail", "YouTube keywords vs. Google keywords", "Frequently asked questions"],
+      "faq": ["How many keywords should I use for a YouTube video?", "Does YouTube still have its own keyword tool?", "What is the difference between YouTube keywords and Google keywords?", "How do channel keywords work?", "Can I use the same keywords for multiple videos?", "How do I do keyword research for YouTube?", "How do I add keywords to a YouTube video?"]
+    },
+    {
+      "url": "https://www.link-assistant.com/keyword-research/youtube-keyword-tool.html",
+      "h1": "YouTube Keyword Tool",
+      "h2": ["YouTube Keyword Tool overview", "Handy keyword tool for YouTube", "YouTube Keyword Tool with all metrics", "Unlock ultimate YouTube channel keywords"],
+      "faq": ["Why is keyword research important for a YouTube channel?", "How can I search for keywords on YouTube?", "How to see which YouTube keywords are the most popular?", "How do you find the search volume of a keyword on YouTube?", "Do I have to pay to use the YouTube keyword tool?"]
+    },
+    {
+      "url": "https://searchengineland.com/youtube-research-search-insights-383554",
+      "h1": "YouTube launching new search insights tool",
+      "h2": ["Where to find the tool", "Data the tool provides", "Why we care"],
+      "faq": []
+    }
+  ],
+  "entities": [
+    {"name": "YouTube autocomplete / search suggestions", "why": "Primary seed source for YouTube keyword ideas", "coverage": "4 of 5", "use": "yes", "note": ""},
+    {"name": "Seed keyword to long-tail keywords", "why": "Core workflow on every tool page", "coverage": "4 of 5", "use": "yes", "note": ""},
+    {"name": "Search volume (and that YouTube publishes no per-keyword volume)", "why": "Most-asked question; honesty about data source", "coverage": "4 of 5", "use": "yes", "note": "If we show Google Ads volume, label it as Google data."},
+    {"name": "YouTube vs Google keywords / search intent", "why": "Different intent (how-to, review, entertainment)", "coverage": "4 of 5", "use": "yes", "note": ""},
+    {"name": "YouTube Studio Trends tab (formerly Research tab)", "why": "YouTube's own keyword insight; content gaps", "coverage": "2 of 5", "use": "yes", "note": "Competitors still call it Research tab; official page now says Trends tab."},
+    {"name": "Content gaps", "why": "Searches with few quality results; topic idea source", "coverage": "2 of 5", "use": "yes", "note": ""},
+    {"name": "Where to place keywords: title, description, tags, hashtags, chapters, captions", "why": "Turns research into action", "coverage": "3 of 5", "use": "yes", "note": ""},
+    {"name": "Channel keywords", "why": "FAQ how channel keywords work", "coverage": "2 of 5", "use": "optional", "note": "500-char, space-separated (official API doc)."},
+    {"name": "Video topic ideas", "why": "Common secondary use", "coverage": "3 of 5", "use": "yes", "note": ""},
+    {"name": "YouTube Shorts keywords", "why": "Shorts content gaps exist in Trends tab", "coverage": "2 of 5", "use": "optional", "note": ""},
+    {"name": "CPC / Google Ads competition (Low/Med/High)", "why": "Shown by KE as proxy", "coverage": "2 of 5", "use": "optional", "note": "Google Ads data only; never relabel as YouTube difficulty."},
+    {"name": "12-month trend / seasonality", "why": "Shown by KE", "coverage": "1 of 5", "use": "optional", "note": "Fine if from Google data, not stored YouTube stats."},
+    {"name": "Country / language targeting", "why": "Volume varies by market", "coverage": "2 of 5", "use": "optional", "note": ""},
+    {"name": "Alternatives comparison (vidIQ, TubeBuddy, Ahrefs, Keyword Planner)", "why": "SERP is listicle-heavy", "coverage": "2 of 5", "use": "optional", "note": "Neutral, no ratings."},
+    {"name": "Keyword difficulty / KEI / competition score", "why": "Sold by ryrob, Link-Assistant", "coverage": "2 of 5", "use": "no", "note": "no (compliance) when derived from YouTube results"},
+    {"name": "Rank tracking / position history", "why": "Link-Assistant sells it", "coverage": "1 of 5", "use": "no", "note": "no (compliance), 30-day storage rule"}
+  ],
+  "facts": [
+    {"fact": "YouTube Studio > Analytics > Trends tab shows top searches based on your audience and saves over the last 28 days, breakout videos, and content gaps for Shorts.", "source": "https://support.google.com/youtube/answer/11962757?hl=en"},
+    {"fact": "Audience interest for a searched topic ranges from very low to very high.", "source": "https://support.google.com/youtube/answer/11962757?hl=en"},
+    {"fact": "A content gap is when viewers can't find enough quality results for a search (no results, no exact match, or only old or low-quality videos).", "source": "https://support.google.com/youtube/answer/11962757?hl=en"},
+    {"fact": "Some Trends insights are limited to certain countries, languages and devices.", "source": "https://support.google.com/youtube/answer/11962757?hl=en"},
+    {"fact": "Video title max 100 characters; description max 5,000 characters; tags max 500 characters total.", "source": "https://developers.google.com/youtube/v3/docs/videos"},
+    {"fact": "Channel keywords are space-separated, multi-word keywords in quotes, max 500 characters.", "source": "https://developers.google.com/youtube/v3/docs/channels"},
+    {"fact": "Tags play a minimal role in discovery; title, thumbnail and description matter more.", "source": "https://support.google.com/youtube/answer/146402?hl=en"}
+  ],
+  "unverified": [
+    {"claim": "YouTube autocomplete returns up to 10 suggestions per prefix", "seen_at": "https://keywordseverywhere.com/tools/youtube-keyword-tool/"},
+    {"claim": "YouTube has no built-in keyword tool / old keyword tool is gone", "seen_at": "https://contentstudio.io/tools/youtube-keyword-tool"},
+    {"claim": "Research tab covers only English searches from US, UK, CA, AU, IN (2022 launch)", "seen_at": "https://searchengineland.com/youtube-research-search-insights-383554"},
+    {"claim": "YouTube has 2.7 billion monthly active users", "seen_at": "https://www.link-assistant.com/keyword-research/youtube-keyword-tool.html"},
+    {"claim": "Put the main keyword in the first 60 characters of the title", "seen_at": "https://contentstudio.io/tools/youtube-keyword-tool"}
+  ],
+  "faq_common": [
+    "how to find keywords for youtube videos",
+    "how to see search volume on youtube",
+    "is there a free youtube keyword tool",
+    "youtube keywords vs google keywords",
+    "does youtube have a keyword tool",
+    "how many keywords should i use for a youtube video",
+    "where to put keywords in a youtube video",
+    "how do channel keywords work"
+  ],
+  "blocks": [
+    "how-to steps (4 of 5)",
+    "FAQ (4 of 5)",
+    "metric/column definitions (2 of 5)",
+    "seed to long-tail examples (2 of 5)",
+    "keyword placement table (1 of 5)",
+    "YouTube vs Google comparison (3 of 5)",
+    "tool alternatives comparison (2 of 5)",
+    "related tools links (4 of 5)"
+  ]
+}

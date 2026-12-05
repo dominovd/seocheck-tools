@@ -1,0 +1,98 @@
+{
+  "slug": "youtube-title-generator",
+  "keyword": "youtube title generator",
+  "keyword_note": "Candidate confirmed. 'YouTube Title Generator' is the dominant H1/title; 'AI YouTube title generator' is a strong secondary (Hootsuite, vidIQ, CoSchedule, Filmora URLs). Hootsuite's top result is literally 'ai youtube title generator free'.",
+  "variants": [
+    "ai youtube title generator",
+    "free youtube title generator",
+    "youtube video title generator",
+    "youtube title ideas",
+    "catchy youtube titles",
+    "generate youtube titles"
+  ],
+  "pages_read": [
+    {
+      "url": "https://coschedule.com/ai-youtube-title-generator",
+      "h1": "Free YouTube Title Generator",
+      "h2": ["What Is A YouTube Title Generator?", "How Does The Free YouTube Title Generator Work?", "13 Tips For Writing A YouTube Title That Gets More Clicks", "Exciting Trends In AI YouTube Title Generation", "Frequently Asked Questions"],
+      "faq": ["How do I find a good YouTube title?", "How do I pick the best keyword?", "How do I choose the best tone?", "How do I choose the target audience?"]
+    },
+    {
+      "url": "https://capitalizemytitle.com/youtube-title-generator/",
+      "h1": "Youtube Title Generator",
+      "h2": ["How To Use the AI YouTube Title Generator", "Why Are Video Titles Important", "What Does a Good YouTube Video Title Have", "How to Create Great YouTube Video Titles", "Refining Your Titles"],
+      "faq": []
+    },
+    {
+      "url": "https://www.ryrob.com/youtube-title-generator/",
+      "h1": "YouTube Title Generator Free (AI) YouTube Video Title Ideas that Stand Out",
+      "h2": ["How to Use the YouTube Title Generator", "YouTube SEO Checklist", "How Does This YouTube Title Generator Work?", "YouTube Title Generator FAQs"],
+      "faq": ["Is this tool only suitable for YouTube?", "Can I use it for video ideas if I don't have one yet?", "What should I avoid in YouTube titles?", "What can I do to improve a YouTube video title?"]
+    },
+    {
+      "url": "https://submagic.co/tools/youtube-title-generator",
+      "h1": "Generate click-worthy titles for any YouTube video",
+      "h2": ["Title your video in three steps", "What you can learn from your titles", "What you can do with the YouTube title generator", "Questions about the YouTube Title Generator"],
+      "faq": ["What is a YouTube title generator?", "How does it work?", "Is it free?", "What makes a good YouTube title?", "What's the best length for a YouTube title?", "How do I optimize a YouTube title for SEO?", "How do I write catchy YouTube titles?", "Can I generate titles for YouTube Shorts?"]
+    },
+    {
+      "url": "https://pallyy.com/tools/youtube-title-generator",
+      "h1": "YouTube Title Generator: Titles Viewers Click",
+      "h2": ["How to generate YouTube titles", "What makes a YouTube title clickable", "Questions, answered"],
+      "faq": ["How does the generator come up with ideas?", "How long should a YouTube title be?", "Should my title target search or curiosity?", "How do the title and thumbnail work together?", "Can I change a video's title after publishing?", "Do keywords in titles still affect YouTube rankings?", "Can I generate unlimited title ideas for free?"]
+    }
+  ],
+  "entities": [
+    {"name": "100-character title limit", "why": "Hard platform limit; most-asked length FAQ", "coverage": "3 of 5", "use": "yes", "note": ""},
+    {"name": "Truncation in search/mobile (~60-70 chars)", "why": "Practical length advice on 4 pages", "coverage": "4 of 5", "use": "yes", "note": "No official number; say 'can be cut off', keep key words first."},
+    {"name": "Character count per generated title", "why": "Shown by Submagic; helps pick length", "coverage": "2 of 5", "use": "yes", "note": "Plain count, not a score."},
+    {"name": "Main keyword early in the title", "why": "SEO advice on every page", "coverage": "5 of 5", "use": "yes", "note": ""},
+    {"name": "Click-through rate (impressions CTR)", "why": "The metric titles influence", "coverage": "4 of 5", "use": "yes", "note": "Official definition available."},
+    {"name": "Title + thumbnail as one promise", "why": "Strong pattern on top pages", "coverage": "3 of 5", "use": "yes", "note": ""},
+    {"name": "Clickbait / misleading titles", "why": "Policy risk and viewer drop-off", "coverage": "4 of 5", "use": "yes", "note": "Official Spam policy: malicious clickbait."},
+    {"name": "Search intent vs curiosity (search vs browse/suggested)", "why": "Explains which title style to choose", "coverage": "3 of 5", "use": "yes", "note": ""},
+    {"name": "Title formulas: how-to, numbers/lists, questions, bold claims", "why": "Examples users want", "coverage": "4 of 5", "use": "yes", "note": ""},
+    {"name": "Tone of voice options", "why": "Input control on most tools", "coverage": "4 of 5", "use": "optional", "note": ""},
+    {"name": "Target audience", "why": "Input field on several tools", "coverage": "2 of 5", "use": "optional", "note": ""},
+    {"name": "Power / emotional words", "why": "Copywriting advice", "coverage": "3 of 5", "use": "optional", "note": ""},
+    {"name": "A/B test titles in YouTube Studio", "why": "Official way to compare titles", "coverage": "3 of 5", "use": "yes", "note": "Winner decided by watch time share, not CTR (official)."},
+    {"name": "Changing a title after publishing", "why": "FAQ", "coverage": "1 of 5", "use": "optional", "note": ""},
+    {"name": "YouTube Shorts titles", "why": "FAQ on 2 pages", "coverage": "2 of 5", "use": "optional", "note": "A/B testing not available for Shorts (official)."},
+    {"name": "All caps / profanity", "why": "Avoid-list items", "coverage": "2 of 5", "use": "optional", "note": ""},
+    {"name": "Headline / title score, strength score", "why": "CoSchedule Headline Studio, KE strength score", "coverage": "1 of 5", "use": "no", "note": "no (compliance) if any input is YouTube data; avoid scores generally"},
+    {"name": "Predicted CTR / virality", "why": "Some tools imply it", "coverage": "0 of 5", "use": "no", "note": "no (compliance)"}
+  ],
+  "facts": [
+    {"fact": "Video title max length is 100 characters (any UTF-8 except < and >).", "source": "https://developers.google.com/youtube/v3/docs/videos"},
+    {"fact": "Impressions CTR measures how often viewers watched a video after seeing a registered impression.", "source": "https://support.google.com/youtube/answer/7628154?hl=en"},
+    {"fact": "Half of all channels and videos have an impressions CTR between 2% and 10%; it varies by content, audience and where the impression was shown.", "source": "https://support.google.com/youtube/answer/7628154?hl=en"},
+    {"fact": "YouTube Studio A/B testing compares up to 3 titles and/or thumbnails; the winner is chosen by watch time share; desktop only, advanced features required; not for Shorts; takes up to 2 weeks.", "source": "https://support.google.com/youtube/answer/16391400?hl=en"},
+    {"fact": "Spam policy prohibits maliciously misleading titles, thumbnails or descriptions meant to trick users into clicking a video that does not deliver what was promised.", "source": "https://support.google.com/youtube/answer/2801973?hl=en"},
+    {"fact": "Title, thumbnail and description are more important metadata for discovery than tags.", "source": "https://support.google.com/youtube/answer/146402?hl=en"}
+  ],
+  "unverified": [
+    {"claim": "Titles are truncated at about 70 characters in search, suggested and mobile", "seen_at": "https://pallyy.com/tools/youtube-title-generator"},
+    {"claim": "Keep titles around 60-70 characters", "seen_at": "https://www.ryrob.com/youtube-title-generator/"},
+    {"claim": "Aim for 50-60 characters", "seen_at": "https://submagic.co/tools/youtube-title-generator"},
+    {"claim": "Quick exits after a click make the algorithm stop recommending the video", "seen_at": "https://pallyy.com/tools/youtube-title-generator"}
+  ],
+  "faq_common": [
+    "how long should a youtube title be",
+    "what makes a good youtube title",
+    "how to write catchy youtube titles",
+    "how to optimize a youtube title for seo",
+    "can i change a youtube title after publishing",
+    "should my title target search or curiosity",
+    "can i generate titles for youtube shorts",
+    "is the youtube title generator free"
+  ],
+  "blocks": [
+    "how-to steps (5 of 5)",
+    "FAQ (4 of 5)",
+    "title writing tips list (5 of 5)",
+    "example titles / sample output (3 of 5)",
+    "tone and audience inputs (4 of 5)",
+    "related tools links (4 of 5)",
+    "SEO checklist (1 of 5)"
+  ]
+}

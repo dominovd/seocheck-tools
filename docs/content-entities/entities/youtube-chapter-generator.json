@@ -1,0 +1,77 @@
+{
+  "slug": "youtube-chapter-generator",
+  "keyword": "youtube chapter generator",
+  "keyword_note": "Keep 'youtube chapter generator' (vidIQ, ScreenApp, Bannerbear H1s). 'youtube timestamp generator' is an equally live phrasing with its own set of dedicated tool pages (Castmagic, 1of10, Adaptlypost, Exemplary, Zubtitle); vidIQ answers it via an FAQ 'Is this a YouTube timestamp generator?'. Use it as the main secondary in an H2 and FAQ. 'youtube timestamp link generator' (?t= share links, Keywords Everywhere) is a different intent, mention only in passing.",
+  "variants": [
+    "youtube timestamp generator",
+    "youtube chapters generator",
+    "AI youtube chapter generator",
+    "generate youtube timestamps",
+    "youtube chapters with timestamps",
+    "how to add chapters to a youtube video"
+  ],
+  "pages_read": [
+    {"url": "https://vidiq.com/youtube-chapter-generator/", "h1": "YouTube Chapter Generator", "h2": ["How to add chapters to a YouTube video", "Why add chapters to your videos", "YouTube chapter rules", "Chapters and Key Moments in Google Search", "Why YouTube chapters aren't showing", "YouTube chapter FAQs"], "faq": ["Is this a YouTube timestamp generator?", "What is the difference between chapters and timestamps?", "Why are my YouTube chapters not showing?", "How do I format timestamps for videos over an hour?", "Do chapters help my video show up in Google?", "Can I turn off automatic chapters?"]},
+    {"url": "https://screenapp.io/features/ai-youtube-chapter-generator", "h1": "Free YouTube Chapter Generator", "h2": ["YouTube chapters with timestamps, ready to paste", "How to Generate YouTube Chapters", "YouTube Chapter Generator vs Other Tools", "Who Uses a YouTube Chapter Generator", "FAQ"], "faq": ["How does the AI generate YouTube chapter timestamps?", "Does it work with any video length?", "Can I use this for a live stream recording?", "How do I add generated chapters to my YouTube video?", "What format does YouTube require for chapters?"]},
+    {"url": "https://www.bannerbear.com/tools/video/free-online-youtube-chapter-generator/", "h1": "Free AI YouTube Chapter Generator", "h2": ["What Are YouTube Chapters?", "How to Add Chapters to a YouTube Video", "YouTube Chapter Rules", "Why Are My YouTube Chapters Not Showing?"], "faq": ["Why does YouTube not show my chapters?", "How many chapters does the tool make?", "Does it work for videos that are not in English?", "Can I change the chapter titles?"]},
+    {"url": "https://www.castmagic.io/tools/youtube-timestamps-generator", "h1": "Generate YouTube timestamps from any video.", "h2": ["How it works", "What the generated timestamps look like", "Published video or pre-publish upload", "Next to the other timestamp generators", "Questions"], "faq": ["How do I auto-generate timestamps for a YouTube video?", "What are the rules for YouTube chapters to work?", "Do YouTube chapters help with search?", "Can I generate timestamps for a video before publishing it?", "How accurate are the timestamps?"]},
+    {"url": "https://1of10.com/tools/youtube-timestamp-generator", "h1": "YouTube Timestamp Generator", "h2": ["Why YouTube chapters improve your video's performance", "Frequently asked questions", "Related tools"], "faq": ["How do YouTube chapters work?", "What format do YouTube timestamps use?", "Why are my YouTube chapters not showing?", "Do YouTube chapters help with SEO?", "What is the maximum number of chapters allowed?"]}
+  ],
+  "entities": [
+    {"name": "first timestamp 00:00", "why": "Rule number one; most common reason chapters fail", "coverage": "5 of 5", "use": "yes", "note": "Competitors write 0:00; official page writes 00:00"},
+    {"name": "minimum three timestamps, ascending order", "why": "Hard eligibility rule", "coverage": "5 of 5", "use": "yes", "note": ""},
+    {"name": "10-second minimum chapter length", "why": "Hard rule; vidIQ notes it applies to the last chapter too", "coverage": "4 of 5", "use": "yes", "note": ""},
+    {"name": "timestamp format (m:ss, h:mm:ss over one hour)", "why": "Users ask how to format long videos", "coverage": "4 of 5", "use": "yes", "note": "Format beyond 00:00 is not spelled out on the official page; present as how it is written, not as a rule"},
+    {"name": "video description (where chapters are pasted)", "why": "Chapters are created from description text", "coverage": "5 of 5", "use": "yes", "note": ""},
+    {"name": "YouTube Studio", "why": "Where the description is edited and auto chapters toggled", "coverage": "3 of 5", "use": "yes", "note": ""},
+    {"name": "automatic chapters (Allow automatic chapters setting)", "why": "Manual chapters override them; users ask how to turn them off", "coverage": "2 of 5", "use": "yes", "note": "Official path known, see facts"},
+    {"name": "chapters not showing (troubleshooting)", "why": "Big FAQ across top pages", "coverage": "3 of 5", "use": "yes", "note": "Official causes: rule breaks, active strikes, content inappropriate for some viewers, no access to the feature"},
+    {"name": "Key moments in Google Search", "why": "Second benefit pages sell", "coverage": "4 of 5", "use": "yes", "note": "Google may use YouTube description timestamps; no guarantee"},
+    {"name": "chapters vs timestamps difference", "why": "Bridges the two search phrasings", "coverage": "2 of 5", "use": "yes", "note": ""},
+    {"name": "descriptive chapter titles", "why": "Tip on what to write instead of 'Part 1'", "coverage": "3 of 5", "use": "yes", "note": ""},
+    {"name": "transcript / AI topic detection", "why": "How AI tools find chapter breaks", "coverage": "3 of 5", "use": "optional", "note": "Only if our tool reads a transcript; transcript access must follow our API compliance rules"},
+    {"name": "validation / warnings before copying", "why": "vidIQ and 1of10 validate the list against the rules", "coverage": "2 of 5", "use": "yes", "note": "Show rule pass/fail per line, no scores or percentages"},
+    {"name": "navigation / watch time benefit", "why": "Why add chapters", "coverage": "3 of 5", "use": "optional", "note": "Do not claim ranking gains"},
+    {"name": "timestamp links (Start at / ?t=)", "why": "Adjacent intent ('timestamp link')", "coverage": "0 of 5", "use": "optional", "note": "Official: Share > Start at checkbox"},
+    {"name": "live stream recordings, podcasts, tutorials", "why": "Use cases", "coverage": "2 of 5", "use": "optional", "note": ""},
+    {"name": "maximum number of chapters", "why": "1of10 FAQ", "coverage": "1 of 5", "use": "optional", "note": "No official number found; do not state one"},
+    {"name": "competitor comparison table / pricing", "why": "ScreenApp and Castmagic compare vendors", "coverage": "2 of 5", "use": "no", "note": "Off-brand for us"}
+  ],
+  "facts": [
+    {"fact": "The first timestamp in the description must start with 00:00.", "source": "https://support.google.com/youtube/answer/9884579?hl=en"},
+    {"fact": "A video needs at least three timestamps listed in ascending order to get chapters.", "source": "https://support.google.com/youtube/answer/9884579?hl=en"},
+    {"fact": "The minimum length for a video chapter is 10 seconds.", "source": "https://support.google.com/youtube/answer/9884579?hl=en"},
+    {"fact": "Chapters you add manually override automatic chapters.", "source": "https://support.google.com/youtube/answer/9884579?hl=en"},
+    {"fact": "Automatic chapters are controlled in YouTube Studio (Content > video > Show more > 'Allow automatic chapters'), on by default for new uploads; can be turned off for all uploads in Settings > Upload defaults > Advanced settings.", "source": "https://support.google.com/youtube/answer/9884579?hl=en"},
+    {"fact": "Channels with active strikes, and videos that may be inappropriate for some viewers, do not get the chapters feature; access to chapters may require advanced features.", "source": "https://support.google.com/youtube/answer/9884579?hl=en"},
+    {"fact": "Google Search may automatically enable key moments for YouTube videos from description timestamps, and prefers timestamps you list yourself (one per line, labeled, chronological).", "source": "https://developers.google.com/search/docs/appearance/structured-data/video"},
+    {"fact": "To share a video from a specific point, check 'Start at' in the Share panel and enter the time (e.g. 2:30).", "source": "https://support.google.com/youtube/answer/57741?hl=en"},
+    {"fact": "Description text (where chapters live) can be up to 5,000 characters.", "source": "https://support.google.com/youtube/answer/12948449?hl=en"}
+  ],
+  "unverified": [
+    {"claim": "Timestamp format m:ss under an hour, h:mm:ss for longer videos", "seen_at": "https://vidiq.com/youtube-chapter-generator/"},
+    {"claim": "A 10-minute video could have up to about 60 chapters; 5-15 is typical", "seen_at": "https://1of10.com/tools/youtube-timestamp-generator"},
+    {"claim": "Chapters help SEO / video performance", "seen_at": "https://1of10.com/tools/youtube-timestamp-generator"},
+    {"claim": "YouTube video IDs are 11 characters", "seen_at": "https://vidiq.com/youtube-chapter-generator/"}
+  ],
+  "faq_common": [
+    "How do I add chapters to a YouTube video?",
+    "What format does YouTube require for chapters/timestamps?",
+    "Why are my YouTube chapters not showing?",
+    "What is the difference between chapters and timestamps?",
+    "Do YouTube chapters help with search or Google key moments?",
+    "Can I turn off automatic chapters?",
+    "How many chapters can a video have?",
+    "Can I edit the chapter titles?",
+    "Is this YouTube chapter generator free?"
+  ],
+  "blocks": [
+    "how-to steps (5 of 5)",
+    "FAQ section (5 of 5)",
+    "sample chapter list / format example (4 of 5)",
+    "chapter rules list or table (4 of 5)",
+    "troubleshooting 'chapters not showing' list (3 of 5)",
+    "competitor comparison table (2 of 5)",
+    "related tools links (5 of 5)"
+  ]
+}

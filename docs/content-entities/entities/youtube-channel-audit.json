@@ -1,0 +1,369 @@
+{
+ "slug": "youtube-channel-audit",
+ "keyword": "youtube channel audit",
+ "keyword_note": "Exact phrase dominates (vidIQ, OutlierKit, CollabPals, TubeBuddy, HypeAuditor). Most top results are how-to guides; tool pages are CollabPals, TubeBuddy and HypeAuditor. Keep the candidate.",
+ "variants": [
+  "youtube audit",
+  "how to audit a youtube channel",
+  "free youtube channel audit",
+  "youtube channel audit checklist",
+  "youtube channel audit tool",
+  "audit your youtube channel"
+ ],
+ "pages_read": [
+  {
+   "url": "https://www.collabpals.com/tools/youtube-channel-audit",
+   "h1": "Free YouTube Channel Audit",
+   "h2": [
+    "How to Audit Your YouTube Channel",
+    "What Makes a Strong YouTube Channel?",
+    "Channel Health Score Breakdown",
+    "Free Tool vs Full Audit",
+    "FAQ"
+   ],
+   "faq": [
+    "How do I audit a YouTube channel?",
+    "Can I audit someone else's channel?",
+    "How is the channel score worked out?",
+    "How often should I audit a channel?"
+   ]
+  },
+  {
+   "url": "https://vidiq.com/fr/blog/post/youtube-channel-audit",
+   "h1": "How to Audit Your YouTube Channel in 10 Steps",
+   "h2": [
+    "What is a channel audit?",
+    "How much data to audit",
+    "Audit Shorts, long-form and live separately",
+    "Upload consistency",
+    "Impression and click problems",
+    "Traffic sources and search terms",
+    "Where viewers stop watching",
+    "Read your comments",
+    "Check your channel page",
+    "How often to audit",
+    "FAQs"
+   ],
+   "faq": [
+    "What is a good CTR or retention rate?",
+    "Can you audit a channel you do not own?",
+    "How long should you wait before judging a change?"
+   ]
+  },
+  {
+   "url": "https://sproutsocial.com/insights/youtube-audit/",
+   "h1": "How to conduct a YouTube audit in 5 steps",
+   "h2": [
+    "Complete and update your profile",
+    "Get to know your audience",
+    "Evaluate your content",
+    "Optimize your channel for search",
+    "Competitive research",
+    "Tools"
+   ],
+   "faq": []
+  },
+  {
+   "url": "https://outlierkit.com/resources/how-to-audit-a-youtube-channel",
+   "h1": "How to Audit a YouTube Channel: The Complete 7-Step Guide",
+   "h2": [
+    "Branding & Setup",
+    "Content Performance",
+    "YouTube SEO",
+    "Audience & Engagement",
+    "Competitor Landscape",
+    "Growth Trajectory",
+    "Action Plan",
+    "Mistakes",
+    "FAQ"
+   ],
+   "faq": [
+    "How long does an audit take?",
+    "How often should I audit?",
+    "Can I audit for free?",
+    "What is the most important metric?",
+    "How do I audit a competitor's channel?",
+    "Should I audit Shorts separately?"
+   ]
+  },
+  {
+   "url": "https://www.tubebuddy.com/tools/youtube-channel-audit",
+   "h1": "Best Practice Audit",
+   "h2": [
+    "The #1 YouTube channel audit tool",
+    "Follow YouTube's best practices",
+    "Actionable SEO recommendations",
+    "How it works",
+    "FAQ"
+   ],
+   "faq": [
+    "How often should I audit my channel?",
+    "What elements does the audit check?",
+    "Can it help optimize titles and descriptions?"
+   ]
+  }
+ ],
+ "entities": [
+  {
+   "name": "Video titles",
+   "why": "Checked on every page",
+   "coverage": "5 of 5",
+   "use": "yes"
+  },
+  {
+   "name": "Thumbnails (custom vs auto)",
+   "why": "Every page covers them",
+   "coverage": "5 of 5",
+   "use": "yes",
+   "note": "API exposes thumbnail URLs, not whether they are custom"
+  },
+  {
+   "name": "Descriptions",
+   "why": "SEO basics",
+   "coverage": "4 of 5",
+   "use": "yes"
+  },
+  {
+   "name": "Tags",
+   "why": "Classic audit item",
+   "coverage": "3 of 5",
+   "use": "yes"
+  },
+  {
+   "name": "Upload consistency and recency",
+   "why": "Most tools flag gaps",
+   "coverage": "3 of 5",
+   "use": "yes",
+   "note": "Show dates and gaps as facts, no rating"
+  },
+  {
+   "name": "Channel description / About",
+   "why": "Channel page check",
+   "coverage": "3 of 5",
+   "use": "yes"
+  },
+  {
+   "name": "Banner and profile picture",
+   "why": "Branding step",
+   "coverage": "3 of 5",
+   "use": "yes"
+  },
+  {
+   "name": "Handle (@name)",
+   "why": "Branding and input",
+   "coverage": "2 of 5",
+   "use": "yes"
+  },
+  {
+   "name": "Playlists",
+   "why": "Organization and session time",
+   "coverage": "4 of 5",
+   "use": "yes"
+  },
+  {
+   "name": "Captions",
+   "why": "Accessibility and search",
+   "coverage": "3 of 5",
+   "use": "yes"
+  },
+  {
+   "name": "Shorts, long-form and live audited separately",
+   "why": "Formats behave differently",
+   "coverage": "3 of 5",
+   "use": "yes"
+  },
+  {
+   "name": "CTR and impressions",
+   "why": "Packaging diagnosis, Studio only",
+   "coverage": "3 of 5",
+   "use": "yes",
+   "note": "Explain where to find them in YouTube Studio"
+  },
+  {
+   "name": "Audience retention / average view duration",
+   "why": "Content diagnosis, Studio only",
+   "coverage": "4 of 5",
+   "use": "yes",
+   "note": "Studio only"
+  },
+  {
+   "name": "Channel trailer, featured video and sections",
+   "why": "Channel page step",
+   "coverage": "3 of 5",
+   "use": "optional"
+  },
+  {
+   "name": "End screens and cards",
+   "why": "Per-video setup",
+   "coverage": "3 of 5",
+   "use": "optional",
+   "note": "Not in public API"
+  },
+  {
+   "name": "Traffic sources and search terms",
+   "why": "Studio report",
+   "coverage": "3 of 5",
+   "use": "optional"
+  },
+  {
+   "name": "Comments",
+   "why": "Audience signal",
+   "coverage": "3 of 5",
+   "use": "optional"
+  },
+  {
+   "name": "Channel keywords",
+   "why": "Hidden channel setting",
+   "coverage": "1 of 5",
+   "use": "optional"
+  },
+  {
+   "name": "Audit frequency (quarterly etc.)",
+   "why": "Common FAQ",
+   "coverage": "4 of 5",
+   "use": "yes"
+  },
+  {
+   "name": "Auditing someone else's channel",
+   "why": "Common FAQ",
+   "coverage": "3 of 5",
+   "use": "yes"
+  },
+  {
+   "name": "Competitor comparison",
+   "why": "Audit step on guides",
+   "coverage": "3 of 5",
+   "use": "optional",
+   "note": "Link to competitor tool"
+  },
+  {
+   "name": "Test & Compare (thumbnail/title tests)",
+   "why": "YouTube's own testing feature",
+   "coverage": "1 of 5",
+   "use": "optional"
+  },
+  {
+   "name": "Channel health score / audit score out of 100 or 50",
+   "why": "Headline output of tools",
+   "coverage": "2 of 5",
+   "use": "no (compliance)"
+  },
+  {
+   "name": "Likes-to-views or engagement ratios with benchmarks",
+   "why": "OutlierKit, CollabPals",
+   "coverage": "2 of 5",
+   "use": "no (compliance)"
+  },
+  {
+   "name": "Subscriber growth velocity / monthly trends",
+   "why": "Growth step",
+   "coverage": "2 of 5",
+   "use": "no (compliance)",
+   "note": "Needs history beyond 30 days"
+  },
+  {
+   "name": "Standout videos as multiple of channel average",
+   "why": "CollabPals",
+   "coverage": "1 of 5",
+   "use": "no (compliance)"
+  },
+  {
+   "name": "X of Y videos missing something counts",
+   "why": "Typical audit summary pattern",
+   "coverage": "0 of 5",
+   "use": "no (compliance)",
+   "note": "Use per-video notes instead"
+  }
+ ],
+ "facts": [
+  {
+   "fact": "Video title limit: 100 characters; < and > not allowed",
+   "source": "https://support.google.com/youtube/answer/57404"
+  },
+  {
+   "fact": "Video description limit: 5,000 characters",
+   "source": "https://support.google.com/youtube/answer/57404"
+  },
+  {
+   "fact": "Tags are capped at 500 characters total; separators count, tags with spaces count +2 for quotes; tags over 100 characters, single-character tags and duplicates are dropped",
+   "source": "https://developers.google.com/youtube/v3/docs/videos"
+  },
+  {
+   "fact": "Up to 3 hashtags show by the video title; with more than 60 hashtags YouTube ignores all of them",
+   "source": "https://support.google.com/youtube/answer/6390658"
+  },
+  {
+   "fact": "Chapters: first timestamp 00:00, at least 3 timestamps in ascending order, each chapter at least 10 seconds",
+   "source": "https://support.google.com/youtube/answer/9884579"
+  },
+  {
+   "fact": "Custom thumbnails: 3840x2160 recommended for videos (2160x3840 Shorts), min width 640 px, 16:9, JPG/PNG, up to 50 MB on desktop; requires a verified account",
+   "source": "https://support.google.com/youtube/answer/72431"
+  },
+  {
+   "fact": "End screens need a video of 25 seconds or longer",
+   "source": "https://support.google.com/youtube/answer/57404"
+  },
+  {
+   "fact": "Banner: minimum 2048x1152 px (16:9), safe area for text and logos 1235x338 px, file 6 MB or smaller, 2560x1440 recommended",
+   "source": "https://support.google.com/youtube/answer/10456525"
+  },
+  {
+   "fact": "Profile picture renders at 98x98 px; JPG, GIF (not animated), BMP or PNG; up to 15 MB",
+   "source": "https://support.google.com/youtube/answer/10456525"
+  },
+  {
+   "fact": "Video watermark: square, minimum 150x150 px, under 1 MB",
+   "source": "https://support.google.com/youtube/answer/10456525"
+  },
+  {
+   "fact": "Handles are 3-30 characters (letters, numbers, underscores, hyphens, periods), not case-sensitive, and form the URL youtube.com/@handle",
+   "source": "https://support.google.com/youtube/answer/11585688"
+  },
+  {
+   "fact": "Channel keywords (brandingSettings) are space-separated, multi-word ones in quotes, max 500 characters",
+   "source": "https://developers.google.com/youtube/v3/docs/channels"
+  },
+  {
+   "fact": "Impressions CTR = how often viewers watched after a registered impression; half of channels and videos have impressions CTR between 2% and 10%",
+   "source": "https://support.google.com/youtube/answer/7628154"
+  },
+  {
+   "fact": "YPP eligibility: 1,000 subscribers plus either 4,000 public long-form watch hours in the last 12 months or 10 million public Shorts views in the last 90 days; Shorts Feed watch hours do not count toward the 4,000",
+   "source": "https://support.google.com/youtube/answer/72851"
+  }
+ ],
+ "unverified": [
+  {
+   "claim": "Channel description limit 1,000 characters; up to 12 featured sections; up to 5 banner links",
+   "seen_at": "https://sproutsocial.com/insights/youtube-audit/"
+  },
+  {
+   "claim": "No more than 15 tags per video; Community tab at 500+ subscribers; first 86 characters of About show on desktop",
+   "seen_at": "https://outlierkit.com/resources/how-to-audit-a-youtube-channel"
+  },
+  {
+   "claim": "About 90% of top-performing videos use custom thumbnails",
+   "seen_at": "https://sproutsocial.com/insights/youtube-audit/"
+  }
+ ],
+ "faq_common": [
+  "How do I audit my YouTube channel?",
+  "Can I audit someone else's YouTube channel?",
+  "How often should I audit my YouTube channel?",
+  "What should a YouTube channel audit include?",
+  "What is a good CTR or audience retention on YouTube?",
+  "Should I audit Shorts separately from long videos?",
+  "Is the channel audit free?",
+  "How long should I wait before judging a change?"
+ ],
+ "blocks": [
+  "step-by-step checklist (5 of 5)",
+  "FAQ (4 of 5)",
+  "what the audit checks list (4 of 5)",
+  "sample audit / example output (2 of 5)",
+  "scorecard explanation (2 of 5)",
+  "common mistakes (1 of 5)",
+  "tool list (2 of 5)"
+ ]
+}

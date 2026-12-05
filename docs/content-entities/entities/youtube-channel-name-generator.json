@@ -1,0 +1,77 @@
+{
+  "slug": "youtube-channel-name-generator",
+  "keyword": "youtube channel name generator",
+  "keyword_note": "Close call. Hootsuite, Wix, Ahrefs and Canva use 'YouTube name generator' in the H1/URL; Buffer, vidIQ and Mighty Networks use 'YouTube channel name generator'. Evidence is split, so keep the candidate and use 'YouTube name generator' prominently as a variant (H2 or intro).",
+  "variants": [
+    "youtube name generator",
+    "AI youtube channel name generator",
+    "youtube channel name ideas",
+    "youtube username generator",
+    "youtube handle ideas",
+    "how to choose a youtube channel name"
+  ],
+  "pages_read": [
+    {"url": "https://www.hootsuite.com/social-media-tools/youtube-name-generator", "h1": "Stand out in your niche with this YouTube name generator", "h2": ["What is a YouTube name generator?", "How to use this YouTube channel name generator", "How to choose the best YouTube username"], "faq": []},
+    {"url": "https://buffer.com/free-tools/youtube-name-generator", "h1": "YouTube Channel Name Generator", "h2": ["Why use Buffer's AI YouTube channel name generator?", "FAQs"], "faq": ["What makes a good YouTube channel name?", "How long can a YouTube channel name be?", "Can I change my YouTube channel name later?", "How do I check if a YouTube channel name is already taken?", "Should my YouTube channel name match my other social media accounts?"]},
+    {"url": "https://vidiq.com/youtube-name-generator/", "h1": "AI YouTube Channel Name Generator", "h2": ["Why are YouTube Channel Names important?", "YouTube Channel Name best practices", "How to Pick a Good YouTube Channel Name?", "What are the Rules for Channel Names on YouTube?", "Want to Change Your Channel Name?"], "faq": ["How to Pick a Good YouTube Channel Name?", "What are the Rules for Channel Names on YouTube?", "How can I create a good YouTube gaming channel name?"]},
+    {"url": "https://www.wix.com/tools/business-name-generator/industry/youtube-name-generator", "h1": "YouTube Name Generator", "h2": ["Examples from the AI YouTube Channel Name Generator", "YouTube name ideas to spark your creativity", "What makes a good YouTube name?", "How to come up with your YouTube channel name", "FAQ"], "faq": ["What's the difference between YouTube channel names, usernames and handles?", "How do I know if my YouTube channel name is taken?", "Can you change your YouTube channel name later?", "Can two YouTubers have the same name?", "Why is it important to have a catchy name?"]},
+    {"url": "https://ahrefs.com/writing-tools/youtube-name-generator", "h1": "Free AI YouTube Name Generator", "h2": ["Use cases of Ahrefs' YouTube Name Generator", "The technology behind Ahrefs' YouTube Name Generator"], "faq": []}
+  ],
+  "entities": [
+    {"name": "niche", "why": "Name should signal what the channel covers", "coverage": "5 of 5", "use": "yes", "note": ""},
+    {"name": "branding / brand name", "why": "Main argument for a good name", "coverage": "5 of 5", "use": "yes", "note": ""},
+    {"name": "consistency across social platforms", "why": "Recurring FAQ", "coverage": "4 of 5", "use": "yes", "note": ""},
+    {"name": "keywords in the name", "why": "Optional input on most tools", "coverage": "4 of 5", "use": "yes", "note": ""},
+    {"name": "short, memorable, easy to spell", "why": "Top best practice", "coverage": "4 of 5", "use": "yes", "note": "Avoid stating a 'successful channels use X characters' number"},
+    {"name": "handle (@handle) and youtube.com/@ URL", "why": "Name is not unique, handle is; users confuse them", "coverage": "3 of 5", "use": "yes", "note": ""},
+    {"name": "channel name vs handle vs username", "why": "Wix FAQ; core confusion", "coverage": "2 of 5", "use": "yes", "note": ""},
+    {"name": "handle rules (3-30 characters, allowed characters)", "why": "Hard rules nobody in the top 5 states", "coverage": "0 of 5", "use": "yes", "note": "Differentiator, official source"},
+    {"name": "availability check (search YouTube, try youtube.com/@name)", "why": "Recurring FAQ", "coverage": "3 of 5", "use": "yes", "note": "Manual check guidance; any live check must follow API rules"},
+    {"name": "changing the name later (2 times in 14 days)", "why": "Recurring FAQ; Buffer states a wrong rule", "coverage": "3 of 5", "use": "yes", "note": "Use official rule only"},
+    {"name": "verification badge removed on name change", "why": "Important consequence, not mentioned by competitors", "coverage": "0 of 5", "use": "yes", "note": ""},
+    {"name": "avoid numbers and special characters", "why": "Common tip", "coverage": "2 of 5", "use": "yes", "note": ""},
+    {"name": "Community Guidelines apply to names", "why": "Rule for names and handles", "coverage": "2 of 5", "use": "yes", "note": ""},
+    {"name": "channel name length limit", "why": "Buffer and vidIQ FAQ", "coverage": "2 of 5", "use": "optional", "note": "100-char claim not confirmed on an official page; do not state a number"},
+    {"name": "name ideas / examples by niche (gaming etc.)", "why": "Wix lists 20 names, vidIQ gaming tips", "coverage": "2 of 5", "use": "yes", "note": ""},
+    {"name": "tone (playful, professional, minimal, creative)", "why": "Input option", "coverage": "1 of 5", "use": "optional", "note": ""},
+    {"name": "alliteration / rhymes / wordplay", "why": "Naming technique", "coverage": "1 of 5", "use": "optional", "note": ""},
+    {"name": "domain name / website, logo", "why": "Wix angle", "coverage": "1 of 5", "use": "optional", "note": ""},
+    {"name": "trademark check", "why": "Real risk for brand names", "coverage": "0 of 5", "use": "optional", "note": "Advise generally, no legal claims"},
+    {"name": "personal vs business channel", "why": "Hootsuite input", "coverage": "1 of 5", "use": "optional", "note": ""}
+  ],
+  "facts": [
+    {"fact": "You can change your channel name twice within a 14-day period.", "source": "https://support.google.com/youtube/answer/2657964?hl=en"},
+    {"fact": "You can change your handle twice within a 14-day period.", "source": "https://support.google.com/youtube/answer/2657964?hl=en"},
+    {"fact": "Changing the channel name removes the verification badge; the new name may take a few days to show across YouTube.", "source": "https://support.google.com/youtube/answer/2657964?hl=en"},
+    {"fact": "If the name won't update, delete any channel name translations first.", "source": "https://support.google.com/youtube/answer/2657964?hl=en"},
+    {"fact": "Handles are 3-30 characters (Han/Hangul 1-10; Ethiopic, Hiragana, Katakana 2-20).", "source": "https://support.google.com/youtube/answer/11585688?hl=en"},
+    {"fact": "Handles may use letters or numbers plus underscores, hyphens, periods and Latin middle dots; separators can't be first or last; handles aren't case-sensitive.", "source": "https://support.google.com/youtube/answer/11585688?hl=en"},
+    {"fact": "Handles must be unique, not URL-like or phone-number-like, follow Community Guidelines, and can't be sold or transferred.", "source": "https://support.google.com/youtube/answer/11585688?hl=en"},
+    {"fact": "A handle starts with @ and becomes the channel URL (youtube.com/@handle).", "source": "https://support.google.com/youtube/answer/11585688?hl=en"},
+    {"fact": "Channel description can be up to 1,000 characters.", "source": "https://developers.google.com/youtube/v3/docs/channels"}
+  ],
+  "unverified": [
+    {"claim": "Channel names can be up to 100 characters", "seen_at": "https://buffer.com/free-tools/youtube-name-generator"},
+    {"claim": "Up to three name changes within a 90-day period (conflicts with official 2 per 14 days)", "seen_at": "https://buffer.com/free-tools/youtube-name-generator"},
+    {"claim": "Most successful channels use names of 3 to 20 characters", "seen_at": "https://buffer.com/free-tools/youtube-name-generator"},
+    {"claim": "Two channels can have the same display name", "seen_at": "https://www.wix.com/tools/business-name-generator/industry/youtube-name-generator"}
+  ],
+  "faq_common": [
+    "What makes a good YouTube channel name?",
+    "How long can a YouTube channel name be?",
+    "Can I change my YouTube channel name later?",
+    "How do I check if a YouTube channel name is taken?",
+    "What's the difference between a channel name and a handle?",
+    "Can two YouTube channels have the same name?",
+    "Should my channel name match my other social accounts?",
+    "How do I come up with a gaming channel name?"
+  ],
+  "blocks": [
+    "how-to steps (2 of 5)",
+    "best-practice tips list (4 of 5)",
+    "FAQ section (3 of 5)",
+    "example names / name idea lists (2 of 5)",
+    "use cases (1 of 5)",
+    "related tools links (4 of 5)"
+  ]
+}

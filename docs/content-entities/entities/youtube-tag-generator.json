@@ -1,0 +1,102 @@
+{
+  "slug": "youtube-tag-generator",
+  "keyword": "youtube tag generator",
+  "keyword_note": "Candidate confirmed. Singular 'YouTube Tag Generator' is the H1/title wording on almost every top result (vidIQ, Keywords Everywhere, Comment Picker, CoSchedule, ryrob, CapCut). 'tags generator' appears only in Chrome Web Store / Product Hunt listings.",
+  "variants": [
+    "free youtube tag generator",
+    "youtube tags generator",
+    "ai youtube tag generator",
+    "generate youtube tags",
+    "seo-friendly youtube tags",
+    "youtube video tags"
+  ],
+  "pages_read": [
+    {
+      "url": "https://keywordseverywhere.com/tools/youtube-tag-generator/",
+      "h1": "YouTube Tag Generator",
+      "h2": ["How it works", "What you will see", "Frequently asked questions", "Related tools"],
+      "faq": ["What are YouTube tags?", "How do I add these tags to my video?", "How many tags should I use?", "Do tags still matter for YouTube SEO?", "Where do the tag ideas come from?", "Is the YouTube tag generator free?", "Can I generate tags in another language?"]
+    },
+    {
+      "url": "https://ryrob.com/youtube-tag-generator/",
+      "h1": "Free YouTube Tag Generator: Get SEO-Friendly YouTube Tags (Copy & Paste)",
+      "h2": ["How to Use the Free YouTube Tag Generator", "What Are YouTube Tags?", "Are YouTube Tags Still Worth Using?", "How Many YouTube Tags Should You Use?", "YouTube Tags vs. Hashtags vs. Categories", "5 YouTube Tag Best Practices", "Common YouTube Tag Mistakes to Avoid", "Where YouTube Tags Fit in Your Full Video SEO Workflow", "FAQs"],
+      "faq": ["What tags are best for YouTube?", "How do tags help on YouTube?", "Do I need both tags and hashtags?", "What's the YouTube tag character limit?", "Do YouTube tags work for Shorts?", "Can I see other YouTubers' tags?"]
+    },
+    {
+      "url": "https://coschedule.com/youtube-tag-generator",
+      "h1": "The #1 Free YouTube Tag Generator",
+      "h2": ["What Is A YouTube Tag Generator?", "How To Use The YouTube Tag Generator", "Why You Should Add Tags To Your Videos", "Benefits Of Using A YouTube Tag Generator", "Best Practices & FAQs", "How To Add Tags To Your YouTube Videos"],
+      "faq": ["What are YouTube video tags?", "How many tags should I include on each video?", "What types of tags should I add?", "Can I use the same tags for all my videos?", "How long should YouTube tags be?", "Can I add tags after I upload?"]
+    },
+    {
+      "url": "https://commentpicker.com/youtube-tag-generator.php",
+      "h1": "YouTube Tag Generator",
+      "h2": ["Generate YouTube Tags", "How to generate YouTube tags?", "Frequently Asked Questions", "More YouTube Tools"],
+      "faq": ["Is YouTube Tag Generator free to use?", "How does the YouTube Tag Generator create tags?", "How to add YouTube tags to a video or Short?", "What is the limit of YouTube tags on a YouTube video?", "Do you have an API to generate YouTube tags?"]
+    },
+    {
+      "url": "https://capcut.com/resource/youtube-tag-generator",
+      "h1": "YouTube Tag Generator: Find The Best Tags for Your Video in Seconds",
+      "h2": ["7 key considerations when selecting a YouTube tag creator", "5 best tag creators for YouTube", "Why is a YouTube tag important", "Best practices for YouTube video tags", "FAQs"],
+      "faq": ["Which is the best YouTube video tag generator?", "Is there a free YouTube tag generator?", "Is a YouTube tag generator the same as a Shorts tag generator?", "How often should I update my YouTube tags?"]
+    }
+  ],
+  "entities": [
+    {"name": "500-character tags limit", "why": "Hard constraint the generated list must fit; most-asked FAQ", "coverage": "4 of 5", "use": "yes", "note": "Total across all tags, not per tag. Official: spaces and quotes count (see facts)."},
+    {"name": "YouTube Studio (Details > Show more > Tags)", "why": "Where users paste the output; every how-to block ends here", "coverage": "4 of 5", "use": "yes", "note": ""},
+    {"name": "Tags play a minimal role in discovery", "why": "Honest framing YouTube itself states; top pages quote it", "coverage": "3 of 5", "use": "yes", "note": "Title, thumbnail, description matter more (official)."},
+    {"name": "Commonly misspelled topics", "why": "The one use case YouTube names for tags", "coverage": "2 of 5", "use": "yes", "note": ""},
+    {"name": "Metadata (title, description, thumbnail, category)", "why": "Places tags inside the full upload metadata", "coverage": "4 of 5", "use": "yes", "note": ""},
+    {"name": "Tags vs hashtags", "why": "Frequent confusion; hashtags are public and clickable, tags are not shown on the watch page", "coverage": "3 of 5", "use": "yes", "note": "Link to hashtag generator."},
+    {"name": "Broad vs specific / long-tail tags", "why": "Standard structure of a good tag set", "coverage": "4 of 5", "use": "yes", "note": ""},
+    {"name": "Main / focus keyword as first tag", "why": "Ordering advice repeated across pages", "coverage": "3 of 5", "use": "yes", "note": ""},
+    {"name": "Recommended tag count", "why": "Common FAQ; ranges vary (5-8, 5-15, 10-20)", "coverage": "4 of 5", "use": "yes", "note": "Present as a range, no official number exists."},
+    {"name": "YouTube Shorts", "why": "Users ask if tags work on Shorts", "coverage": "3 of 5", "use": "yes", "note": ""},
+    {"name": "Spam / excessive tags in description", "why": "Official policy warning; avoid stuffing", "coverage": "2 of 5", "use": "yes", "note": ""},
+    {"name": "Copy all (comma-separated)", "why": "Output format users expect for pasting", "coverage": "4 of 5", "use": "yes", "note": ""},
+    {"name": "Editing tags after upload", "why": "FAQ: tags can be changed any time", "coverage": "2 of 5", "use": "optional", "note": ""},
+    {"name": "Branded / channel-name tags", "why": "Part of tag-mix formulas", "coverage": "1 of 5", "use": "optional", "note": ""},
+    {"name": "Language of tags", "why": "Multilingual generation is a selling point", "coverage": "3 of 5", "use": "optional", "note": ""},
+    {"name": "Tag extractor / competitor tags", "why": "Natural next step; cross-link", "coverage": "3 of 5", "use": "optional", "note": "Link to our extractor."},
+    {"name": "Video category", "why": "Separate metadata field often confused with tags", "coverage": "1 of 5", "use": "optional", "note": ""},
+    {"name": "Search volume / CPC per tag", "why": "Some tools enrich tags with keyword data", "coverage": "2 of 5", "use": "optional", "note": "Only if we show Google Ads data; never a score."},
+    {"name": "Tag score / tag ranker / competition score", "why": "Sold by some listed tools", "coverage": "1 of 5", "use": "no", "note": "no (compliance)"},
+    {"name": "Periodic tag updates / tracking", "why": "CapCut suggests updating every 3 months", "coverage": "1 of 5", "use": "no", "note": "no (compliance) if it implies long-term tracking"}
+  ],
+  "facts": [
+    {"fact": "Tags play a minimal role in a video's discovery; title, thumbnail and description are more important metadata.", "source": "https://support.google.com/youtube/answer/146402?hl=en"},
+    {"fact": "Tags can be useful if the video's content is commonly misspelled.", "source": "https://support.google.com/youtube/answer/146402?hl=en"},
+    {"fact": "New upload: add tags in the Details step via MORE OPTIONS; existing video: click SHOW MORE. Tags can also be edited in the YouTube mobile app.", "source": "https://support.google.com/youtube/answer/146402?hl=en"},
+    {"fact": "Adding excessive tags to a video description is against YouTube's policies on spam, deceptive practices and scams.", "source": "https://support.google.com/youtube/answer/146402?hl=en"},
+    {"fact": "snippet.tags has a maximum total length of 500 characters; separators count, and a tag containing a space counts as quoted (+2 characters).", "source": "https://developers.google.com/youtube/v3/docs/videos"},
+    {"fact": "Tags over 100 characters, single-character ASCII/Latin-1 tags and duplicates are silently dropped.", "source": "https://developers.google.com/youtube/v3/docs/videos"}
+  ],
+  "unverified": [
+    {"claim": "Individual tags should be about 30 characters max", "seen_at": "https://ryrob.com/youtube-tag-generator/"},
+    {"claim": "Tags are not visible to viewers on the watch page", "seen_at": "https://ryrob.com/youtube-tag-generator/"},
+    {"claim": "Use 5 to 8 tags per video", "seen_at": "https://coschedule.com/youtube-tag-generator"},
+    {"claim": "Update tags about every 3 months", "seen_at": "https://capcut.com/resource/youtube-tag-generator"}
+  ],
+  "faq_common": [
+    "what are youtube tags",
+    "how many tags should i use on youtube",
+    "what is the youtube tag character limit",
+    "do youtube tags still matter",
+    "how to add tags to a youtube video",
+    "do tags work for youtube shorts",
+    "what is the difference between tags and hashtags on youtube",
+    "is the youtube tag generator free",
+    "can i see other youtubers' tags"
+  ],
+  "blocks": [
+    "how-to-use steps (5 of 5)",
+    "how to add tags in YouTube Studio steps (4 of 5)",
+    "FAQ (5 of 5)",
+    "best practices / mistakes list (3 of 5)",
+    "tags vs hashtags comparison (2 of 5)",
+    "related tools links (4 of 5)",
+    "example tag set or screenshot (2 of 5)",
+    "tool roundup / alternatives (1 of 5)"
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "slug": "youtube-thumbnail-preview",
+  "keyword": "youtube thumbnail preview",
+  "keyword_note": "Keep 'youtube thumbnail preview' as main, but 'youtube thumbnail tester' is a strong co-equal variant: in its SERP most tool H1s say 'Tester' (Snappa, Keywords Everywhere, OutlierKit) or combine both (TubeBuddy 'Preview & Tester', Wayin 'Tester & Previewer'). The 'preview' SERP is thinner (vidIQ plus many Chrome extensions). Suggest an H1/title that holds both words. Watch the word 'tester': it implies A/B testing, which top pages separate from YouTube Studio's Test & compare.",
+  "variants": ["youtube thumbnail tester", "youtube thumbnail preview tool", "thumbnail preview & tester", "test youtube thumbnail before upload", "youtube thumbnail checker", "preview youtube thumbnail"],
+  "pages_read": [
+    {"url": "https://vidiq.com/youtube-thumbnail-preview/", "h1": "Preview Your YouTube Thumbnail Before You Publish", "h2": ["See Your Thumbnail Where Viewers See It", "How to Preview a YouTube Thumbnail", "Preview Every Important YouTube Placement (search, suggested, mobile, TV)", "Your Thumbnail Preview Checklist", "FAQ"], "faq": ["How can I preview a thumbnail before publishing?", "Is it free?", "Do you store my uploaded thumbnail?", "What size should a thumbnail be?", "Can I create or edit a thumbnail here?", "Does this show my real search results?"]},
+    {"url": "https://snappa.com/tools/youtube-thumbnail-tester", "h1": "YouTube Thumbnail Tester", "h2": ["Every size, side by side", "How to test a YouTube thumbnail", "What YouTube covers on your thumbnail (time badge, progress bar, hover icons, smallest size)", "FAQ"], "faq": ["Can I preview before I upload?", "Is this the same as YouTube's Test & compare?", "Does it give my thumbnail a score?", "What size should a thumbnail be?", "Can I grab the thumbnail from another video?", "Are my images uploaded anywhere?", "Is it free?"]},
+    {"url": "https://tubebuddy.com/thumbnail-preview", "h1": "YouTube Thumbnail Preview & Tester Tool", "h2": ["Features (Instantly Preview, Run A/B Tests, Actionable Insights, Mockups)", "Why Use the Thumbnail Preview & Tester?", "FAQs"], "faq": ["What is the thumbnail preview tool?", "How does the tester work?", "Why compare thumbnails?", "Can I preview mobile views?", "Are these tools free?", "How often should I update thumbnails?", "Best thumbnail size?"]},
+    {"url": "https://keywordseverywhere.com/tools/youtube-thumbnail-tester/", "h1": "YouTube Thumbnail Tester", "h2": ["How it works", "What you will see", "FAQ"], "faq": ["How do I test a thumbnail before uploading?", "What sizes does YouTube actually show thumbnails at?", "How is this different from Studio's Test & compare?", "What makes a thumbnail readable at small sizes?", "What are the thumbnail requirements?", "Can I A/B test here?", "Are my images uploaded?", "Why does it look cropped in the Shorts shelf?"]},
+    {"url": "https://outlierkit.com/free-tools/youtube-thumbnail-tester", "h1": "YouTube Thumbnail Tester", "h2": ["Where the tester gets its feed", "Official upload spec", "How small it gets", "How to test before you publish", "Preview tool vs YouTube's Test & Compare", "FAQ"], "faq": ["How do I test before upload?", "What size should a thumbnail be?", "Does it upload my thumbnail?", "Where do the other feed videos come from?", "Is a preview the same as an A/B test?", "How do I A/B test on YouTube itself?", "Can I compare 2-3 thumbnails?", "Why does it look different on mobile and dark mode?", "How small does a thumbnail get?", "Why was my thumbnail rejected or blurry?", "Can I preview Shorts thumbnails?"]}
+  ],
+  "entities": [
+    {"name": "Placements: home feed, search results, suggested / Up next sidebar, mobile feed", "why": "Core promise: see the thumbnail where viewers see it", "coverage": "5 of 5", "use": "yes", "note": "Home 4 of 5, search 4 of 5, sidebar 5 of 5, mobile 5 of 5"},
+    {"name": "TV / channel page views", "why": "Extra placements", "coverage": "2 of 5", "use": "optional", "note": ""},
+    {"name": "Dark mode / light mode", "why": "Thumbnail contrast changes on dark background", "coverage": "4 of 5", "use": "yes", "note": ""},
+    {"name": "Shorts shelf (9:16 crop)", "why": "Shorts thumbnails crop differently", "coverage": "2 of 5", "use": "optional", "note": "Only if our tool renders it"},
+    {"name": "Small rendered size (sidebar about 168 px wide)", "why": "Readability at the smallest size", "coverage": "3 of 5", "use": "yes", "note": "Pixel widths are competitor measurements, keep as approximate"},
+    {"name": "UI overlays: duration/time badge, progress bar, hover icons", "why": "Elements that cover thumbnail corners", "coverage": "3 of 5", "use": "yes", "note": ""},
+    {"name": "Title alongside thumbnail (the 'package')", "why": "Viewers judge title plus thumbnail together", "coverage": "5 of 5", "use": "yes", "note": "Title 100-character limit is official"},
+    {"name": "Channel name and avatar in mockup", "why": "Realistic preview", "coverage": "3 of 5", "use": "optional", "note": ""},
+    {"name": "Compare several versions side by side", "why": "Pick between variants before upload", "coverage": "4 of 5", "use": "yes", "note": "Visual comparison only, no winner score"},
+    {"name": "YouTube Studio Test & compare (A/B testing)", "why": "Users confuse preview with real A/B test", "coverage": "4 of 5", "use": "yes", "note": "Explain difference: Studio tests up to 3 titles/thumbnails with real viewers, winner by watch time"},
+    {"name": "CTR / impressions click-through rate", "why": "Why thumbnails matter", "coverage": "4 of 5", "use": "yes", "note": "Do not claim the preview predicts CTR"},
+    {"name": "Impressions", "why": "Thumbnails are seen as impressions", "coverage": "1 of 5", "use": "optional", "note": ""},
+    {"name": "Thumbnail spec: 16:9, 3840x2160 recommended, 640 px min width, JPG/PNG, 50 MB", "why": "Every page gives the size", "coverage": "5 of 5", "use": "yes", "note": "1280x720 still common (3 of 5)"},
+    {"name": "Privacy: image stays in browser, not uploaded", "why": "Trust for unreleased thumbnails", "coverage": "4 of 5", "use": "yes", "note": "Only if true for our tool"},
+    {"name": "Real search results / niche feed with competitor thumbnails", "why": "Context of competing videos", "coverage": "3 of 5", "use": "optional", "note": "If shown via API, do not store; no outlier scores"},
+    {"name": "Text readability at small sizes", "why": "Common failure", "coverage": "3 of 5", "use": "yes", "note": ""},
+    {"name": "Pre-publish checklist", "why": "vidIQ yes/no self-check", "coverage": "1 of 5", "use": "optional", "note": "No score"},
+    {"name": "Thumbnail score / rating / 'actionable insights' grade", "why": "Some sell scoring", "coverage": "1 of 5", "use": "no", "note": "no (compliance). Snappa and Keywords Everywhere explicitly refuse to score; OutlierKit 'outlier scores' on feed videos also no"},
+    {"name": "Custom thumbnail eligibility (verified account)", "why": "Users can't upload if unverified", "coverage": "0 of 5", "use": "optional", "note": "Official fact"},
+    {"name": "Thumbnail policy (Community Guidelines, misleading thumbnails)", "why": "Rejection reasons FAQ", "coverage": "1 of 5", "use": "optional", "note": ""},
+    {"name": "Free, no signup", "why": "Intent", "coverage": "5 of 5", "use": "yes", "note": ""}
+  ],
+  "facts": [
+    {"fact": "Test & compare lets creators test up to 3 titles and thumbnails; the option with the highest watch time is shown to all viewers; results can be Performed Same or Inconclusive", "source": "https://support.google.com/youtube/answer/13861714?hl=en"},
+    {"fact": "Test & compare is desktop-only in YouTube Studio, requires advanced features, tests complete within two weeks; not available for Shorts, scheduled lives, premieres (until ended), made for kids, mature audience or private videos", "source": "https://support.google.com/youtube/answer/13861714?hl=en"},
+    {"fact": "Recommended thumbnail: 3840x2160 for videos, 2160x3840 for Shorts; minimum width 640 px (videos) / minimum height 640 px (Shorts); 16:9 for videos, 9:16 for Shorts, 1:1 for podcast playlists; JPG or PNG", "source": "https://support.google.com/youtube/answer/72431?hl=en"},
+    {"fact": "File limits: 50 MB on desktop for video, Shorts and podcast thumbnails; on mobile 50 MB for video thumbnails, 10 MB for podcasts", "source": "https://support.google.com/youtube/answer/72431?hl=en"},
+    {"fact": "Vertical videos with 16:9 thumbnails get an auto-generated 4:5 thumbnail on home, explore and subscriptions", "source": "https://support.google.com/youtube/answer/72431?hl=en"},
+    {"fact": "Custom thumbnail upload requires a verified account; thumbnails must follow Community Guidelines and violations can lead to a strike", "source": "https://support.google.com/youtube/answer/72431?hl=en"},
+    {"fact": "Impressions CTR measures how often viewers watched a video after seeing a registered impression; half of channels and videos have impressions CTR between 2% and 10%; impressions on external sites or end screens are not counted", "source": "https://support.google.com/youtube/answer/7628154?hl=en"},
+    {"fact": "Video titles have a 100-character limit", "source": "https://support.google.com/youtube/answer/57404?hl=en"}
+  ],
+  "unverified": [
+    {"claim": "Mobile upload limit is 2 MB (official page now says 50 MB for video thumbnails on mobile)", "seen_at": "https://keywordseverywhere.com/tools/youtube-thumbnail-tester/"},
+    {"claim": "Rendered sizes: about 360x202 home/search, about 168x94 sidebar", "seen_at": "https://keywordseverywhere.com/tools/youtube-thumbnail-tester/"},
+    {"claim": "Text should be at least 24 px tall in a 720 px frame", "seen_at": "https://keywordseverywhere.com/tools/youtube-thumbnail-tester/"},
+    {"claim": "1280x720 is the best thumbnail size", "seen_at": "https://tubebuddy.com/thumbnail-preview"}
+  ],
+  "faq_common": [
+    "How do I preview a YouTube thumbnail before uploading?",
+    "What size should a YouTube thumbnail be?",
+    "Is a thumbnail preview the same as YouTube's Test & compare?",
+    "How do I A/B test thumbnails on YouTube?",
+    "Does my thumbnail look different on mobile or in dark mode?",
+    "How small does a YouTube thumbnail get?",
+    "Are my images uploaded or stored?",
+    "Can I compare several thumbnails at once?",
+    "Is the thumbnail preview tool free?"
+  ],
+  "blocks": ["upload area plus mock feed (5 of 5)", "how-to steps, 3-5 steps (3 of 5)", "placement cards or list (4 of 5)", "FAQ (5 of 5)", "size/spec section or table (4 of 5)", "preview vs Test & compare comparison (3 of 5, one as table)", "overlay elements list (2 of 5)", "checklist (1 of 5)", "related tools links (4 of 5)"]
+}

@@ -1,0 +1,1239 @@
+{
+  "youtube-niche-check": {
+    "keyword": "youtube niche checker",
+    "core": "niche checker",
+    "variants": [
+      "youtube niche finder",
+      "youtube niche analyzer",
+      "find a youtube niche",
+      "how to choose a youtube niche",
+      "check a youtube niche",
+      "youtube niche research tool"
+    ],
+    "targets": "exact 'youtube niche checker' 6-10 per 1000 words (now 2.6 in 1554 rendered words, 4 uses); 2 uses in H1 + subtitle + first lines (now 1); 4-6 H2/H3 headings with the keyword, 'niche checker' or a variant (now 0 of 19, widget headings included); 3-5 FAQ questions with the keyword or a variant (now 2 of 11).",
+    "entities": [
+      "Search demand (YouTube autocomplete, related searches): Core question of any niche check: do people look for this topic",
+      "Competition / saturation (how crowded): Second core question; pages describe crowded vs open niches",
+      "Sub-niche: Pages push narrowing a broad topic into a specific angle",
+      "Size of top channels in the niche (subscriber counts): Main evidence for how crowded a niche is",
+      "Monetization potential (ads, sponsors, affiliate, products): Users want to know if a niche can pay",
+      "RPM: Creator earnings per 1,000 views; frequent FAQ",
+      "YouTube Shorts niches: Several pages cover Shorts-only niches",
+      "Content formats and video ideas in the niche: Pages move from niche to what to film",
+      "Data source: YouTube Data API, live data: Trust FAQ: where the numbers come from"
+    ],
+    "facts": [
+      "YPP eligibility: 1,000 subscribers plus either 4,000 public long-form watch hours in the last 12 months or 10 million public Shorts views in the last 90 days; Shorts Feed watch hours do not count toward the 4,000 (source: https://support.google.com/youtube/answer/72851)",
+      "RPM = creator revenue per 1,000 views, after YouTube's revenue share, includes ads, memberships, Premium, Super Chat and Super Stickers (source: https://support.google.com/youtube/answer/9314357)",
+      "CPM = what advertisers spend per 1,000 ad impressions, before revenue share, ads and Premium only; CPM is advertiser-side, RPM creator-side (source: https://support.google.com/youtube/answer/9314357)",
+      "Creators get 55% of net ad revenue on Watch Page (long-form) and 45% of allocated revenue on Shorts (source: https://support.google.com/youtube/answer/72902)",
+      "Public subscriberCount is rounded down to three significant figures; channels can hide it (hiddenSubscriberCount) (source: https://developers.google.com/youtube/v3/docs/channels)",
+      "search.list order options: date, rating, relevance, title, videoCount, viewCount; publishedAfter/publishedBefore take RFC 3339 timestamps (source: https://developers.google.com/youtube/v3/docs/search/list)"
+    ],
+    "do_not_state": [
+      "Per-niche RPM ranges (e.g. personal finance about $4.80-$12.80, gaming about $2.40-$6.40)",
+      "YouTube does not publish search volume"
+    ],
+    "faq_common": [
+      "What is a YouTube niche?",
+      "How do I check a YouTube niche before starting a channel?",
+      "How do I know if a YouTube niche is too saturated?",
+      "What are the most profitable YouTube niches?",
+      "How much does YouTube pay per 1,000 views?",
+      "What is a sub-niche?",
+      "Can I find niches for YouTube Shorts?",
+      "Can I start a faceless YouTube channel?"
+    ],
+    "tasks": [
+      "Reach the targets by rewording existing headings, subtitle, block intros, FAQ questions and answers. Add at most 2 new FAQ items and no new sections.",
+      "Cover the listed entities where they fit existing blocks; one sentence each is enough.",
+      "Entities describe the topic, not our features. Never claim the tool does something unless the page source already says so (no new filters, modes, exports, history, scores).",
+      "State platform facts only from 'Verified facts'. Never state anything from 'Do not state'.",
+      "Use each variant at least once where it reads naturally.",
+      "Google's top for this query is titled 'YouTube Niche Finder' and 'Niche Analyzer'. Use 'youtube niche finder' as the strongest variant in at least 2 headings and 2 FAQ questions. Do not change the H1 or metadata.",
+      "Competitors sell a 0-100 viability score. Say plainly that this tool gives a verdict and the raw evidence, not a score."
+    ],
+    "keyword_note": "The SERP for 'youtube niche checker' returns almost only 'YouTube Niche Finder' pages (vidIQ, CollabPals, AllyHub H1s) or 'Niche Analyzer' (TubeLab, NicheProwler); no top result uses 'checker' in the H1. Evidence for 'youtube niche finder' as the dominant phrasing is strong; consider it as the primary keyword with 'niche checker' as a secondary variant."
+  },
+  "youtube-outlier-finder": {
+    "keyword": "youtube outlier finder",
+    "core": "outlier finder",
+    "variants": [
+      "youtube outlier videos",
+      "find outlier videos on youtube",
+      "outlier video finder",
+      "youtube outliers",
+      "viral video finder",
+      "videos that beat their channel"
+    ],
+    "targets": "exact 'youtube outlier finder' 6-10 per 1000 words (now 1.3 in 1571 rendered words, 2 uses); 2 uses in H1 + subtitle + first lines (now 1); 4-6 H2/H3 headings with the keyword, 'outlier finder' or a variant (now 1 of 9, widget headings included); 3-5 FAQ questions with the keyword or a variant (now 1 of 10).",
+    "entities": [
+      "Outlier video (definition): A video that performs far above its own channel's usual level; every page defines it",
+      "Publish date and video age: Fresh uploads need context; several exclude very new videos",
+      "Shorts vs long-form separated: Shorts views skew comparisons",
+      "Input formats: @handle, channel URL, channel ID: How users start",
+      "Turning outliers into ideas (title, thumbnail, format, hook patterns): The payoff users want",
+      "YouTube Data API / no API key needed: Trust and setup FAQ"
+    ],
+    "facts": [
+      "A view is counted in viewCount when a video starts playing, including autoplay and hover-to-play (source: https://developers.google.com/youtube/v3/docs/videos)",
+      "Public subscriberCount is rounded down to three significant figures; channels can hide it (hiddenSubscriberCount) (source: https://developers.google.com/youtube/v3/docs/channels)",
+      "Channel videoCount counts public videos only (private and unlisted excluded) (source: https://developers.google.com/youtube/v3/docs/channels)",
+      "search.list order options: date, rating, relevance, title, videoCount, viewCount; publishedAfter/publishedBefore take RFC 3339 timestamps (source: https://developers.google.com/youtube/v3/docs/search/list)",
+      "Each channel has an uploads playlist (contentDetails.relatedPlaylists.uploads) listing its uploaded videos (source: https://developers.google.com/youtube/v3/docs/channels)",
+      "dislikeCount has been private since December 13, 2021; only the video owner can see it (source: https://developers.google.com/youtube/v3/docs/videos)"
+    ],
+    "do_not_state": [
+      "The public channel feed exposes only the 15 most recent uploads",
+      "Uploads-list view counts are rounded (e.g. 120K) while search shows exact views"
+    ],
+    "faq_common": [
+      "What is an outlier video on YouTube?",
+      "How do you find outlier videos on YouTube?",
+      "Why use the median instead of the average?",
+      "Does it work for YouTube Shorts?",
+      "Can I search by keyword instead of a channel?",
+      "How far back does the search go?",
+      "Why does a small channel show up above a big one?",
+      "Is the outlier finder free and does it need an API key?"
+    ],
+    "tasks": [
+      "Reach the targets by rewording existing headings, subtitle, block intros, FAQ questions and answers. Add at most 2 new FAQ items and no new sections.",
+      "Cover the listed entities where they fit existing blocks; one sentence each is enough.",
+      "Entities describe the topic, not our features. Never claim the tool does something unless the page source already says so (no new filters, modes, exports, history, scores).",
+      "State platform facts only from 'Verified facts'. Never state anything from 'Do not state'.",
+      "Use each variant at least once where it reads naturally.",
+      "Remove every multiplier or threshold wording such as '3x', '3×', '10x', 'times the median'. Say 'well above the channel's median' and that the tool shows the video's views next to the channel median.",
+      "Explain median vs average in words: one viral video does not move the median."
+    ],
+    "keyword_note": "Exact phrase is the dominant H1 wording (faceless.so, touhfa.art, Apify actors, OutlierKit). Keep it."
+  },
+  "youtube-competitor-analyzer": {
+    "keyword": "youtube competitor analysis",
+    "core": "competitor analysis",
+    "variants": [
+      "youtube competitor analysis tools",
+      "youtube competitive analysis",
+      "analyze youtube competitors",
+      "track youtube competitors",
+      "youtube channel benchmarking"
+    ],
+    "targets": "exact 'youtube competitor analysis' 6-10 per 1000 words (now 3.1 in 1302 rendered words, 4 uses); 2 uses in H1 + subtitle + first lines (now 1); 4-6 H2/H3 headings with the keyword, 'competitor analysis' or a variant (now 1 of 23, widget headings included); 3-5 FAQ questions with the keyword or a variant (now 1 of 10).",
+    "entities": [
+      "Identifying competitors (search results, same niche, similar audience): Step 1 on every guide",
+      "Top-performing videos (sorted by views): Most-cited output",
+      "Upload frequency / posting cadence: Every page compares it",
+      "Titles and thumbnails (packaging): What to learn from rivals",
+      "Keywords and tags: SEO angle of the analysis",
+      "Video length: Format pattern",
+      "Content themes and gaps: Turning analysis into a plan",
+      "Subscriber count (current): Basic size context",
+      "Private metrics you cannot see (watch time, CTR, retention, earnings): FAQ: can I see others' analytics"
+    ],
+    "facts": [
+      "Public subscriberCount is rounded down to three significant figures; channels can hide it (hiddenSubscriberCount) (source: https://developers.google.com/youtube/v3/docs/channels)",
+      "Channel videoCount counts public videos only (private and unlisted excluded) (source: https://developers.google.com/youtube/v3/docs/channels)",
+      "A view is counted in viewCount when a video starts playing, including autoplay and hover-to-play (source: https://developers.google.com/youtube/v3/docs/videos)",
+      "Tags are capped at 500 characters total; separators count, tags with spaces count +2 for quotes; tags over 100 characters, single-character tags and duplicates are dropped (source: https://developers.google.com/youtube/v3/docs/videos)",
+      "Video duration is returned as ISO 8601 (e.g. PT#M#S); definition is hd or sd; caption is true/false; madeForKids flag is exposed (source: https://developers.google.com/youtube/v3/docs/videos)",
+      "search.list order options: date, rating, relevance, title, videoCount, viewCount; publishedAfter/publishedBefore take RFC 3339 timestamps (source: https://developers.google.com/youtube/v3/docs/search/list)",
+      "Impressions CTR = how often viewers watched after a registered impression; half of channels and videos have impressions CTR between 2% and 10% (source: https://support.google.com/youtube/answer/7628154)"
+    ],
+    "do_not_state": [
+      "About 6 in 10 views come from the Shorts feed (Metricool 2026 study)",
+      "YouTube gets 70 billion views a day",
+      "About 500 hours of video are uploaded every minute"
+    ],
+    "faq_common": [
+      "How do I find my YouTube competitors?",
+      "Can I see another YouTuber's analytics?",
+      "What metrics should I compare with competitors?",
+      "How do I check competition in my niche?",
+      "What are the best YouTube competitor analysis tools?",
+      "How often should I analyze competitors?",
+      "Can I export competitor data?"
+    ],
+    "tasks": [
+      "Reach the targets by rewording existing headings, subtitle, block intros, FAQ questions and answers. Add at most 2 new FAQ items and no new sections.",
+      "Cover the listed entities where they fit existing blocks; one sentence each is enough.",
+      "Entities describe the topic, not our features. Never claim the tool does something unless the page source already says so (no new filters, modes, exports, history, scores).",
+      "State platform facts only from 'Verified facts'. Never state anything from 'Do not state'.",
+      "Use each variant at least once where it reads naturally.",
+      "The Google top for this query is mostly guides titled 'YouTube competitor analysis'. Make sure the page has a clear how-to block ('How to do a YouTube competitor analysis') using the tool, if it does not already.",
+      "Do not promise engagement rate, subscriber growth over time, views per hour or scorecards."
+    ],
+    "keyword_note": "SERP is dominated by guides titled 'YouTube competitor analysis' (Shopify, Sprout, Metricool, Fanpage Karma, AgencyAnalytics listicle); vidIQ Competitors is the only tool landing page in the top results. Keep the candidate, but the page needs a how-to section to match guide intent; 'youtube competitor analysis' is the head phrasing."
+  },
+  "youtube-channel-audit": {
+    "keyword": "youtube channel audit",
+    "core": "channel audit",
+    "variants": [
+      "youtube audit",
+      "how to audit a youtube channel",
+      "free youtube channel audit",
+      "youtube channel audit checklist",
+      "youtube channel audit tool",
+      "audit your youtube channel"
+    ],
+    "targets": "exact 'youtube channel audit' 6-10 per 1000 words (now 5.2 in 1349 rendered words, 7 uses); 2 uses in H1 + subtitle + first lines (now 1); 4-6 H2/H3 headings with the keyword, 'channel audit' or a variant (now 3 of 24, widget headings included); 3-5 FAQ questions with the keyword or a variant (now 3 of 13).",
+    "entities": [
+      "Video titles: Checked on every page",
+      "Thumbnails (custom vs auto): Every page covers them",
+      "Descriptions: SEO basics",
+      "Tags: Classic audit item",
+      "Upload consistency and recency: Most tools flag gaps",
+      "Channel description / About: Channel page check",
+      "Banner and profile picture: Branding step",
+      "Handle (@name): Branding and input",
+      "Playlists: Organization and session time",
+      "Captions: Accessibility and search",
+      "Shorts, long-form and live audited separately: Formats behave differently",
+      "CTR and impressions: Packaging diagnosis, Studio only",
+      "Audience retention / average view duration: Content diagnosis, Studio only",
+      "Audit frequency (quarterly etc.): Common FAQ",
+      "Auditing someone else's channel: Common FAQ"
+    ],
+    "facts": [
+      "Video title limit: 100 characters; < and > not allowed (source: https://support.google.com/youtube/answer/57404)",
+      "Video description limit: 5,000 characters (source: https://support.google.com/youtube/answer/57404)",
+      "Tags are capped at 500 characters total; separators count, tags with spaces count +2 for quotes; tags over 100 characters, single-character tags and duplicates are dropped (source: https://developers.google.com/youtube/v3/docs/videos)",
+      "Up to 3 hashtags show by the video title; with more than 60 hashtags YouTube ignores all of them (source: https://support.google.com/youtube/answer/6390658)",
+      "Chapters: first timestamp 00:00, at least 3 timestamps in ascending order, each chapter at least 10 seconds (source: https://support.google.com/youtube/answer/9884579)",
+      "Custom thumbnails: 3840x2160 recommended for videos (2160x3840 Shorts), min width 640 px, 16:9, JPG/PNG, up to 50 MB on desktop; requires a verified account (source: https://support.google.com/youtube/answer/72431)",
+      "End screens need a video of 25 seconds or longer (source: https://support.google.com/youtube/answer/57404)",
+      "Banner: minimum 2048x1152 px (16:9), safe area for text and logos 1235x338 px, file 6 MB or smaller, 2560x1440 recommended (source: https://support.google.com/youtube/answer/10456525)",
+      "Profile picture renders at 98x98 px; JPG, GIF (not animated), BMP or PNG; up to 15 MB (source: https://support.google.com/youtube/answer/10456525)",
+      "Video watermark: square, minimum 150x150 px, under 1 MB (source: https://support.google.com/youtube/answer/10456525)",
+      "Handles are 3-30 characters (letters, numbers, underscores, hyphens, periods), not case-sensitive, and form the URL youtube.com/@handle (source: https://support.google.com/youtube/answer/11585688)",
+      "Channel keywords (brandingSettings) are space-separated, multi-word ones in quotes, max 500 characters (source: https://developers.google.com/youtube/v3/docs/channels)",
+      "Impressions CTR = how often viewers watched after a registered impression; half of channels and videos have impressions CTR between 2% and 10% (source: https://support.google.com/youtube/answer/7628154)",
+      "YPP eligibility: 1,000 subscribers plus either 4,000 public long-form watch hours in the last 12 months or 10 million public Shorts views in the last 90 days; Shorts Feed watch hours do not count toward the 4,000 (source: https://support.google.com/youtube/answer/72851)"
+    ],
+    "do_not_state": [
+      "Channel description limit 1,000 characters; up to 12 featured sections; up to 5 banner links",
+      "No more than 15 tags per video; Community tab at 500+ subscribers; first 86 characters of About show on desktop",
+      "About 90% of top-performing videos use custom thumbnails"
+    ],
+    "faq_common": [
+      "How do I audit my YouTube channel?",
+      "Can I audit someone else's YouTube channel?",
+      "How often should I audit my YouTube channel?",
+      "What should a YouTube channel audit include?",
+      "What is a good CTR or audience retention on YouTube?",
+      "Should I audit Shorts separately from long videos?",
+      "Is the channel audit free?",
+      "How long should I wait before judging a change?"
+    ],
+    "tasks": [
+      "Reach the targets by rewording existing headings, subtitle, block intros, FAQ questions and answers. Add at most 2 new FAQ items and no new sections.",
+      "Cover the listed entities where they fit existing blocks; one sentence each is enough.",
+      "Entities describe the topic, not our features. Never claim the tool does something unless the page source already says so (no new filters, modes, exports, history, scores).",
+      "State platform facts only from 'Verified facts'. Never state anything from 'Do not state'.",
+      "Use each variant at least once where it reads naturally.",
+      "Use the channel facts (banner size, profile picture, handle rules, channel keywords) only where the page already talks about channel setup; do not add a new section just for them.",
+      "No scores, no 'X of 30 videos' counts."
+    ],
+    "keyword_note": "Exact phrase dominates (vidIQ, OutlierKit, CollabPals, TubeBuddy, HypeAuditor). Most top results are how-to guides; tool pages are CollabPals, TubeBuddy and HypeAuditor. Keep the candidate."
+  },
+  "youtube-video-audit": {
+    "keyword": "youtube video audit",
+    "core": "video audit",
+    "variants": [
+      "youtube video seo checker",
+      "youtube seo checker",
+      "audit a youtube video",
+      "youtube video analyzer",
+      "youtube video seo analyzer",
+      "check youtube video seo"
+    ],
+    "targets": "exact 'youtube video audit' 6-10 per 1000 words (now 4.3 in 1160 rendered words, 5 uses); 2 uses in H1 + subtitle + first lines (now 1); 4-6 H2/H3 headings with the keyword, 'video audit' or a variant (now 3 of 19, widget headings included); 3-5 FAQ questions with the keyword or a variant (now 2 of 12).",
+    "entities": [
+      "Title length and limit: Universal check",
+      "Keyword placement in title and description opening: SEO core",
+      "Description length and first lines: Universal check",
+      "Tags and the 500-character budget: Universal check",
+      "Hashtags (3 shown, over 60 ignored): Often misstated by competitors",
+      "Chapters / timestamps: Flagged by checkers",
+      "Captions available: Accessibility and search",
+      "Custom thumbnail: Click appeal",
+      "Category: Metadata check",
+      "Auditing other people's videos: Common FAQ"
+    ],
+    "facts": [
+      "Video title limit: 100 characters; < and > not allowed (source: https://support.google.com/youtube/answer/57404)",
+      "Video description limit: 5,000 characters (source: https://support.google.com/youtube/answer/57404)",
+      "Tags are capped at 500 characters total; separators count, tags with spaces count +2 for quotes; tags over 100 characters, single-character tags and duplicates are dropped (source: https://developers.google.com/youtube/v3/docs/videos)",
+      "Up to 3 hashtags show by the video title; with more than 60 hashtags YouTube ignores all of them (source: https://support.google.com/youtube/answer/6390658)",
+      "Chapters: first timestamp 00:00, at least 3 timestamps in ascending order, each chapter at least 10 seconds (source: https://support.google.com/youtube/answer/9884579)",
+      "Custom thumbnails: 3840x2160 recommended for videos (2160x3840 Shorts), min width 640 px, 16:9, JPG/PNG, up to 50 MB on desktop; requires a verified account (source: https://support.google.com/youtube/answer/72431)",
+      "End screens need a video of 25 seconds or longer (source: https://support.google.com/youtube/answer/57404)",
+      "Video duration is returned as ISO 8601 (e.g. PT#M#S); definition is hd or sd; caption is true/false; madeForKids flag is exposed (source: https://developers.google.com/youtube/v3/docs/videos)",
+      "status.embeddable defaults to true on upload (source: https://developers.google.com/youtube/v3/docs/videos)",
+      "dislikeCount has been private since December 13, 2021; only the video owner can see it (source: https://developers.google.com/youtube/v3/docs/videos)",
+      "A view is counted in viewCount when a video starts playing, including autoplay and hover-to-play (source: https://developers.google.com/youtube/v3/docs/videos)"
+    ],
+    "do_not_state": [
+      "Only the first 45 title characters show in mobile search; first 150 description characters appear in search",
+      "More than 15 hashtags is a fail (conflicts with the official 60-hashtag rule)",
+      "Average like rate about 4-5% of views; tag sweet spot 10-25",
+      "Video IDs are 11 characters"
+    ],
+    "faq_common": [
+      "What does a YouTube video audit check?",
+      "Can I audit someone else's YouTube video?",
+      "How many tags should a YouTube video have?",
+      "How long should a YouTube title and description be?",
+      "Why add chapters to a YouTube video?",
+      "Does YouTube SEO still matter?",
+      "Is the video SEO checker free?",
+      "Can I check a video before publishing?"
+    ],
+    "tasks": [
+      "Reach the targets by rewording existing headings, subtitle, block intros, FAQ questions and answers. Add at most 2 new FAQ items and no new sections.",
+      "Cover the listed entities where they fit existing blocks; one sentence each is enough.",
+      "Entities describe the topic, not our features. Never claim the tool does something unless the page source already says so (no new filters, modes, exports, history, scores).",
+      "State platform facts only from 'Verified facts'. Never state anything from 'Do not state'.",
+      "Use each variant at least once where it reads naturally.",
+      "'youtube video seo checker' is a strong variant with a clean tool SERP: use it in one heading and one FAQ question.",
+      "Competitors show a 0-100 SEO score; say this audit gives checks and fixes, not a score."
+    ],
+    "keyword_note": "SERP for 'youtube video audit' is mostly channel-audit guides (Brandwatch, vidIQ, Sprout); only wildandfreetools and vidio.ai are video-level tools. 'youtube video seo checker' has a cleaner tool SERP (Keywords Everywhere, CollabPals, vidIQ, VideoDubber). Keep the candidate but use 'youtube video seo checker' as the main secondary in H2/meta."
+  },
+  "youtube-thumbnail-preview": {
+    "keyword": "youtube thumbnail preview",
+    "core": "thumbnail preview",
+    "variants": [
+      "youtube thumbnail tester",
+      "youtube thumbnail preview tool",
+      "test youtube thumbnail before upload",
+      "youtube thumbnail checker",
+      "preview youtube thumbnail"
+    ],
+    "targets": "exact 'youtube thumbnail preview' 6-10 per 1000 words (now 2.4 in 1229 rendered words, 3 uses); 2 uses in H1 + subtitle + first lines (now 1); 4-6 H2/H3 headings with the keyword, 'thumbnail preview' or a variant (now 0 of 9, widget headings included); 3-5 FAQ questions with the keyword or a variant (now 1 of 10).",
+    "entities": [
+      "Placements: home feed, search results, suggested / Up next sidebar, mobile feed: Core promise: see the thumbnail where viewers see it",
+      "Dark mode / light mode: Thumbnail contrast changes on dark background",
+      "Small rendered size (sidebar about 168 px wide): Readability at the smallest size",
+      "UI overlays: duration/time badge, progress bar, hover icons: Elements that cover thumbnail corners",
+      "Title alongside thumbnail (the 'package'): Viewers judge title plus thumbnail together",
+      "Compare several versions side by side: Pick between variants before upload",
+      "YouTube Studio Test & compare (A/B testing): Users confuse preview with real A/B test",
+      "CTR / impressions click-through rate: Why thumbnails matter",
+      "Thumbnail spec: 16:9, 3840x2160 recommended, 640 px min width, JPG/PNG, 50 MB: Every page gives the size",
+      "Privacy: image stays in browser, not uploaded: Trust for unreleased thumbnails",
+      "Text readability at small sizes: Common failure",
+      "Free, no signup: Intent"
+    ],
+    "facts": [
+      "Test & compare lets creators test up to 3 titles and thumbnails; the option with the highest watch time is shown to all viewers; results can be Performed Same or Inconclusive (source: https://support.google.com/youtube/answer/13861714?hl=en)",
+      "Test & compare is desktop-only in YouTube Studio, requires advanced features, tests complete within two weeks; not available for Shorts, scheduled lives, premieres (until ended), made for kids, mature audience or private videos (source: https://support.google.com/youtube/answer/13861714?hl=en)",
+      "Recommended thumbnail: 3840x2160 for videos, 2160x3840 for Shorts; minimum width 640 px (videos) / minimum height 640 px (Shorts); 16:9 for videos, 9:16 for Shorts, 1:1 for podcast playlists; JPG or PNG (source: https://support.google.com/youtube/answer/72431?hl=en)",
+      "File limits: 50 MB on desktop for video, Shorts and podcast thumbnails; on mobile 50 MB for video thumbnails, 10 MB for podcasts (source: https://support.google.com/youtube/answer/72431?hl=en)",
+      "Vertical videos with 16:9 thumbnails get an auto-generated 4:5 thumbnail on home, explore and subscriptions (source: https://support.google.com/youtube/answer/72431?hl=en)",
+      "Custom thumbnail upload requires a verified account; thumbnails must follow Community Guidelines and violations can lead to a strike (source: https://support.google.com/youtube/answer/72431?hl=en)",
+      "Impressions CTR measures how often viewers watched a video after seeing a registered impression; half of channels and videos have impressions CTR between 2% and 10%; impressions on external sites or end screens are not counted (source: https://support.google.com/youtube/answer/7628154?hl=en)",
+      "Video titles have a 100-character limit (source: https://support.google.com/youtube/answer/57404?hl=en)"
+    ],
+    "do_not_state": [
+      "Mobile upload limit is 2 MB (official page now says 50 MB for video thumbnails on mobile)",
+      "Rendered sizes: about 360x202 home/search, about 168x94 sidebar",
+      "Text should be at least 24 px tall in a 720 px frame",
+      "1280x720 is the best thumbnail size"
+    ],
+    "faq_common": [
+      "How do I preview a YouTube thumbnail before uploading?",
+      "What size should a YouTube thumbnail be?",
+      "Is a thumbnail preview the same as YouTube's Test & compare?",
+      "How do I A/B test thumbnails on YouTube?",
+      "Does my thumbnail look different on mobile or in dark mode?",
+      "How small does a YouTube thumbnail get?",
+      "Are my images uploaded or stored?",
+      "Can I compare several thumbnails at once?"
+    ],
+    "tasks": [
+      "Reach the targets by rewording existing headings, subtitle, block intros, FAQ questions and answers. Add at most 2 new FAQ items and no new sections.",
+      "Cover the listed entities where they fit existing blocks; one sentence each is enough.",
+      "Entities describe the topic, not our features. Never claim the tool does something unless the page source already says so (no new filters, modes, exports, history, scores).",
+      "State platform facts only from 'Verified facts'. Never state anything from 'Do not state'.",
+      "Use each variant at least once where it reads naturally.",
+      "'youtube thumbnail tester' is a co-equal variant: use it in the subtitle or first block, one heading and one FAQ question.",
+      "If the page mentions YouTube Studio Test & compare, use only the verified facts about it."
+    ],
+    "keyword_note": "Keep 'youtube thumbnail preview' as main, but 'youtube thumbnail tester' is a strong co-equal variant: in its SERP most tool H1s say 'Tester' (Snappa, Keywords Everywhere, OutlierKit) or combine both (TubeBuddy 'Preview & Tester', Wayin 'Tester & Previewer'). The 'preview' SERP is thinner (vidIQ plus many Chrome extensions). Suggest an H1/title that holds both words. Watch the word 'tester': it implies A/B testing, which top pages separate from YouTube Studio's Test & compare."
+  },
+  "youtube-thumbnail-downloader": {
+    "keyword": "youtube thumbnail downloader",
+    "core": "thumbnail downloader",
+    "variants": [
+      "download youtube thumbnail",
+      "youtube thumbnail download",
+      "how to download a youtube thumbnail",
+      "youtube thumbnail sizes",
+      "youtube thumbnail grabber",
+      "download youtube video image thumbnails"
+    ],
+    "targets": "exact 'youtube thumbnail downloader' 6-10 per 1000 words (now 2 in 1024 rendered words, 2 uses); 2 uses in H1 + subtitle + first lines (now 1); 4-6 H2/H3 headings with the keyword, 'thumbnail downloader' or a variant (now 0 of 10, widget headings included); 3-5 FAQ questions with the keyword or a variant (now 1 of 10).",
+    "entities": [
+      "Thumbnail sizes: 1280x720, 640x480, 480x360, 320x180, 120x90: Core output; every page lists the five sizes",
+      "Quality labels (Max resolution / HD, Standard SD, High quality HQ, Medium MQ, Default): How users choose a size",
+      "Missing max resolution (HD) for some videos: Most common FAQ; maxres exists only for some videos",
+      "4:3 vs 16:9 aspect ratio and black bars: Explains letterboxing on SD/HQ files",
+      "4K / 1080p thumbnails: Frequent FAQ; competitors say no 4K",
+      "YouTube Shorts thumbnails: Users paste /shorts/ links; Shorts may only have small sizes",
+      "Live stream URLs: Accepted input type",
+      "Supported URL formats (watch?v=, youtu.be, /shorts/, /embed/, /live/): Input clarity",
+      "Video ID (11 characters): Tool parses it; bare ID accepted",
+      "JPG format: Saved file format FAQ",
+      "Copyright / reuse of another creator's thumbnail: Legal FAQ on every page",
+      "Private and unlisted videos: FAQ: private not accessible",
+      "Free, no signup, no extension/software: Trust and intent",
+      "Use cases (reference, competitor research, blog/presentation preview, recovering your own thumbnail): Intent coverage"
+    ],
+    "facts": [
+      "Data API video thumbnail keys: default 120x90, medium 320x180, high 480x360, standard 640x480 (some videos), maxres 1280x720 (some videos) (source: https://developers.google.com/youtube/v3/docs/thumbnails)",
+      "Data API also documents fhd 1920x1080, qhd 2560x1440, uhd 3840x2160 for some non-Shorts videos; only one of the three is generated, based on the source image resolution (source: https://developers.google.com/youtube/v3/docs/thumbnails)",
+      "Standard video thumbnails are resized without cropping and might include black bars; Shorts custom thumbnails are center-cropped to 9:16 (shortsAspectRatio, up to 2160x3840) (source: https://developers.google.com/youtube/v3/docs/thumbnails)",
+      "Recommended custom thumbnail resolution is 3840x2160 for videos (2160x3840 for Shorts), minimum width 640 px for videos; 16:9 for videos, 9:16 for Shorts (source: https://support.google.com/youtube/answer/72431?hl=en)",
+      "Thumbnail formats such as JPG or PNG; size limit 50 MB on desktop (video, Shorts, podcast) and on mobile for video thumbnails, 10 MB for podcasts on mobile (source: https://support.google.com/youtube/answer/72431?hl=en)",
+      "Uploading a custom thumbnail requires a verified account; otherwise creators pick from auto-generated options (source: https://support.google.com/youtube/answer/72431?hl=en)"
+    ],
+    "do_not_state": [
+      "Video ID is always 11 characters",
+      "Thumbnail URL pattern img.youtube.com/vi/<id>/maxresdefault.jpg and extra files hq720.jpg, oar1-3.jpg for Shorts",
+      "1280x720 is the largest file YouTube stores, no 4K",
+      "Some Shorts only have smaller thumbnail sizes"
+    ],
+    "faq_common": [
+      "How do I download a YouTube thumbnail?",
+      "What size are YouTube thumbnails?",
+      "Why is there no HD / max resolution thumbnail for my video?",
+      "Can I download YouTube thumbnails in 4K or 1080p?",
+      "Can I download thumbnails from YouTube Shorts and live streams?",
+      "Is it legal to download and reuse a YouTube thumbnail?",
+      "Can I download thumbnails from private or unlisted videos?",
+      "Why does my thumbnail have black bars?"
+    ],
+    "tasks": [
+      "Reach the targets by rewording existing headings, subtitle, block intros, FAQ questions and answers. Add at most 2 new FAQ items and no new sections.",
+      "Cover the listed entities where they fit existing blocks; one sentence each is enough.",
+      "Entities describe the topic, not our features. Never claim the tool does something unless the page source already says so (no new filters, modes, exports, history, scores).",
+      "State platform facts only from 'Verified facts'. Never state anything from 'Do not state'.",
+      "Use each variant at least once where it reads naturally.",
+      "Several competitor claims are outdated (1280x720 as the absolute maximum, 2 MB upload limit). Only state sizes from the verified facts. Keep any existing copy that says downloads are for reference or your own videos."
+    ],
+    "keyword_note": "Dominant phrasing confirmed: every tool page read uses 'YouTube Thumbnail Downloader' as H1 (vidIQ adds 'Free'). Keep candidate. Note: competitors universally call 1280x720 the maximum, but the Data API now documents fhd/qhd/uhd keys (up to 3840x2160) for some non-Shorts videos, and YouTube Help now recommends 3840x2160 uploads."
+  },
+  "youtube-money-calculator": {
+    "keyword": "youtube money calculator",
+    "core": "money calculator",
+    "variants": [
+      "youtube earnings calculator",
+      "youtube revenue calculator",
+      "how much does youtube pay per 1,000 views",
+      "youtube shorts money calculator",
+      "youtube rpm calculator",
+      "how much do youtubers make"
+    ],
+    "targets": "exact 'youtube money calculator' 6-10 per 1000 words (now 1.9 in 1585 rendered words, 3 uses); 2 uses in H1 + subtitle + first lines (now 1); 4-6 H2/H3 headings with the keyword, 'money calculator' or a variant (now 0 of 15, widget headings included); 3-5 FAQ questions with the keyword or a variant (now 1 of 12).",
+    "entities": [
+      "RPM (revenue per mille): Core calculator input; creator's take after revenue share",
+      "CPM / playback-based CPM: Advertiser cost, often confused with RPM",
+      "RPM vs CPM difference: Top explainer section",
+      "Earnings formula: views / 1,000 x RPM: Calculator logic",
+      "Daily views input and daily/monthly/yearly output: Standard UX",
+      "YouTube Partner Program eligibility: No ad revenue before YPP",
+      "55% long-form ad revenue share: What creators keep",
+      "YouTube Shorts revenue (Creator Pool, 45%, music allocation): Shorts earn differently",
+      "Shorts toggle / long-form vs Shorts: Separate rates",
+      "Audience country / geography: Biggest RPM driver",
+      "Niche / content category: RPM varies by topic",
+      "Monetized vs unmonetized views: Why RPM < CPM",
+      "Other revenue: memberships, Super Chat, Super Stickers, Super Thanks, YouTube Premium: RPM includes these",
+      "YouTube Studio Analytics Revenue tab: Where creators find real RPM",
+      "Estimate disclaimer / accuracy limits: Trust; numbers are not guarantees"
+    ],
+    "facts": [
+      "RPM is how much money you've earned per 1,000 video views; it is calculated after YouTube's revenue share and includes ads, channel memberships, YouTube Premium, Super Chat and Super Stickers (source: https://support.google.com/youtube/answer/9314357?hl=en)",
+      "CPM is the cost per 1,000 ad impressions before revenue share; playback-based CPM is the cost per 1,000 playbacks where an ad is shown; RPM is lower because it includes unmonetized views (source: https://support.google.com/youtube/answer/9314357?hl=en)",
+      "CPM varies with time of year, viewer geography and ad formats; RPM may go down when unmonetized views increase (source: https://support.google.com/youtube/answer/9314357?hl=en)",
+      "YouTube pays 55% of net revenue from ads on the watch page (Watch Page Monetization Module), 45% of revenue allocated for Shorts, and 70% of net revenue from memberships, Super Chat, Super Stickers and Super Thanks (source: https://support.google.com/youtube/answer/72902?hl=en-GB)",
+      "Earnings are paid between the 21st and 26th of the month once the local payment threshold is reached; finalized earnings for the previous month are added to AdSense for YouTube between the 7th and 12th (source: https://support.google.com/youtube/answer/72902?hl=en-GB)",
+      "YPP eligibility: 1,000 subscribers with 4,000 qualified watch hours in the last 12 months, or 1,000 subscribers with 10 million qualified Shorts views in the last 90 days; plus 2-Step Verification, advanced features, no active Community Guidelines strikes, a linked AdSense for YouTube account, available country (source: https://support.google.com/youtube/answer/72851?hl=en)",
+      "YPP updates apply starting February 1, 2027; creators should accept updated terms by January 31, 2027 (source: https://support.google.com/youtube/answer/72851?hl=en)",
+      "Shorts Feed ad revenue is pooled monthly, split between the Creator Pool and music licensing; creators get a share based on engaged views and keep 45% of allocated revenue regardless of music use (source: https://support.google.com/youtube/answer/12504220?hl=en)",
+      "From February 1, 2027, monthly Shorts revenue eligibility requires at least 10 million qualified Shorts views in the last 90 days (source: https://support.google.com/youtube/answer/12504220?hl=en)",
+      "Mid-roll ads can be turned on for monetized videos 8 minutes or longer (source: https://support.google.com/youtube/answer/6175006?hl=en)"
+    ],
+    "do_not_state": [
+      "US long-form RPM about $3.50 (range $2.10-$5.60); Shorts RPM about $0.07; niche RPM table (Business $8, Education $6, Music $1.50); country multipliers (UK/Canada 90% of US, India 12%)",
+      "Median RPM by niche (Education/Science $10.22, Gaming $2.05, Kids $0.33); Shorts RPM 3-14% of long-form; Nov vs Jan seasonal RPM gap",
+      "Average CPM $0.25-$4.00",
+      "RPM range $0.25-$4.00 used as estimate formula",
+      "Minimum payment threshold is $100",
+      "YouTube paid over $100 billion to creators over 4 years"
+    ],
+    "faq_common": [
+      "How much does YouTube pay per 1,000 views?",
+      "What is the difference between RPM and CPM on YouTube?",
+      "How much do YouTube Shorts pay?",
+      "What do I need to start earning money on YouTube?",
+      "Which countries have the highest YouTube RPM?",
+      "Why does my RPM change during the year?",
+      "When does YouTube pay creators?",
+      "How accurate is a YouTube money calculator?"
+    ],
+    "tasks": [
+      "Reach the targets by rewording existing headings, subtitle, block intros, FAQ questions and answers. Add at most 2 new FAQ items and no new sections.",
+      "Cover the listed entities where they fit existing blocks; one sentence each is enough.",
+      "Entities describe the topic, not our features. Never claim the tool does something unless the page source already says so (no new filters, modes, exports, history, scores).",
+      "State platform facts only from 'Verified facts'. Never state anything from 'Do not state'.",
+      "Use each variant at least once where it reads naturally.",
+      "All per-niche or per-country RPM/CPM numbers on competitor pages are unverified; do not add new ones. Keep numbers that already come from the page's own constants.",
+      "Mention the February 1, 2027 YPP and Shorts changes in one FAQ answer at most, with the date."
+    ],
+    "keyword_note": "Dominant phrasing confirmed: all five tool pages read use 'YouTube Money Calculator' as H1 or title. 'YouTube revenue calculator' and 'YouTube earnings calculator' appear as secondary phrasings. Every RPM/CPM number on competitor pages is their own estimate; YouTube Help gives definitions and revenue shares, not typical RPM values."
+  },
+  "youtube-tag-extractor": {
+    "keyword": "youtube tag extractor",
+    "core": "tag extractor",
+    "variants": [
+      "free youtube tag extractor",
+      "youtube tags extractor",
+      "extract tags from youtube video",
+      "see any video's tags",
+      "youtube video tag finder",
+      "check youtube video tags"
+    ],
+    "targets": "exact 'youtube tag extractor' 6-10 per 1000 words (now 2.9 in 1357 rendered words, 4 uses); 2 uses in H1 + subtitle + first lines (now 1); 4-6 H2/H3 headings with the keyword, 'tag extractor' or a variant (now 0 of 10, widget headings included); 3-5 FAQ questions with the keyword or a variant (now 2 of 10).",
+    "entities": [
+      "Hidden tags (not shown on watch page): Core reason the tool exists",
+      "Public video metadata / YouTube Data API (videos.list, snippet.tags): Trust: data comes from the official API, nothing scraped",
+      "Supported inputs: watch URL, youtu.be, Shorts, embed, 11-char video ID: Users ask which links work",
+      "YouTube Shorts: Shorts carry tags too; frequent FAQ",
+      "Videos with no tags: Common outcome; tags are optional",
+      "500-character tag limit: Context for reading extracted sets",
+      "Tags play a minimal role / misspellings: Honest framing YouTube states",
+      "Don't copy competitor tags wholesale; skip their branded tags: Ethics and usefulness advice",
+      "Competitor / keyword research use case: Main reason people extract tags",
+      "Tags vs hashtags (hashtags parsed from description): Users confuse them; some tools show both"
+    ],
+    "facts": [
+      "snippet.tags[] has a maximum total length of 500 characters; tags with spaces count as quoted (+2), separators count. (source: https://developers.google.com/youtube/v3/docs/videos)",
+      "Tags over 100 characters, single-character ASCII/Latin-1 tags and duplicates are silently dropped. (source: https://developers.google.com/youtube/v3/docs/videos)",
+      "The video resource 'id' is the ID YouTube uses to uniquely identify the video. (source: https://developers.google.com/youtube/v3/docs/videos)",
+      "Tags play a minimal role in discovery; they can help when content is commonly misspelled. (source: https://support.google.com/youtube/answer/146402?hl=en)",
+      "Channel keywords (brandingSettings.channel.keywords) are space-separated, multi-word keywords in quotes, max 500 characters. (source: https://developers.google.com/youtube/v3/docs/channels)",
+      "Shorts: square or vertical videos up to three minutes (uploaded after Oct 15, 2024). (source: https://support.google.com/youtube/answer/15424877?hl=en)",
+      "Tags are not displayed on the video's watch page; viewers see the title, description and hashtags. (source: any YouTube watch page; checked by observation, no Help page states it)"
+    ],
+    "do_not_state": [
+      "Tags are no longer shown on the watch page, viewers can't see them",
+      "Channel keywords are never displayed on the channel page",
+      "Video ID is 11 characters",
+      "Most videos have 5-8 tags"
+    ],
+    "faq_common": [
+      "how to see tags on a youtube video",
+      "is it allowed to see other youtubers' tags",
+      "why does a youtube video show no tags",
+      "do youtube tags still matter",
+      "does the tag extractor work on youtube shorts",
+      "should i copy a competitor's youtube tags",
+      "what is the youtube tag character limit",
+      "difference between tags and hashtags"
+    ],
+    "tasks": [
+      "Reach the targets by rewording existing headings, subtitle, block intros, FAQ questions and answers. Add at most 2 new FAQ items and no new sections.",
+      "Cover the listed entities where they fit existing blocks; one sentence each is enough.",
+      "Entities describe the topic, not our features. Never claim the tool does something unless the page source already says so (no new filters, modes, exports, history, scores).",
+      "State platform facts only from 'Verified facts'. Never state anything from 'Do not state'.",
+      "Use each variant at least once where it reads naturally.",
+      "Do not state that tags are 'hidden' or 'invisible' as an official fact; you may say they are not shown on the watch page. Use the verified facts about the 500-character limit."
+    ],
+    "keyword_note": "Candidate confirmed; 'YouTube Tag Extractor' is the H1 on most tool pages (Keywords Everywhere, Comment Picker, Geekflare, miniwebtool). 'tags extractor' appears mainly on Apify actors. Chrome extensions take 2-3 top slots, so the SERP mixes extension and web-tool intent."
+  },
+  "youtube-keyword-tool": {
+    "keyword": "youtube keyword tool",
+    "core": "keyword tool",
+    "variants": [
+      "free youtube keyword tool",
+      "youtube keyword research tool",
+      "youtube keyword generator",
+      "youtube keyword search volume",
+      "youtube keyword research",
+      "keywords for youtube videos"
+    ],
+    "targets": "exact 'youtube keyword tool' 6-10 per 1000 words (now 6.2 in 1290 rendered words, 8 uses); 2 uses in H1 + subtitle + first lines (now 2); 4-6 H2/H3 headings with the keyword, 'keyword tool' or a variant (now 2 of 26, widget headings included); 3-5 FAQ questions with the keyword or a variant (now 2 of 12).",
+    "entities": [
+      "YouTube autocomplete / search suggestions: Primary seed source for YouTube keyword ideas",
+      "Seed keyword to long-tail keywords: Core workflow on every tool page",
+      "Search volume (and that YouTube publishes no per-keyword volume): Most-asked question; honesty about data source",
+      "YouTube vs Google keywords / search intent: Different intent (how-to, review, entertainment)",
+      "YouTube Studio Trends tab (formerly Research tab): YouTube's own keyword insight; content gaps",
+      "Content gaps: Searches with few quality results; topic idea source",
+      "Where to place keywords: title, description, tags, hashtags, chapters, captions: Turns research into action",
+      "Video topic ideas: Common secondary use"
+    ],
+    "facts": [
+      "YouTube Studio > Analytics > Trends tab shows top searches based on your audience and saves over the last 28 days, breakout videos, and content gaps for Shorts. (source: https://support.google.com/youtube/answer/11962757?hl=en)",
+      "Audience interest for a searched topic ranges from very low to very high. (source: https://support.google.com/youtube/answer/11962757?hl=en)",
+      "A content gap is when viewers can't find enough quality results for a search (no results, no exact match, or only old or low-quality videos). (source: https://support.google.com/youtube/answer/11962757?hl=en)",
+      "Some Trends insights are limited to certain countries, languages and devices. (source: https://support.google.com/youtube/answer/11962757?hl=en)",
+      "Video title max 100 characters; description max 5,000 characters; tags max 500 characters total. (source: https://developers.google.com/youtube/v3/docs/videos)",
+      "Channel keywords are space-separated, multi-word keywords in quotes, max 500 characters. (source: https://developers.google.com/youtube/v3/docs/channels)",
+      "Tags play a minimal role in discovery; title, thumbnail and description matter more. (source: https://support.google.com/youtube/answer/146402?hl=en)"
+    ],
+    "do_not_state": [
+      "YouTube autocomplete returns up to 10 suggestions per prefix",
+      "YouTube has no built-in keyword tool / old keyword tool is gone",
+      "Research tab covers only English searches from US, UK, CA, AU, IN (2022 launch)",
+      "YouTube has 2.7 billion monthly active users",
+      "Put the main keyword in the first 60 characters of the title"
+    ],
+    "faq_common": [
+      "how to find keywords for youtube videos",
+      "how to see search volume on youtube",
+      "is there a free youtube keyword tool",
+      "youtube keywords vs google keywords",
+      "does youtube have a keyword tool",
+      "how many keywords should i use for a youtube video",
+      "where to put keywords in a youtube video",
+      "how do channel keywords work"
+    ],
+    "tasks": [
+      "Reach the targets by rewording existing headings, subtitle, block intros, FAQ questions and answers. Add at most 2 new FAQ items and no new sections.",
+      "Cover the listed entities where they fit existing blocks; one sentence each is enough.",
+      "Entities describe the topic, not our features. Never claim the tool does something unless the page source already says so (no new filters, modes, exports, history, scores).",
+      "State platform facts only from 'Verified facts'. Never state anything from 'Do not state'.",
+      "Use each variant at least once where it reads naturally.",
+      "The Google top is mostly 'best YouTube keyword tools' guides. Keep the page a tool page; you may add one FAQ answer comparing it with YouTube Studio's Trends tab, using the verified facts.",
+      "No keyword difficulty, KEI or search volume claims: the tool does not show them."
+    ],
+    "keyword_note": "Candidate kept, but the SERP is dominated by 'best YouTube keyword tools' listicles (Shopify, Search Engine Land, Ahrefs, Semrush, SEJ, Wyzowl, Exploding Topics); tool pages (Keywords Everywhere, ContentStudio, Link-Assistant, ryrob) are the minority. ryrob uses 'YouTube Keyword Research Tool'. A short comparison/alternatives section may help match mixed intent. Search Engine Land guide could not be fetched."
+  },
+  "youtube-channel-id-finder": {
+    "keyword": "youtube channel id finder",
+    "core": "channel id finder",
+    "variants": [
+      "find youtube channel id",
+      "how to find youtube channel id",
+      "youtube channel id lookup",
+      "youtube id finder",
+      "youtube handle to channel id",
+      "youtube user id and channel id"
+    ],
+    "targets": "exact 'youtube channel id finder' 6-10 per 1000 words (now 1.8 in 1095 rendered words, 2 uses); 2 uses in H1 + subtitle + first lines (now 1); 4-6 H2/H3 headings with the keyword, 'channel id finder' or a variant (now 0 of 10, widget headings included); 3-5 FAQ questions with the keyword or a variant (now 0 of 10).",
+    "entities": [
+      "Channel ID (starts with UC): The output; permanent unique identifier",
+      "Handle (@name): Main input today; differs from ID",
+      "Channel ID vs handle vs channel name: Top confusion; handles can change, ID cannot",
+      "Channel URL types: /channel/UC..., /@handle, legacy /c/ custom URL, legacy /user/ username: Inputs users paste",
+      "Find channel ID from a video URL: Fallback input",
+      "User ID (separate from channel ID): Shown next to channel ID in Advanced settings",
+      "Settings > Advanced settings (own channel): Official manual method",
+      "Use cases: API integrations, embeds/feeds, analytics tools, Content ID or ad targeting, contacting support: Why users need the ID",
+      "Channel not found troubleshooting (typo, name vs handle, deleted/terminated channel): Common failure",
+      "Copy button / ID to channel URL conversion: UX",
+      "Free, no signup, daily limits: Commentpicker limits free use to 2 per day"
+    ],
+    "facts": [
+      "To find your own channel ID and user ID: sign in, click your profile picture, Settings, then Advanced settings; you must be signed in as the channel's primary owner (source: https://support.google.com/youtube/answer/3250431?hl=en)",
+      "Channel URL types: channel URL youtube.com/channel/<ID> uses the unique channel ID at the end of the URL; handle URL youtube.com/@handle; legacy custom URL youtube.com/c/...; legacy username URL youtube.com/user/... (source: https://support.google.com/youtube/answer/6180214?hl=en)",
+      "New custom URLs can no longer be set up or changed; existing custom URLs keep working; usernames are no longer required but the /user/ URL still works (source: https://support.google.com/youtube/answer/6180214?hl=en)",
+      "Handles start with @, are 3-30 characters (1-10 for Han/Hangul, 2-20 for Ethiopic/Hiragana/Katakana), use letters or numbers from 75 supported languages plus underscores, hyphens, periods and Latin middle dots (not at start or end), are not case-sensitive, and each channel has one handle (source: https://support.google.com/youtube/answer/11585688?hl=en)",
+      "A handle automatically becomes the channel's new YouTube URL; YouTube may change, reclaim or remove a handle; sale and transfer of handles is not allowed (source: https://support.google.com/youtube/answer/11585688?hl=en)",
+      "channels.list requires exactly one filter: forHandle, forUsername, id, managedByMe or mine; id accepts up to 50 comma-separated IDs; forHandle may optionally begin with @ (source: https://developers.google.com/youtube/v3/docs/channels/list)",
+      "Official example channel ID URL: youtube.com/channel/UCUZHFZ9jIKrLroW8LcyJEQQ (source: https://support.google.com/youtube/answer/6180214?hl=en)"
+    ],
+    "do_not_state": [
+      "Channel IDs always start with UC and are 24 characters",
+      "A channel ID cannot be changed",
+      "YouTube has no official handle endpoint, so handle lookups can return the wrong channel (contradicted: channels.list now has forHandle)",
+      "Direct link youtube.com/account_advanced shows Channel ID and User ID",
+      "Creators once needed 100 subscribers to set a username"
+    ],
+    "faq_common": [
+      "How do I find my YouTube channel ID?",
+      "How do I find the channel ID of someone else's channel?",
+      "What is the difference between a channel ID and a handle?",
+      "Can I get a channel ID from a handle, username or custom URL?",
+      "Can I find a channel ID from a video link?",
+      "Why doesn't my /c/ or /user/ link work?",
+      "Why is the channel not found?",
+      "Can I look up channel IDs in bulk?"
+    ],
+    "tasks": [
+      "Reach the targets by rewording existing headings, subtitle, block intros, FAQ questions and answers. Add at most 2 new FAQ items and no new sections.",
+      "Cover the listed entities where they fit existing blocks; one sentence each is enough.",
+      "Entities describe the topic, not our features. Never claim the tool does something unless the page source already says so (no new filters, modes, exports, history, scores).",
+      "State platform facts only from 'Verified facts'. Never state anything from 'Do not state'.",
+      "Use each variant at least once where it reads naturally.",
+      "Do not state the 'UC' prefix or the 24-character length as official facts unless the page already does; prefer the official example ID from the facts.",
+      "'how to find youtube channel id' is a strong informational variant: use it in one heading and one FAQ question."
+    ],
+    "keyword_note": "Keep candidate: tool H1s read 'YouTube Channel ID Finder' (3 of 4). The SERP top spots are YouTube Help 'Find your YouTube user & channel IDs' (support.google.com/youtube/answer/3250431), so 'find youtube channel id' / 'how to find youtube channel id' is a strong informational variant. Chrome extensions also rank. Only 4 tool pages read; the StreamWeasels result had a malformed URL."
+  },
+  "youtube-embed-code-generator": {
+    "keyword": "youtube embed code generator",
+    "core": "embed code generator",
+    "variants": [
+      "youtube embedder",
+      "embed youtube video",
+      "youtube iframe generator",
+      "responsive youtube embed",
+      "how to embed a youtube video on a website",
+      "youtube embed code"
+    ],
+    "targets": "exact 'youtube embed code generator' 6-10 per 1000 words (now 2.2 in 1370 rendered words, 3 uses); 2 uses in H1 + subtitle + first lines (now 1); 4-6 H2/H3 headings with the keyword, 'embed code generator' or a variant (now 0 of 12, widget headings included); 3-5 FAQ questions with the keyword or a variant (now 1 of 12).",
+    "entities": [
+      "iframe embed code: The output itself",
+      "supported URL formats / video ID (watch, youtu.be, shorts): Users paste any link; tool must extract the ID",
+      "native Share > Embed method: Baseline users compare against",
+      "autoplay (needs mute): Top FAQ: why autoplay does not work",
+      "autoplayed embeds do not count views: Creators care; official fact nobody mentions",
+      "mute: Option paired with autoplay",
+      "loop (loop=1 plus playlist=VIDEO_ID): Common FAQ; non-obvious trick",
+      "start and end time (seconds): Core option",
+      "controls=0 (hide controls): Core option",
+      "rel=0 behavior since 2018: Users expect it to hide related videos; it now limits them to the same channel",
+      "privacy-enhanced mode (youtube-nocookie.com): GDPR-minded site owners ask",
+      "responsive embed / 16:9 aspect ratio: Top FAQ",
+      "captions (cc_load_policy, cc_lang_pref): Accessibility option",
+      "playlist embed (listType, list): Second most common embed type",
+      "lazy loading (loading=\"lazy\") / page speed: Performance question",
+      "modestbranding deprecated / removing YouTube logo: FAQ: can I remove the logo",
+      "embedding disabled by owner (Allow embedding): Reason an embed shows an error",
+      "Error 153 / missing HTTP Referer: Current troubleshooting item"
+    ],
+    "facts": [
+      "Embed code is found on a computer via Share > Embed under the video or playlist. (source: https://support.google.com/youtube/answer/171780?hl=en)",
+      "Embed URL formats: https://www.youtube.com/embed/VIDEO_ID; playlist: https://www.youtube.com/embed?listType=playlist&list=PLAYLIST_ID. (source: https://developers.google.com/youtube/player_parameters)",
+      "Privacy-enhanced mode uses the domain https://www.youtube-nocookie.com instead of https://www.youtube.com. (source: https://support.google.com/youtube/answer/171780?hl=en)",
+      "Autoplayed embedded videos do not increment the view count. (source: https://support.google.com/youtube/answer/171780?hl=en)",
+      "In Chrome, muted autoplay is always allowed; autoplay with sound needs prior user interaction or engagement, and a page can delegate it to an iframe with allow=\"autoplay\". (source: https://developer.chrome.com/blog/autoplay)",
+      "start and end take whole seconds; start may seek to a keyframe up to about 2 seconds earlier. (source: https://developers.google.com/youtube/player_parameters)",
+      "To loop a single video set loop=1 and playlist=VIDEO_ID. (source: https://developers.google.com/youtube/player_parameters)",
+      "Since 25 Sept 2018 related videos cannot be disabled; rel=0 limits them to the same channel. (source: https://developers.google.com/youtube/player_parameters)",
+      "modestbranding has no effect since 15 Aug 2023; showinfo was removed in 2018. (source: https://developers.google.com/youtube/player_parameters)",
+      "controls=0 hides controls; cc_load_policy=1 shows captions; cc_lang_pref sets caption language (ISO 639-1); color accepts red or white; fs=0 hides fullscreen; playsinline=1 plays inline on iOS. (source: https://developers.google.com/youtube/player_parameters)",
+      "Embedded player must be at least 200x200 px; at least 480x270 px recommended for 16:9. (source: https://developers.google.com/youtube/player_parameters)",
+      "Owners can turn off embedding in YouTube Studio (Details > Show more > Allow embedding); age-restricted videos redirect viewers to YouTube. (source: https://support.google.com/youtube/answer/171780?hl=en)",
+      "Embedders must send an HTTP Referer; without it viewers see error 153. (source: https://support.google.com/youtube/answer/171780?hl=en)"
+    ],
+    "do_not_state": [
+      "Shorts should be embedded with a 9:16 vertical box",
+      "A player that loads immediately adds several hundred KB of script",
+      "youtube-nocookie avoids advertising cookies for visitors who don't press play"
+    ],
+    "faq_common": [
+      "How do I embed a YouTube video on my website?",
+      "How do I make a YouTube embed responsive?",
+      "Why doesn't my embedded video autoplay?",
+      "How do I loop an embedded YouTube video?",
+      "How do I start an embed at a specific time?",
+      "What is youtube-nocookie.com / privacy-enhanced mode?",
+      "Can I hide related videos or the YouTube logo?",
+      "Why is my embedded video not showing?"
+    ],
+    "tasks": [
+      "Reach the targets by rewording existing headings, subtitle, block intros, FAQ questions and answers. Add at most 2 new FAQ items and no new sections.",
+      "Cover the listed entities where they fit existing blocks; one sentence each is enough.",
+      "Entities describe the topic, not our features. Never claim the tool does something unless the page source already says so (no new filters, modes, exports, history, scores).",
+      "State platform facts only from 'Verified facts'. Never state anything from 'Do not state'.",
+      "Use each variant at least once where it reads naturally.",
+      "Use the verified player facts (modestbranding has no effect, rel=0 behaviour, autoplay does not add views, error 153) only where they fit existing blocks or FAQ.",
+      "If users can't remove the YouTube logo, say so plainly."
+    ],
+    "keyword_note": "Candidate confirmed: Elfsight, Keywords Everywhere and embed.tube all use exactly 'YouTube Embed Code Generator' as H1. TunePocket uses 'YouTube Embedder' and Elfsight's FAQ uses 'YouTube embedder'. Only 4 tool pages read; the 5th organic result (MiniTool) is a 'best generators' listicle, skipped."
+  },
+  "youtube-chapter-generator": {
+    "keyword": "youtube chapter generator",
+    "core": "chapter generator",
+    "variants": [
+      "youtube timestamp generator",
+      "youtube chapters generator",
+      "generate youtube timestamps",
+      "youtube chapters with timestamps",
+      "how to add chapters to a youtube video"
+    ],
+    "targets": "exact 'youtube chapter generator' 6-10 per 1000 words (now 2.6 in 1168 rendered words, 3 uses); 2 uses in H1 + subtitle + first lines (now 1); 4-6 H2/H3 headings with the keyword, 'chapter generator' or a variant (now 0 of 12, widget headings included); 3-5 FAQ questions with the keyword or a variant (now 1 of 11).",
+    "entities": [
+      "first timestamp 00:00: Rule number one; most common reason chapters fail",
+      "minimum three timestamps, ascending order: Hard eligibility rule",
+      "10-second minimum chapter length: Hard rule; vidIQ notes it applies to the last chapter too",
+      "timestamp format (m:ss, h:mm:ss over one hour): Users ask how to format long videos",
+      "video description (where chapters are pasted): Chapters are created from description text",
+      "YouTube Studio: Where the description is edited and auto chapters toggled",
+      "automatic chapters (Allow automatic chapters setting): Manual chapters override them; users ask how to turn them off",
+      "chapters not showing (troubleshooting): Big FAQ across top pages",
+      "Key moments in Google Search: Second benefit pages sell",
+      "chapters vs timestamps difference: Bridges the two search phrasings",
+      "descriptive chapter titles: Tip on what to write instead of 'Part 1'",
+      "validation / warnings before copying: vidIQ and 1of10 validate the list against the rules"
+    ],
+    "facts": [
+      "The first timestamp in the description must start with 00:00. (source: https://support.google.com/youtube/answer/9884579?hl=en)",
+      "A video needs at least three timestamps listed in ascending order to get chapters. (source: https://support.google.com/youtube/answer/9884579?hl=en)",
+      "The minimum length for a video chapter is 10 seconds. (source: https://support.google.com/youtube/answer/9884579?hl=en)",
+      "Chapters you add manually override automatic chapters. (source: https://support.google.com/youtube/answer/9884579?hl=en)",
+      "Automatic chapters are controlled in YouTube Studio (Content > video > Show more > 'Allow automatic chapters'), on by default for new uploads; can be turned off for all uploads in Settings > Upload defaults > Advanced settings. (source: https://support.google.com/youtube/answer/9884579?hl=en)",
+      "Channels with active strikes, and videos that may be inappropriate for some viewers, do not get the chapters feature; access to chapters may require advanced features. (source: https://support.google.com/youtube/answer/9884579?hl=en)",
+      "Google Search may automatically enable key moments for YouTube videos from description timestamps, and prefers timestamps you list yourself (one per line, labeled, chronological). (source: https://developers.google.com/search/docs/appearance/structured-data/video)",
+      "To share a video from a specific point, check 'Start at' in the Share panel and enter the time (e.g. 2:30). (source: https://support.google.com/youtube/answer/57741?hl=en)",
+      "Description text (where chapters live) can be up to 5,000 characters. (source: https://support.google.com/youtube/answer/12948449?hl=en)"
+    ],
+    "do_not_state": [
+      "Timestamp format m:ss under an hour, h:mm:ss for longer videos",
+      "A 10-minute video could have up to about 60 chapters; 5-15 is typical",
+      "Chapters help SEO / video performance",
+      "YouTube video IDs are 11 characters"
+    ],
+    "faq_common": [
+      "How do I add chapters to a YouTube video?",
+      "What format does YouTube require for chapters/timestamps?",
+      "Why are my YouTube chapters not showing?",
+      "What is the difference between chapters and timestamps?",
+      "Do YouTube chapters help with search or Google key moments?",
+      "Can I turn off automatic chapters?",
+      "How many chapters can a video have?",
+      "Can I edit the chapter titles?"
+    ],
+    "tasks": [
+      "Reach the targets by rewording existing headings, subtitle, block intros, FAQ questions and answers. Add at most 2 new FAQ items and no new sections.",
+      "Cover the listed entities where they fit existing blocks; one sentence each is enough.",
+      "Entities describe the topic, not our features. Never claim the tool does something unless the page source already says so (no new filters, modes, exports, history, scores).",
+      "State platform facts only from 'Verified facts'. Never state anything from 'Do not state'.",
+      "Use each variant at least once where it reads naturally.",
+      "'youtube timestamp generator' is an equally strong query: use it in one heading and one FAQ question."
+    ],
+    "keyword_note": "Keep 'youtube chapter generator' (vidIQ, ScreenApp, Bannerbear H1s). 'youtube timestamp generator' is an equally live phrasing with its own set of dedicated tool pages (Castmagic, 1of10, Adaptlypost, Exemplary, Zubtitle); vidIQ answers it via an FAQ 'Is this a YouTube timestamp generator?'. Use it as the main secondary in an H2 and FAQ. 'youtube timestamp link generator' (?t= share links, Keywords Everywhere) is a different intent, mention only in passing."
+  },
+  "youtube-title-generator": {
+    "keyword": "youtube title generator",
+    "core": "title generator",
+    "variants": [
+      "ai youtube title generator",
+      "free youtube title generator",
+      "youtube video title generator",
+      "youtube title ideas",
+      "catchy youtube titles",
+      "generate youtube titles"
+    ],
+    "targets": "exact 'youtube title generator' 6-10 per 1000 words (now 8.8 in 1359 rendered words, 12 uses); 2 uses in H1 + subtitle + first lines (now 2); 4-6 H2/H3 headings with the keyword, 'title generator' or a variant (now 2 of 25, widget headings included); 3-5 FAQ questions with the keyword or a variant (now 2 of 11).",
+    "entities": [
+      "100-character title limit: Hard platform limit; most-asked length FAQ",
+      "Truncation in search/mobile (~60-70 chars): Practical length advice on 4 pages",
+      "Character count per generated title: Shown by Submagic; helps pick length",
+      "Main keyword early in the title: SEO advice on every page",
+      "Click-through rate (impressions CTR): The metric titles influence",
+      "Title + thumbnail as one promise: Strong pattern on top pages",
+      "Clickbait / misleading titles: Policy risk and viewer drop-off",
+      "Search intent vs curiosity (search vs browse/suggested): Explains which title style to choose",
+      "Title formulas: how-to, numbers/lists, questions, bold claims: Examples users want",
+      "A/B test titles in YouTube Studio: Official way to compare titles"
+    ],
+    "facts": [
+      "Video title max length is 100 characters (any UTF-8 except < and >). (source: https://developers.google.com/youtube/v3/docs/videos)",
+      "Impressions CTR measures how often viewers watched a video after seeing a registered impression. (source: https://support.google.com/youtube/answer/7628154?hl=en)",
+      "Half of all channels and videos have an impressions CTR between 2% and 10%; it varies by content, audience and where the impression was shown. (source: https://support.google.com/youtube/answer/7628154?hl=en)",
+      "YouTube Studio A/B testing compares up to 3 titles and/or thumbnails; the winner is chosen by watch time share; desktop only, advanced features required; not for Shorts; takes up to 2 weeks. (source: https://support.google.com/youtube/answer/16391400?hl=en)",
+      "Spam policy prohibits maliciously misleading titles, thumbnails or descriptions meant to trick users into clicking a video that does not deliver what was promised. (source: https://support.google.com/youtube/answer/2801973?hl=en)",
+      "Title, thumbnail and description are more important metadata for discovery than tags. (source: https://support.google.com/youtube/answer/146402?hl=en)"
+    ],
+    "do_not_state": [
+      "Titles are truncated at about 70 characters in search, suggested and mobile",
+      "Keep titles around 60-70 characters",
+      "Aim for 50-60 characters",
+      "Quick exits after a click make the algorithm stop recommending the video"
+    ],
+    "faq_common": [
+      "how long should a youtube title be",
+      "what makes a good youtube title",
+      "how to write catchy youtube titles",
+      "how to optimize a youtube title for seo",
+      "can i change a youtube title after publishing",
+      "should my title target search or curiosity",
+      "can i generate titles for youtube shorts",
+      "is the youtube title generator free"
+    ],
+    "tasks": [
+      "Reach the targets by rewording existing headings, subtitle, block intros, FAQ questions and answers. Add at most 2 new FAQ items and no new sections.",
+      "Cover the listed entities where they fit existing blocks; one sentence each is enough.",
+      "Entities describe the topic, not our features. Never claim the tool does something unless the page source already says so (no new filters, modes, exports, history, scores).",
+      "State platform facts only from 'Verified facts'. Never state anything from 'Do not state'.",
+      "Use each variant at least once where it reads naturally.",
+      "Do not promise a title score or strength rating.",
+      "Do not state the 60-70 character truncation advice as an official rule."
+    ],
+    "keyword_note": "Candidate confirmed. 'YouTube Title Generator' is the dominant H1/title; 'AI YouTube title generator' is a strong secondary (Hootsuite, vidIQ, CoSchedule, Filmora URLs). Hootsuite's top result is literally 'ai youtube title generator free'."
+  },
+  "youtube-description-generator": {
+    "keyword": "youtube description generator",
+    "core": "description generator",
+    "variants": [
+      "youtube video description generator",
+      "AI youtube description generator",
+      "free youtube description generator",
+      "youtube description template",
+      "how to write a youtube description",
+      "SEO youtube description"
+    ],
+    "targets": "exact 'youtube description generator' 6-10 per 1000 words (now 2.5 in 1197 rendered words, 3 uses); 2 uses in H1 + subtitle + first lines (now 1); 4-6 H2/H3 headings with the keyword, 'description generator' or a variant (now 1 of 11, widget headings included); 3-5 FAQ questions with the keyword or a variant (now 1 of 10).",
+    "entities": [
+      "keywords (1-2 main words shared with the title): Core SEO purpose of a description; YouTube itself advises matching title and description words",
+      "Show more / more cutoff (first few lines): Only the first lines show before expansion, so the hook and main keyword go there",
+      "5,000-character description limit: Hard platform limit users ask about",
+      "hashtags (placement, 3 shown above title, 60 cap): Most pages tell users to add hashtags; official rules are concrete",
+      "timestamps / video chapters: Descriptions are where chapters live",
+      "links (playlists, related videos, channel profile links): Every page recommends linking; official tips name playlists and profile links",
+      "call to action (subscribe, comment, link click): Standard section of a generated description",
+      "YouTube SEO / search discoverability: Main promised benefit",
+      "YouTube Shorts descriptions: Users ask whether the tool works for Shorts",
+      "templates / examples by video type (tutorial, review, vlog, gaming, podcast): vidIQ's strongest block; QuillBot shows a sample",
+      "unique description per video / no keyword stuffing: Official tip; tag-like lists in descriptions are against policy"
+    ],
+    "facts": [
+      "Video descriptions can be up to 5,000 characters. (source: https://support.google.com/youtube/answer/12948449?hl=en)",
+      "Description (and title) may not contain the characters < and >. (source: https://developers.google.com/youtube/v3/docs/videos)",
+      "Only the first part of the description shows before 'Show more' (desktop) or 'more' (mobile); put key information in the first few lines. (source: https://support.google.com/youtube/answer/12948449?hl=en)",
+      "YouTube suggests choosing 1-2 main words that describe the video and using them in both title and description; each video should have a unique description. (source: https://support.google.com/youtube/answer/12948449?hl=en)",
+      "Descriptions support bold, italic and strikethrough; a line starting with *, + or - plus a space becomes a bullet. (source: https://support.google.com/youtube/answer/12948449?hl=en)",
+      "Up to three hashtags from the description, the ones considered most engaging, appear by the video title. (source: https://support.google.com/youtube/answer/6390658?hl=en)",
+      "If a video has more than 60 hashtags, YouTube ignores all hashtags on it. (source: https://support.google.com/youtube/answer/6390658?hl=en)",
+      "Hashtags contain no spaces; unrelated or misleading hashtags may lead to removal of the video. (source: https://support.google.com/youtube/answer/6390658?hl=en)",
+      "Chapters from description timestamps need a first timestamp of 00:00, at least three timestamps in ascending order, and chapters of at least 10 seconds. (source: https://support.google.com/youtube/answer/9884579?hl=en)"
+    ],
+    "do_not_state": [
+      "Roughly the first 150 characters are visible before the cutoff; keyword should be in the first 25 words",
+      "The first 200 words of a description show up in search results",
+      "Recommended length 1,500 to 2,000 characters; 5,000 chars is about 800 words",
+      "Aim for 200+ words; under 50 words is a common mistake",
+      "Mobile users watch twice as many videos as desktop users"
+    ],
+    "faq_common": [
+      "Is the YouTube description generator free?",
+      "How long can a YouTube description be?",
+      "How do I write an SEO-friendly YouTube description?",
+      "Where should hashtags go in a YouTube description?",
+      "How do I add timestamps or chapters to a description?",
+      "Does it work for YouTube Shorts?",
+      "Can I edit the generated description?",
+      "Is there a YouTube description template I can copy?"
+    ],
+    "tasks": [
+      "Reach the targets by rewording existing headings, subtitle, block intros, FAQ questions and answers. Add at most 2 new FAQ items and no new sections.",
+      "Cover the listed entities where they fit existing blocks; one sentence each is enough.",
+      "Entities describe the topic, not our features. Never claim the tool does something unless the page source already says so (no new filters, modes, exports, history, scores).",
+      "State platform facts only from 'Verified facts'. Never state anything from 'Do not state'.",
+      "Use each variant at least once where it reads naturally.",
+      "No source supports a specific above-the-fold character count; say 'the first few lines' as YouTube does."
+    ],
+    "keyword_note": "Candidate confirmed: vidIQ, Descript, QuillBot, Canva and most of the SERP use 'YouTube description generator' in H1/title. Hootsuite and Ahrefs use 'YouTube video description generator' (exact H1). 'YouTube channel description generator' is a separate intent (channel About text, 1,000-char limit) and should not be targeted on this page."
+  },
+  "youtube-tag-generator": {
+    "keyword": "youtube tag generator",
+    "core": "tag generator",
+    "variants": [
+      "free youtube tag generator",
+      "youtube tags generator",
+      "ai youtube tag generator",
+      "generate youtube tags",
+      "seo-friendly youtube tags",
+      "youtube video tags"
+    ],
+    "targets": "exact 'youtube tag generator' 6-10 per 1000 words (now 1.7 in 1210 rendered words, 2 uses); 2 uses in H1 + subtitle + first lines (now 1); 4-6 H2/H3 headings with the keyword, 'tag generator' or a variant (now 0 of 31, widget headings included); 3-5 FAQ questions with the keyword or a variant (now 1 of 7).",
+    "entities": [
+      "500-character tags limit: Hard constraint the generated list must fit; most-asked FAQ",
+      "YouTube Studio (Details > Show more > Tags): Where users paste the output; every how-to block ends here",
+      "Tags play a minimal role in discovery: Honest framing YouTube itself states; top pages quote it",
+      "Commonly misspelled topics: The one use case YouTube names for tags",
+      "Metadata (title, description, thumbnail, category): Places tags inside the full upload metadata",
+      "Tags vs hashtags: Frequent confusion; hashtags are public and clickable, tags go into a separate field in YouTube Studio",
+      "Broad vs specific / long-tail tags: Standard structure of a good tag set",
+      "Main / focus keyword as first tag: Ordering advice repeated across pages",
+      "Recommended tag count: Common FAQ; ranges vary (5-8, 5-15, 10-20)",
+      "YouTube Shorts: Users ask if tags work on Shorts",
+      "Spam / excessive tags in description: Official policy warning; avoid stuffing",
+      "Copy all (comma-separated): Output format users expect for pasting"
+    ],
+    "facts": [
+      "Tags play a minimal role in a video's discovery; title, thumbnail and description are more important metadata. (source: https://support.google.com/youtube/answer/146402?hl=en)",
+      "Tags can be useful if the video's content is commonly misspelled. (source: https://support.google.com/youtube/answer/146402?hl=en)",
+      "New upload: add tags in the Details step via MORE OPTIONS; existing video: click SHOW MORE. Tags can also be edited in the YouTube mobile app. (source: https://support.google.com/youtube/answer/146402?hl=en)",
+      "Adding excessive tags to a video description is against YouTube's policies on spam, deceptive practices and scams. (source: https://support.google.com/youtube/answer/146402?hl=en)",
+      "snippet.tags has a maximum total length of 500 characters; separators count, and a tag containing a space counts as quoted (+2 characters). (source: https://developers.google.com/youtube/v3/docs/videos)",
+      "Tags over 100 characters, single-character ASCII/Latin-1 tags and duplicates are silently dropped. (source: https://developers.google.com/youtube/v3/docs/videos)",
+      "Tags are not displayed on the video's watch page; viewers see the title, description and hashtags. (source: any YouTube watch page; checked by observation, no Help page states it)"
+    ],
+    "do_not_state": [
+      "Individual tags should be about 30 characters max",
+      "Use 5 to 8 tags per video",
+      "Update tags about every 3 months"
+    ],
+    "faq_common": [
+      "what are youtube tags",
+      "how many tags should i use on youtube",
+      "what is the youtube tag character limit",
+      "do youtube tags still matter",
+      "how to add tags to a youtube video",
+      "do tags work for youtube shorts",
+      "what is the difference between tags and hashtags on youtube",
+      "is the youtube tag generator free"
+    ],
+    "tasks": [
+      "Reach the targets by rewording existing headings, subtitle, block intros, FAQ questions and answers. Add at most 2 new FAQ items and no new sections.",
+      "Cover the listed entities where they fit existing blocks; one sentence each is enough.",
+      "Entities describe the topic, not our features. Never claim the tool does something unless the page source already says so (no new filters, modes, exports, history, scores).",
+      "State platform facts only from 'Verified facts'. Never state anything from 'Do not state'.",
+      "Use each variant at least once where it reads naturally.",
+      "The widget is a component; only edit the page file. The page already says tags play a minimal role, keep that."
+    ],
+    "keyword_note": "Candidate confirmed. Singular 'YouTube Tag Generator' is the H1/title wording on almost every top result (vidIQ, Keywords Everywhere, Comment Picker, CoSchedule, ryrob, CapCut). 'tags generator' appears only in Chrome Web Store / Product Hunt listings."
+  },
+  "youtube-hashtag-generator": {
+    "keyword": "youtube hashtag generator",
+    "core": "hashtag generator",
+    "variants": [
+      "free youtube hashtag generator",
+      "ai youtube hashtag generator",
+      "generate youtube hashtags",
+      "youtube hashtags for shorts",
+      "hashtags for youtube videos",
+      "youtube hashtag and tag generator"
+    ],
+    "targets": "exact 'youtube hashtag generator' 6-10 per 1000 words (now 2.7 in 1109 rendered words, 3 uses); 2 uses in H1 + subtitle + first lines (now 1); 4-6 H2/H3 headings with the keyword, 'hashtag generator' or a variant (now 0 of 10, widget headings included); 3-5 FAQ questions with the keyword or a variant (now 1 of 10).",
+    "entities": [
+      "Hashtags shown by the video title (up to three): The main visible payoff of hashtags; drives ordering advice",
+      "Hashtag limit / over-tagging: Most-asked FAQ; going over the limit voids all hashtags",
+      "Recommended count (3-5): Every page gives a small practical range",
+      "Description vs title placement: Where to put hashtags",
+      "Hashtag results page: Clicking a hashtag opens a page of videos using it; explains why relevance matters",
+      "No spaces; join words (#TwoWords / CamelCase): Formatting rule users get wrong",
+      "Tags vs hashtags: Frequent confusion; hashtags are public and clickable, tags go into a separate field in YouTube Studio",
+      "YouTube Shorts: Big share of hashtag searches; format toggle on top tools",
+      "Broad vs niche/long-tail hashtags: Structure of a good set",
+      "Misleading / irrelevant hashtags: Official policy: can lead to removal",
+      "Copy / click-to-copy: Expected output UX"
+    ],
+    "facts": [
+      "Out of the hashtags in the description, up to three considered most engaging appear by the video title; all still show in the description. (source: https://support.google.com/youtube/answer/6390658?hl=en)",
+      "If a video or playlist has more than 60 hashtags, YouTube ignores each hashtag on that content. (source: https://support.google.com/youtube/answer/6390658?hl=en)",
+      "Hashtags don't contain spaces; join words (e.g. #TwoWords). (source: https://support.google.com/youtube/answer/6390658?hl=en)",
+      "Too many hashtags, misleading/unrelated hashtags, or plain descriptive tags in the description can lead to removal from uploads or search. (source: https://support.google.com/youtube/answer/6390658?hl=en)",
+      "Hashtags in the title or description link to a results page of other content using that hashtag. (source: https://support.google.com/youtube/answer/6390658?hl=en)",
+      "To add a hashtag, type # in the title or description; YouTube suggests hashtags as you type. (source: https://support.google.com/youtube/answer/6390658?hl=en)",
+      "Videos uploaded after Oct 15, 2024 with a square or vertical aspect ratio up to three minutes long are categorized as Shorts. (source: https://support.google.com/youtube/answer/15424877?hl=en)",
+      "Tags play a minimal role in discovery (hashtags and tags are different fields). (source: https://support.google.com/youtube/answer/146402?hl=en)",
+      "Tags are not displayed on the video's watch page; viewers see the title, description and hashtags. (source: any YouTube watch page; checked by observation, no Help page states it)"
+    ],
+    "do_not_state": [
+      "YouTube allows up to 15 hashtags; more than 15 and all are ignored",
+      "Same 15-hashtag limit",
+      "#Shorts tag has not been required for years",
+      "Hashtags are case-insensitive",
+      "Put 0-1 hashtag in title, 2-3 in description"
+    ],
+    "faq_common": [
+      "how many hashtags should i use on youtube",
+      "where do hashtags go on youtube",
+      "do hashtags help youtube views",
+      "do i need #shorts on youtube shorts",
+      "difference between tags and hashtags on youtube",
+      "can too many hashtags hurt a youtube video",
+      "should i use trending hashtags on youtube",
+      "is the youtube hashtag generator free"
+    ],
+    "tasks": [
+      "Reach the targets by rewording existing headings, subtitle, block intros, FAQ questions and answers. Add at most 2 new FAQ items and no new sections.",
+      "Cover the listed entities where they fit existing blocks; one sentence each is enough.",
+      "Entities describe the topic, not our features. Never claim the tool does something unless the page source already says so (no new filters, modes, exports, history, scores).",
+      "State platform facts only from 'Verified facts'. Never state anything from 'Do not state'.",
+      "Use each variant at least once where it reads naturally.",
+      "Never state a 15-hashtag limit; the official rule is that over 60 hashtags YouTube ignores all of them, and up to 3 show by the title."
+    ],
+    "keyword_note": "Candidate confirmed; exact phrase is the H1/title on nearly every result (vidIQ, Buffer, Keywords Everywhere, SocialBee, Opus, Linktree). SERP is crowded with social-media-suite tool pages, few guides."
+  },
+  "youtube-video-idea-generator": {
+    "keyword": "youtube video idea generator",
+    "core": "video idea generator",
+    "variants": [
+      "youtube video ideas generator",
+      "AI youtube video idea generator",
+      "youtube video ideas",
+      "youtube content ideas",
+      "what to post on youtube",
+      "youtube shorts ideas"
+    ],
+    "targets": "exact 'youtube video idea generator' 6-10 per 1000 words (now 2.1 in 1418 rendered words, 3 uses); 2 uses in H1 + subtitle + first lines (now 1); 4-6 H2/H3 headings with the keyword, 'video idea generator' or a variant (now 0 of 11, widget headings included); 3-5 FAQ questions with the keyword or a variant (now 1 of 10).",
+    "entities": [
+      "niche / topic input: The main input on every tool",
+      "keywords viewers search: Ideas should match search demand",
+      "working title (idea to title to script): Every page frames the idea as the start of title and script",
+      "YouTube Shorts ideas: Format split many users need",
+      "ideas by niche (gaming, tech, cooking, fitness, finance, travel, education): Largest content block on vidIQ and YouMind",
+      "beginner and faceless channel ideas: High-intent sub-questions",
+      "YouTube Studio Inspiration tab (being deprecated): FAQ: does YouTube have its own idea generator",
+      "Ask Studio: YouTube's own AI brainstorming in Studio, replacement path for Inspiration",
+      "validating an idea (search it on YouTube, search suggestions, comments on similar videos): Practical check without scores",
+      "unique angle / will others get the same ideas: Recurring FAQ"
+    ],
+    "facts": [
+      "The Inspiration tab in YouTube Studio (Content > Get Inspired) gives AI idea and outline suggestions, in English only, on desktop. (source: https://support.google.com/youtube/answer/15575509?hl=en)",
+      "Starting August 2026 YouTube is gradually deprecating the Inspiration tab and points creators to Ask Studio for brainstorming. (source: https://support.google.com/youtube/answer/15575509?hl=en)",
+      "Ask Studio is an AI partner inside YouTube Studio that can brainstorm video ideas and save them as Idea cards. (source: https://support.google.com/youtube/answer/16291691)",
+      "Ask Studio is not available to creators under 18, Official Artist Channels or Made for Kids channels. (source: https://support.google.com/youtube/answer/16291691)",
+      "Shorts can be up to three minutes long if square or vertical (uploads on or after 15 Oct 2024 for standard channels). (source: https://support.google.com/youtube/answer/15424877?hl=en)"
+    ],
+    "do_not_state": [
+      "Over 20 million videos are uploaded to YouTube per day",
+      "YouTube Shorts maximum is 90 seconds (contradicted by official 3-minute page)",
+      "YouTube Trends tab as an idea source"
+    ],
+    "faq_common": [
+      "How do I come up with ideas for YouTube videos?",
+      "What should I post on YouTube when I run out of ideas?",
+      "What are good YouTube video ideas for beginners?",
+      "Does YouTube have its own video idea generator?",
+      "Can it give me YouTube Shorts ideas?",
+      "Can I make YouTube videos without showing my face?",
+      "Will other people get the same ideas?",
+      "Is the YouTube video idea generator free?"
+    ],
+    "tasks": [
+      "Reach the targets by rewording existing headings, subtitle, block intros, FAQ questions and answers. Add at most 2 new FAQ items and no new sections.",
+      "Cover the listed entities where they fit existing blocks; one sentence each is enough.",
+      "Entities describe the topic, not our features. Never claim the tool does something unless the page source already says so (no new filters, modes, exports, history, scores).",
+      "State platform facts only from 'Verified facts'. Never state anything from 'Do not state'.",
+      "Use each variant at least once where it reads naturally.",
+      "You may mention that YouTube is gradually deprecating the Studio Inspiration tab from August 2026 and points to Ask Studio, in one FAQ answer at most."
+    ],
+    "keyword_note": "Keep the candidate. vidIQ (H1 'Free YouTube Video Idea Generator') and ryrob use singular 'idea'; YouMind and RightBlogger use plural 'YouTube Video Ideas Generator'. Both forms appear in titles, so use the plural in an H2/FAQ. Captions.ai result redirected to a generic editor page, replaced by ryrob."
+  },
+  "youtube-title-score-checker": {
+    "keyword": "youtube title analyzer",
+    "core": "title analyzer",
+    "variants": [
+      "youtube title checker",
+      "youtube title length checker",
+      "youtube seo title checker",
+      "check youtube title",
+      "youtube video title analyzer"
+    ],
+    "targets": "exact 'youtube title analyzer' 6-10 per 1000 words (now 3.4 in 1172 rendered words, 4 uses); 2 uses in H1 + subtitle + first lines (now 1); 4-6 H2/H3 headings with the keyword, 'title analyzer' or a variant (now 1 of 9, widget headings included); 3-5 FAQ questions with the keyword or a variant (now 2 of 10).",
+    "entities": [
+      "100-character title limit: Hard platform rule",
+      "Invalid characters < and >: Studio rejects them",
+      "Truncation / visible length on mobile, search, sidebar: Main reason for a length check",
+      "Character and word count: Basic output",
+      "Keyword placement / front-loading: Search relevance",
+      "All caps / capitalization: Spammy look",
+      "Clickbait / misleading titles: Policy risk; YouTube spam policy covers malicious clickbait",
+      "Title plus thumbnail as one package: Titles judged with thumbnail",
+      "CTR (impressions click-through rate): What a title influences",
+      "YouTube Studio: edit title after publishing: FAQ",
+      "Test & compare (A/B test titles and thumbnails): Real testing alternative",
+      "Good vs bad title examples: Teaching block",
+      "Limits of any analyzer (cannot predict views): Honest framing"
+    ],
+    "facts": [
+      "Video titles have a character limit of 100 characters and cannot include invalid characters (source: https://support.google.com/youtube/answer/57404?hl=en)",
+      "snippet.title has a maximum length of 100 characters and can contain any valid UTF-8 characters except < and > (source: https://developers.google.com/youtube/v3/docs/videos)",
+      "Descriptions are limited to 5,000 characters; tags play a minimal role in discovery (source: https://support.google.com/youtube/answer/57404?hl=en)",
+      "Spam policy covers malicious clickbait: maliciously misleading titles or thumbnails for a video that does not deliver what was promised (example: title promises a full match, video shows a clip) (source: https://support.google.com/youtube/answer/2801973?hl=en)",
+      "Test & compare tests up to 3 titles and thumbnails; the option with the highest watch time is shown to all viewers; desktop Studio only, requires advanced features (source: https://support.google.com/youtube/answer/13861714?hl=en)",
+      "Impressions CTR measures how often viewers watched after a registered impression; half of channels and videos fall between 2% and 10% (source: https://support.google.com/youtube/answer/7628154?hl=en)"
+    ],
+    "do_not_state": [
+      "Titles can be up to 200 characters (contradicts official 100)",
+      "Ideal length 50-70 characters to avoid truncation",
+      "50-60 characters optimal; titles over 60 get truncated; all caps may be suppressed",
+      "Search titles limited to 600 px; mobile shows 45-55 characters",
+      "About 40 visible characters for Shorts titles on phone; up to 3 description hashtags shown by the title"
+    ],
+    "faq_common": [
+      "How long can a YouTube title be?",
+      "What is the ideal YouTube title length?",
+      "Should my keyword be at the start of the title?",
+      "Do numbers, capitals or emoji help a YouTube title?",
+      "Is clickbait bad for YouTube titles?",
+      "Can I change my YouTube title after publishing?",
+      "Can a title analyzer tell me if my video will get views?",
+      "How do I A/B test YouTube titles?"
+    ],
+    "tasks": [
+      "Reach the targets by rewording existing headings, subtitle, block intros, FAQ questions and answers. Add at most 2 new FAQ items and no new sections.",
+      "Cover the listed entities where they fit existing blocks; one sentence each is enough.",
+      "Entities describe the topic, not our features. Never claim the tool does something unless the page source already says so (no new filters, modes, exports, history, scores).",
+      "State platform facts only from 'Verified facts'. Never state anything from 'Do not state'.",
+      "Use each variant at least once where it reads naturally.",
+      "The tool is the Title Analyzer and must never present a score. 'youtube title checker' is the second variant. Do not use 'title score checker' as a selling phrase."
+    ],
+    "keyword_note": "Keep 'youtube title analyzer': it is the H1/title phrasing of vidIQ, CoSchedule and SocialRails and dominates that SERP. 'youtube title checker' is the second phrasing (Keywords Everywhere, OutlierKit, CapitalizeMyTitle, CoSchedule subpage). 'title score checker' is not a common H1; the query 'youtube title score checker' returns the same analyzer/checker pages, which sell a 0-100 score (vidIQ 'Score Any YouTube Title', SocialRails 'score out of 100', CoSchedule 'Headline Score'). Our page must not present a score; Keywords Everywhere and OutlierKit show the no-score model (pass/warning chips per check) works. Slug contains 'score' while the page cannot show one; consider a redirect to a neutral slug."
+  },
+  "youtube-channel-name-generator": {
+    "keyword": "youtube channel name generator",
+    "core": "channel name generator",
+    "variants": [
+      "youtube name generator",
+      "AI youtube channel name generator",
+      "youtube channel name ideas",
+      "youtube username generator",
+      "youtube handle ideas",
+      "how to choose a youtube channel name"
+    ],
+    "targets": "exact 'youtube channel name generator' 6-10 per 1000 words (now 6.4 in 1563 rendered words, 10 uses); 2 uses in H1 + subtitle + first lines (now 2); 4-6 H2/H3 headings with the keyword, 'channel name generator' or a variant (now 2 of 26, widget headings included); 3-5 FAQ questions with the keyword or a variant (now 2 of 12).",
+    "entities": [
+      "niche: Name should signal what the channel covers",
+      "branding / brand name: Main argument for a good name",
+      "consistency across social platforms: Recurring FAQ",
+      "keywords in the name: Optional input on most tools",
+      "short, memorable, easy to spell: Top best practice",
+      "handle (@handle) and youtube.com/@ URL: Name is not unique, handle is; users confuse them",
+      "channel name vs handle vs username: Wix FAQ; core confusion",
+      "handle rules (3-30 characters, allowed characters): Hard rules nobody in the top 5 states",
+      "availability check (search YouTube, try youtube.com/@name): Recurring FAQ",
+      "changing the name later (2 times in 14 days): Recurring FAQ; Buffer states a wrong rule",
+      "verification badge removed on name change: Important consequence, not mentioned by competitors",
+      "avoid numbers and special characters: Common tip",
+      "Community Guidelines apply to names: Rule for names and handles",
+      "name ideas / examples by niche (gaming etc.): Wix lists 20 names, vidIQ gaming tips"
+    ],
+    "facts": [
+      "You can change your channel name twice within a 14-day period. (source: https://support.google.com/youtube/answer/2657964?hl=en)",
+      "You can change your handle twice within a 14-day period. (source: https://support.google.com/youtube/answer/2657964?hl=en)",
+      "Changing the channel name removes the verification badge; the new name may take a few days to show across YouTube. (source: https://support.google.com/youtube/answer/2657964?hl=en)",
+      "If the name won't update, delete any channel name translations first. (source: https://support.google.com/youtube/answer/2657964?hl=en)",
+      "Handles are 3-30 characters (Han/Hangul 1-10; Ethiopic, Hiragana, Katakana 2-20). (source: https://support.google.com/youtube/answer/11585688?hl=en)",
+      "Handles may use letters or numbers plus underscores, hyphens, periods and Latin middle dots; separators can't be first or last; handles aren't case-sensitive. (source: https://support.google.com/youtube/answer/11585688?hl=en)",
+      "Handles must be unique, not URL-like or phone-number-like, follow Community Guidelines, and can't be sold or transferred. (source: https://support.google.com/youtube/answer/11585688?hl=en)",
+      "A handle starts with @ and becomes the channel URL (youtube.com/@handle). (source: https://support.google.com/youtube/answer/11585688?hl=en)",
+      "Channel description can be up to 1,000 characters. (source: https://developers.google.com/youtube/v3/docs/channels)"
+    ],
+    "do_not_state": [
+      "Channel names can be up to 100 characters",
+      "Up to three name changes within a 90-day period (conflicts with official 2 per 14 days)",
+      "Most successful channels use names of 3 to 20 characters",
+      "Two channels can have the same display name"
+    ],
+    "faq_common": [
+      "What makes a good YouTube channel name?",
+      "How long can a YouTube channel name be?",
+      "Can I change my YouTube channel name later?",
+      "How do I check if a YouTube channel name is taken?",
+      "What's the difference between a channel name and a handle?",
+      "Can two YouTube channels have the same name?",
+      "Should my channel name match my other social accounts?",
+      "How do I come up with a gaming channel name?"
+    ],
+    "tasks": [
+      "Reach the targets by rewording existing headings, subtitle, block intros, FAQ questions and answers. Add at most 2 new FAQ items and no new sections.",
+      "Cover the listed entities where they fit existing blocks; one sentence each is enough.",
+      "Entities describe the topic, not our features. Never claim the tool does something unless the page source already says so (no new filters, modes, exports, history, scores).",
+      "State platform facts only from 'Verified facts'. Never state anything from 'Do not state'.",
+      "Use each variant at least once where it reads naturally.",
+      "'youtube name generator' is a strong variant (Hootsuite, Wix, Ahrefs, Canva H1s): use it in one heading and one FAQ question.",
+      "Name change rules come only from the verified facts (twice in 14 days, verification badge removed)."
+    ],
+    "keyword_note": "Close call. Hootsuite, Wix, Ahrefs and Canva use 'YouTube name generator' in the H1/URL; Buffer, vidIQ and Mighty Networks use 'YouTube channel name generator'. Evidence is split, so keep the candidate and use 'YouTube name generator' prominently as a variant (H2 or intro)."
+  }
+}

@@ -1,0 +1,283 @@
+{
+ "slug": "youtube-niche-check",
+ "keyword": "youtube niche checker",
+ "keyword_note": "The SERP for 'youtube niche checker' returns almost only 'YouTube Niche Finder' pages (vidIQ, CollabPals, AllyHub H1s) or 'Niche Analyzer' (TubeLab, NicheProwler); no top result uses 'checker' in the H1. Evidence for 'youtube niche finder' as the dominant phrasing is strong; consider it as the primary keyword with 'niche checker' as a secondary variant.",
+ "variants": [
+  "youtube niche finder",
+  "youtube niche analyzer",
+  "find a youtube niche",
+  "how to choose a youtube niche",
+  "check a youtube niche",
+  "youtube niche research tool"
+ ],
+ "pages_read": [
+  {
+   "url": "https://vidiq.com/fr/youtube-niche-finder/",
+   "h1": "YouTube Niche Finder",
+   "h2": [
+    "How the niche finder works",
+    "How the viability score is calculated",
+    "How to choose a YouTube niche",
+    "Niche reports",
+    "FAQ"
+   ],
+   "faq": [
+    "What is a YouTube niche?",
+    "What is a good viability score?",
+    "Where does the data come from?",
+    "How do I validate demand for a niche?",
+    "What makes a niche profitable?",
+    "How do I find low-competition niches?",
+    "Can I change my niche after launching?"
+   ]
+  },
+  {
+   "url": "https://www.collabpals.com/tools/youtube-niche-finder",
+   "h1": "YouTube Niche Finder",
+   "h2": [
+    "How to Choose a YouTube Niche",
+    "Most Profitable YouTube Niches",
+    "YouTube Ad Rate (CPM) and What You Earn",
+    "Faceless YouTube Niches",
+    "Niches You Can Start With a Phone",
+    "Niche and Sub-Niche: The Difference",
+    "FAQ"
+   ],
+   "faq": [
+    "Best niches for beginners?",
+    "Most profitable niches?",
+    "How much does YouTube pay per 1,000 views?",
+    "Niches without showing your face?",
+    "What is a sub-niche?",
+    "Which niches are growing?",
+    "How do I check a niche before I commit?"
+   ]
+  },
+  {
+   "url": "https://tubelab.net/niche-analyzer",
+   "h1": "Youtube Niche Analyzer",
+   "h2": [
+    "What is the YouTube Attention Market?",
+    "What are YouTube niches?",
+    "What are saturated niches?",
+    "What is a Profitable Niche?"
+   ],
+   "faq": []
+  },
+  {
+   "url": "https://www.nicheprowler.com/tools/youtube/niche-analyzer",
+   "h1": "YouTube Niche Analyzer",
+   "h2": [
+    "How it works",
+    "Understanding the metrics",
+    "Data coverage and limitations",
+    "Who Should Use This",
+    "Common Use Cases",
+    "FAQ"
+   ],
+   "faq": [
+    "Is the analysis based on real-time YouTube data?",
+    "Can I analyze any niche topic?",
+    "How accurate are the AI insights?"
+   ]
+  },
+  {
+   "url": "https://allyhub.com/tools/youtube-niche-finder",
+   "h1": "YouTube Niche Finder",
+   "h2": [
+    "What Can the Niche Finder Do",
+    "How to Use It",
+    "Why Choose It",
+    "Who Uses It",
+    "FAQs"
+   ],
+   "faq": [
+    "What is a YouTube niche finder?",
+    "Does it show search volume or CPM?",
+    "How do you tell if a niche is good?",
+    "Can I find niches for YouTube Shorts?"
+   ]
+  }
+ ],
+ "entities": [
+  {
+   "name": "Search demand (YouTube autocomplete, related searches)",
+   "why": "Core question of any niche check: do people look for this topic",
+   "coverage": "5 of 5",
+   "use": "yes",
+   "note": "Describe as observed signals, not a 0-100 demand score"
+  },
+  {
+   "name": "Competition / saturation (how crowded)",
+   "why": "Second core question; pages describe crowded vs open niches",
+   "coverage": "5 of 5",
+   "use": "yes",
+   "note": "Show the actual top channels and their public counts; no 'low/medium/high' rating"
+  },
+  {
+   "name": "Sub-niche",
+   "why": "Pages push narrowing a broad topic into a specific angle",
+   "coverage": "3 of 5",
+   "use": "yes"
+  },
+  {
+   "name": "Size of top channels in the niche (subscriber counts)",
+   "why": "Main evidence for how crowded a niche is",
+   "coverage": "3 of 5",
+   "use": "yes",
+   "note": "Counts are rounded to 3 significant figures by YouTube"
+  },
+  {
+   "name": "Monetization potential (ads, sponsors, affiliate, products)",
+   "why": "Users want to know if a niche can pay",
+   "coverage": "4 of 5",
+   "use": "yes"
+  },
+  {
+   "name": "RPM",
+   "why": "Creator earnings per 1,000 views; frequent FAQ",
+   "coverage": "3 of 5",
+   "use": "yes",
+   "note": "Use the official definition; no per-niche dollar figures"
+  },
+  {
+   "name": "CPM / ad rate",
+   "why": "Advertiser-side rate; pages mix it up with RPM",
+   "coverage": "3 of 5",
+   "use": "optional",
+   "note": "Explain RPM vs CPM difference; per-niche CPM numbers are third-party estimates"
+  },
+  {
+   "name": "YouTube Shorts niches",
+   "why": "Several pages cover Shorts-only niches",
+   "coverage": "3 of 5",
+   "use": "yes"
+  },
+  {
+   "name": "Faceless niches",
+   "why": "Popular sub-intent in FAQs and H2s",
+   "coverage": "2 of 5",
+   "use": "optional"
+  },
+  {
+   "name": "Growing / rising interest",
+   "why": "Pages tag trending niches",
+   "coverage": "2 of 5",
+   "use": "optional",
+   "note": "Only as a raw recency signal (recent uploads with views), no growth score"
+  },
+  {
+   "name": "Outlier videos from small channels",
+   "why": "Evidence that newcomers can break through",
+   "coverage": "2 of 5",
+   "use": "optional",
+   "note": "Show videos, no multiplier"
+  },
+  {
+   "name": "Content formats and video ideas in the niche",
+   "why": "Pages move from niche to what to film",
+   "coverage": "3 of 5",
+   "use": "yes"
+  },
+  {
+   "name": "YouTube Partner Program eligibility",
+   "why": "Context for monetization questions",
+   "coverage": "1 of 5",
+   "use": "optional"
+  },
+  {
+   "name": "Data source: YouTube Data API, live data",
+   "why": "Trust FAQ: where the numbers come from",
+   "coverage": "3 of 5",
+   "use": "yes"
+  },
+  {
+   "name": "Private Studio metrics (CTR, impressions, retention, watch time)",
+   "why": "Not available for other channels; sets expectations",
+   "coverage": "1 of 5",
+   "use": "optional"
+  },
+  {
+   "name": "Viability / niche score 0-100",
+   "why": "vidIQ's headline number",
+   "coverage": "1 of 5",
+   "use": "no (compliance)"
+  },
+  {
+   "name": "Competition score, search demand score, growth score",
+   "why": "Scored sub-metrics on competitor pages",
+   "coverage": "1 of 5",
+   "use": "no (compliance)"
+  },
+  {
+   "name": "Engagement ratios across niche channels",
+   "why": "NicheProwler computes ratios",
+   "coverage": "1 of 5",
+   "use": "no (compliance)"
+  },
+  {
+   "name": "Revenue / earnings predictions per niche",
+   "why": "Sold by some tools as estimates",
+   "coverage": "1 of 5",
+   "use": "no",
+   "note": "Not derivable from YouTube data; unverifiable"
+  }
+ ],
+ "facts": [
+  {
+   "fact": "YPP eligibility: 1,000 subscribers plus either 4,000 public long-form watch hours in the last 12 months or 10 million public Shorts views in the last 90 days; Shorts Feed watch hours do not count toward the 4,000",
+   "source": "https://support.google.com/youtube/answer/72851"
+  },
+  {
+   "fact": "RPM = creator revenue per 1,000 views, after YouTube's revenue share, includes ads, memberships, Premium, Super Chat and Super Stickers",
+   "source": "https://support.google.com/youtube/answer/9314357"
+  },
+  {
+   "fact": "CPM = what advertisers spend per 1,000 ad impressions, before revenue share, ads and Premium only; CPM is advertiser-side, RPM creator-side",
+   "source": "https://support.google.com/youtube/answer/9314357"
+  },
+  {
+   "fact": "Creators get 55% of net ad revenue on Watch Page (long-form) and 45% of allocated revenue on Shorts",
+   "source": "https://support.google.com/youtube/answer/72902"
+  },
+  {
+   "fact": "Public subscriberCount is rounded down to three significant figures; channels can hide it (hiddenSubscriberCount)",
+   "source": "https://developers.google.com/youtube/v3/docs/channels"
+  },
+  {
+   "fact": "search.list order options: date, rating, relevance, title, videoCount, viewCount; publishedAfter/publishedBefore take RFC 3339 timestamps",
+   "source": "https://developers.google.com/youtube/v3/docs/search/list"
+  }
+ ],
+ "unverified": [
+  {
+   "claim": "Per-niche RPM ranges (e.g. personal finance about $4.80-$12.80, gaming about $2.40-$6.40)",
+   "seen_at": "https://vidiq.com/fr/youtube-niche-finder/"
+  },
+  {
+   "claim": "YouTube does not publish search volume",
+   "seen_at": "https://allyhub.com/tools/youtube-niche-finder"
+  }
+ ],
+ "faq_common": [
+  "What is a YouTube niche?",
+  "How do I check a YouTube niche before starting a channel?",
+  "How do I know if a YouTube niche is too saturated?",
+  "What are the most profitable YouTube niches?",
+  "How much does YouTube pay per 1,000 views?",
+  "What is a sub-niche?",
+  "Can I find niches for YouTube Shorts?",
+  "Can I start a faceless YouTube channel?",
+  "Is this niche finder free?",
+  "Where does the data come from?"
+ ],
+ "blocks": [
+  "how-to steps (5 of 5)",
+  "FAQ (4 of 5)",
+  "metric explanations / glossary (4 of 5)",
+  "niche lists or examples (2 of 5)",
+  "RPM vs CPM explanation (2 of 5)",
+  "data limitations section (2 of 5)",
+  "related tools (3 of 5)"
+ ]
+}

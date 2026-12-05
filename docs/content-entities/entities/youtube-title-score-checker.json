@@ -1,0 +1,66 @@
+{
+  "slug": "youtube-title-score-checker",
+  "keyword": "youtube title analyzer",
+  "keyword_note": "Keep 'youtube title analyzer': it is the H1/title phrasing of vidIQ, CoSchedule and SocialRails and dominates that SERP. 'youtube title checker' is the second phrasing (Keywords Everywhere, OutlierKit, CapitalizeMyTitle, CoSchedule subpage). 'title score checker' is not a common H1; the query 'youtube title score checker' returns the same analyzer/checker pages, which sell a 0-100 score (vidIQ 'Score Any YouTube Title', SocialRails 'score out of 100', CoSchedule 'Headline Score'). Our page must not present a score; Keywords Everywhere and OutlierKit show the no-score model (pass/warning chips per check) works. Slug contains 'score' while the page cannot show one; consider a redirect to a neutral slug.",
+  "variants": ["youtube title checker", "youtube title score checker (competitor phrasing)", "youtube title length checker", "youtube seo title checker", "check youtube title", "youtube video title analyzer"],
+  "pages_read": [
+    {"url": "https://vidiq.com/youtube-title-analyzer/", "h1": "Score Any YouTube Title In Seconds", "h2": ["vidIQ MCP", "FAQs", "Guides"], "faq": ["How does the analyzer work?", "Is it free?", "What makes a good title score?", "How are similar videos picked?", "Can I score the same title twice?", "Does a high score guarantee more views?", "How long should my title be?"]},
+    {"url": "https://coschedule.com/youtube-title-analyzer", "h1": "The #1 Free YouTube Title Analyzer", "h2": ["What is a YouTube title analyzer?", "How to use (write, analyze, refine)", "Tips for titles that get more clicks", "Analyzing titles for SEO", "FAQ"], "faq": ["Does title matter for SEO?", "How do I know if my title is good?", "Can it suggest alternative titles?", "Good example of an SEO title?"]},
+    {"url": "https://socialrails.com/free-tools/youtube-title-analyzer", "h1": "Free YouTube Title Analyzer", "h2": ["What the analyzer checks (length, power words, numbers, SEO placement)", "Title best practices (formulas, common mistakes)", "Good vs bad titles", "FAQ"], "faq": ["What makes a good YouTube title?", "Ideal title length?", "Do titles affect SEO?", "Should I use clickbait?", "Can I change my title after publishing?", "How is this different from a title generator?"]},
+    {"url": "https://capitalizemytitle.com/youtube-title-checker/", "h1": "YouTube Title Checker & Video Title Length Checker", "h2": ["Title preview and length checker", "Overall stats", "Desktop / mobile title preview", "What is the ideal title length?"], "faq": []},
+    {"url": "https://keywordseverywhere.com/tools/youtube-title-checker/", "h1": "YouTube Title Checker", "h2": ["How it works", "What you will see", "FAQ"], "faq": ["How long can a title be?", "Ideal title length?", "Should my keyword be in the title?", "Do capital letters help?", "Do numbers and brackets improve click-through?", "Why flag my channel name in the title?", "Is '(NOT CLICKBAIT)' bad?", "Is it free?"]},
+    {"url": "https://outlierkit.com/resources/youtube-title-checker/", "h1": "Free YouTube Title Checker", "h2": ["Short answer", "What does it check?", "Weak vs strong title side by side", "Why a checker cannot tell if a title will work", "How to fix a failing title", "FAQ"], "faq": ["Is it free?", "Title character limit?", "Can a checker tell me if a title gets views?", "Is a title analyzer the same as a checker?", "Does it work as an SEO title checker?", "Can I test two titles?", "Why flag hashtags?"]}
+  ],
+  "entities": [
+    {"name": "100-character title limit", "why": "Hard platform rule", "coverage": "2 of 6", "use": "yes", "note": "Official. vidIQ claims 200, contradicted by help and API"},
+    {"name": "Invalid characters < and >", "why": "Studio rejects them", "coverage": "1 of 6", "use": "yes", "note": "Official via API docs"},
+    {"name": "Truncation / visible length on mobile, search, sidebar", "why": "Main reason for a length check", "coverage": "5 of 6", "use": "yes", "note": "Ideal ranges (50-60, 50-70, ~60) are competitor claims only"},
+    {"name": "Character and word count", "why": "Basic output", "coverage": "4 of 6", "use": "yes", "note": ""},
+    {"name": "Keyword placement / front-loading", "why": "Search relevance", "coverage": "5 of 6", "use": "yes", "note": "Describe as a check, not a score"},
+    {"name": "Numbers in title", "why": "Common CTR heuristic", "coverage": "3 of 6", "use": "optional", "note": "Info hint only"},
+    {"name": "Power / emotional words", "why": "Common analyzer check", "coverage": "3 of 6", "use": "optional", "note": ""},
+    {"name": "All caps / capitalization", "why": "Spammy look", "coverage": "4 of 6", "use": "yes", "note": ""},
+    {"name": "Emoji and hashtags in title", "why": "Clutter checks", "coverage": "2 of 6", "use": "optional", "note": ""},
+    {"name": "Clickbait / misleading titles", "why": "Policy risk; YouTube spam policy covers malicious clickbait", "coverage": "4 of 6", "use": "yes", "note": "Official policy source"},
+    {"name": "Channel name suffix in title", "why": "Wastes visible characters", "coverage": "1 of 6", "use": "optional", "note": ""},
+    {"name": "Title plus thumbnail as one package", "why": "Titles judged with thumbnail", "coverage": "4 of 6", "use": "yes", "note": "Cross-link thumbnail preview"},
+    {"name": "CTR (impressions click-through rate)", "why": "What a title influences", "coverage": "4 of 6", "use": "yes", "note": "Do not predict CTR"},
+    {"name": "YouTube Studio: edit title after publishing", "why": "FAQ", "coverage": "2 of 6", "use": "yes", "note": ""},
+    {"name": "Test & compare (A/B test titles and thumbnails)", "why": "Real testing alternative", "coverage": "1 of 6", "use": "yes", "note": "Up to 3 titles/thumbnails, winner by watch time"},
+    {"name": "Search intent / keyword research", "why": "SEO angle", "coverage": "2 of 6", "use": "optional", "note": ""},
+    {"name": "Desktop and mobile title preview", "why": "Visual truncation check", "coverage": "3 of 6", "use": "optional", "note": ""},
+    {"name": "Good vs bad title examples", "why": "Teaching block", "coverage": "2 of 6", "use": "yes", "note": ""},
+    {"name": "Title vs title generator difference", "why": "FAQ", "coverage": "2 of 6", "use": "optional", "note": ""},
+    {"name": "Limits of any analyzer (cannot predict views)", "why": "Honest framing", "coverage": "3 of 6", "use": "yes", "note": "Fits no-score positioning"},
+    {"name": "Title score 0-100 / headline score / grade", "why": "Most competitors sell it", "coverage": "4 of 6", "use": "no", "note": "no (compliance). Present per-check pass/hint results instead"},
+    {"name": "SEO score, reading grade level, sentiment score", "why": "CoSchedule outputs", "coverage": "1 of 6", "use": "no", "note": "no (compliance) for scores; neutral readability notes optional"},
+    {"name": "Similar videos with their stats", "why": "vidIQ shows up to 5 similar videos", "coverage": "1 of 6", "use": "optional", "note": "Raw data only, no ranking against our thresholds"}
+  ],
+  "facts": [
+    {"fact": "Video titles have a character limit of 100 characters and cannot include invalid characters", "source": "https://support.google.com/youtube/answer/57404?hl=en"},
+    {"fact": "snippet.title has a maximum length of 100 characters and can contain any valid UTF-8 characters except < and >", "source": "https://developers.google.com/youtube/v3/docs/videos"},
+    {"fact": "Descriptions are limited to 5,000 characters; tags play a minimal role in discovery", "source": "https://support.google.com/youtube/answer/57404?hl=en"},
+    {"fact": "Spam policy covers malicious clickbait: maliciously misleading titles or thumbnails for a video that does not deliver what was promised (example: title promises a full match, video shows a clip)", "source": "https://support.google.com/youtube/answer/2801973?hl=en"},
+    {"fact": "Test & compare tests up to 3 titles and thumbnails; the option with the highest watch time is shown to all viewers; desktop Studio only, requires advanced features", "source": "https://support.google.com/youtube/answer/13861714?hl=en"},
+    {"fact": "Impressions CTR measures how often viewers watched after a registered impression; half of channels and videos fall between 2% and 10%", "source": "https://support.google.com/youtube/answer/7628154?hl=en"}
+  ],
+  "unverified": [
+    {"claim": "Titles can be up to 200 characters (contradicts official 100)", "seen_at": "https://vidiq.com/youtube-title-analyzer/"},
+    {"claim": "Ideal length 50-70 characters to avoid truncation", "seen_at": "https://keywordseverywhere.com/tools/youtube-title-checker/"},
+    {"claim": "50-60 characters optimal; titles over 60 get truncated; all caps may be suppressed", "seen_at": "https://socialrails.com/free-tools/youtube-title-analyzer"},
+    {"claim": "Search titles limited to 600 px; mobile shows 45-55 characters", "seen_at": "https://capitalizemytitle.com/youtube-title-checker/"},
+    {"claim": "About 40 visible characters for Shorts titles on phone; up to 3 description hashtags shown by the title", "seen_at": "https://outlierkit.com/resources/youtube-title-checker/"}
+  ],
+  "faq_common": [
+    "How long can a YouTube title be?",
+    "What is the ideal YouTube title length?",
+    "Should my keyword be at the start of the title?",
+    "Do numbers, capitals or emoji help a YouTube title?",
+    "Is clickbait bad for YouTube titles?",
+    "Can I change my YouTube title after publishing?",
+    "Can a title analyzer tell me if my video will get views?",
+    "How do I A/B test YouTube titles?",
+    "Is the YouTube title analyzer free?"
+  ],
+  "blocks": ["title input with results (6 of 6)", "FAQ (5 of 6)", "list of checks performed (4 of 6)", "best practices / tips (3 of 6)", "good vs bad examples (2 of 6, one as table)", "desktop/mobile preview (2 of 6)", "how-to steps (2 of 6)", "limitations section (2 of 6)", "related tools links (4 of 6)"]
+}

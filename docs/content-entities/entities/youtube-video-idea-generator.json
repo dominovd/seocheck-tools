@@ -1,0 +1,70 @@
+{
+  "slug": "youtube-video-idea-generator",
+  "keyword": "youtube video idea generator",
+  "keyword_note": "Keep the candidate. vidIQ (H1 'Free YouTube Video Idea Generator') and ryrob use singular 'idea'; YouMind and RightBlogger use plural 'YouTube Video Ideas Generator'. Both forms appear in titles, so use the plural in an H2/FAQ. Captions.ai result redirected to a generic editor page, replaced by ryrob.",
+  "variants": [
+    "youtube video ideas generator",
+    "AI youtube video idea generator",
+    "youtube video ideas",
+    "youtube content ideas",
+    "what to post on youtube",
+    "youtube shorts ideas"
+  ],
+  "pages_read": [
+    {"url": "https://www.vidiq.com/ai-video-ideas-generator", "h1": "Free YouTube Video Idea Generator: Know What to Film Next", "h2": ["40 YouTube video ideas, by niche", "4 ways to find YouTube video ideas", "How Does the Video Idea Generator Work?", "What Makes a Great Video Idea, Built In", "Video idea generator FAQs"], "faq": ["Does YouTube have its own video idea generator?", "How do I come up with ideas for YouTube videos?", "What are some good YouTube video ideas for beginners?", "What makes a YouTube video idea go viral?", "What to post on YouTube when you run out of ideas?", "What does the score next to each idea mean?"]},
+    {"url": "https://youmind.com/tools/youtube-video-ideas-generator", "h1": "YouTube Video Ideas Generator", "h2": ["YouTube video ideas by niche", "Ideas for beginners, faceless channels and Shorts", "How to tell if an idea is worth filming", "YouTube Studio's idea tools and this generator", "Find your next video in three steps", "YouTube video ideas FAQ"], "faq": ["How do I come up with ideas for YouTube videos?", "What should I post when I run out of ideas?", "Can I make YouTube videos without showing my face?", "Does YouTube have its own video idea generator?", "Can it give me YouTube Shorts ideas?", "Will other people get the same ideas?"]},
+    {"url": "https://www.ryrob.com/youtube-video-idea-generator/", "h1": "YouTube Video Idea Generator Free (AI) YouTube Video Ideas to Grow Your Channel", "h2": ["What is a YouTube Video Idea Generator Tool?", "How to Use the YouTube Video Idea Generator Tool", "The Features of This Free YouTube Video Idea Tool", "YouTube Video Idea Generator Tool FAQs"], "faq": ["Will my YouTube video ideas be unique?", "How can I develop my YouTube video topic into a full title and script?", "Is this YouTube idea generator good to use for vlogs?", "Will the YouTube idea generator give me ideas for YouTube shorts or TikTok?"]},
+    {"url": "https://rightblogger.com/tool/youtube-video-ideas", "h1": "YouTube Video Ideas Generator", "h2": ["How to Use the AI YouTube Video Idea Generator", "How Does the YouTube Video Idea Generator Work?", "YouTube Video Idea Generator FAQs"], "faq": ["Do I Need Unique Ideas for My Videos?", "How Do I SEO-Optimize a YouTube Video?", "Can I Use the Idea Generator for YouTube Shorts?", "Can I Use the Idea Generator to Brainstorm YouTube Channel Names?"]},
+    {"url": "https://VEED.IO/tools/script-generator/video-idea-generator", "h1": "Video Idea Generator", "h2": ["Boost your YouTube videos: YouTube video idea generator", "How to generate video ideas for YouTube with AI", "FAQ"], "faq": ["How do you come up with a video idea?", "Where can I get YouTube video ideas?"]}
+  ],
+  "entities": [
+    {"name": "niche / topic input", "why": "The main input on every tool", "coverage": "5 of 5", "use": "yes", "note": ""},
+    {"name": "keywords viewers search", "why": "Ideas should match search demand", "coverage": "4 of 5", "use": "yes", "note": "No search volume numbers or keyword scores"},
+    {"name": "working title (idea to title to script)", "why": "Every page frames the idea as the start of title and script", "coverage": "5 of 5", "use": "yes", "note": "Link to our title / description tools"},
+    {"name": "YouTube Shorts ideas", "why": "Format split many users need", "coverage": "3 of 5", "use": "yes", "note": "Shorts are up to 3 minutes now; ryrob still says 90 s"},
+    {"name": "ideas by niche (gaming, tech, cooking, fitness, finance, travel, education)", "why": "Largest content block on vidIQ and YouMind", "coverage": "3 of 5", "use": "yes", "note": "Static example lists, no performance data"},
+    {"name": "beginner and faceless channel ideas", "why": "High-intent sub-questions", "coverage": "2 of 5", "use": "yes", "note": ""},
+    {"name": "YouTube Studio Inspiration tab (being deprecated)", "why": "FAQ: does YouTube have its own idea generator", "coverage": "2 of 5", "use": "yes", "note": "Official: deprecation starts August 2026"},
+    {"name": "Ask Studio", "why": "YouTube's own AI brainstorming in Studio, replacement path for Inspiration", "coverage": "2 of 5", "use": "yes", "note": ""},
+    {"name": "validating an idea (search it on YouTube, search suggestions, comments on similar videos)", "why": "Practical check without scores", "coverage": "1 of 5", "use": "yes", "note": "Fits compliance better than scored ideas"},
+    {"name": "unique angle / will others get the same ideas", "why": "Recurring FAQ", "coverage": "3 of 5", "use": "yes", "note": ""},
+    {"name": "tone / style / language options", "why": "Input options", "coverage": "3 of 5", "use": "optional", "note": ""},
+    {"name": "series and content calendar", "why": "Turning ideas into a schedule", "coverage": "2 of 5", "use": "optional", "note": ""},
+    {"name": "trending topics", "why": "Mentioned as idea source", "coverage": "2 of 5", "use": "optional", "note": "No trend tracking history (30-day storage rule)"},
+    {"name": "thumbnails", "why": "Next step after idea", "coverage": "2 of 5", "use": "optional", "note": ""},
+    {"name": "competitor angles", "why": "vidIQ mentions competitor ideas", "coverage": "1 of 5", "use": "optional", "note": "No 'X of Y' counts or ratios"},
+    {"name": "virality / going viral", "why": "Common FAQ wording", "coverage": "2 of 5", "use": "optional", "note": "Text only; never a virality score"},
+    {"name": "idea score 0-100 (Excellent / Good / Fair)", "why": "vidIQ's headline feature", "coverage": "1 of 5", "use": "no", "note": "no (compliance)"}
+  ],
+  "facts": [
+    {"fact": "The Inspiration tab in YouTube Studio (Content > Get Inspired) gives AI idea and outline suggestions, in English only, on desktop.", "source": "https://support.google.com/youtube/answer/15575509?hl=en"},
+    {"fact": "Starting August 2026 YouTube is gradually deprecating the Inspiration tab and points creators to Ask Studio for brainstorming.", "source": "https://support.google.com/youtube/answer/15575509?hl=en"},
+    {"fact": "Ask Studio is an AI partner inside YouTube Studio that can brainstorm video ideas and save them as Idea cards.", "source": "https://support.google.com/youtube/answer/16291691"},
+    {"fact": "Ask Studio is not available to creators under 18, Official Artist Channels or Made for Kids channels.", "source": "https://support.google.com/youtube/answer/16291691"},
+    {"fact": "Shorts can be up to three minutes long if square or vertical (uploads on or after 15 Oct 2024 for standard channels).", "source": "https://support.google.com/youtube/answer/15424877?hl=en"}
+  ],
+  "unverified": [
+    {"claim": "Over 20 million videos are uploaded to YouTube per day", "seen_at": "https://www.vidiq.com/ai-video-ideas-generator"},
+    {"claim": "YouTube Shorts maximum is 90 seconds (contradicted by official 3-minute page)", "seen_at": "https://www.ryrob.com/youtube-video-idea-generator/"},
+    {"claim": "YouTube Trends tab as an idea source", "seen_at": "https://www.vidiq.com/ai-video-ideas-generator"}
+  ],
+  "faq_common": [
+    "How do I come up with ideas for YouTube videos?",
+    "What should I post on YouTube when I run out of ideas?",
+    "What are good YouTube video ideas for beginners?",
+    "Does YouTube have its own video idea generator?",
+    "Can it give me YouTube Shorts ideas?",
+    "Can I make YouTube videos without showing my face?",
+    "Will other people get the same ideas?",
+    "Is the YouTube video idea generator free?"
+  ],
+  "blocks": [
+    "how-to steps (5 of 5)",
+    "FAQ section (5 of 5)",
+    "example ideas by niche (3 of 5)",
+    "lists for beginners / faceless / Shorts (1 of 5)",
+    "comparison table vs YouTube Studio tools (2 of 5)",
+    "idea validation checklist (1 of 5)",
+    "related tools links (5 of 5)"
+  ]
+}
