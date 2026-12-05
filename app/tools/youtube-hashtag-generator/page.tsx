@@ -38,11 +38,11 @@ export const metadata = {
 };
 
 const HERO_SUBTITLE =
-  "Enter your video topic and get relevant YouTube hashtags for videos and Shorts. Pick the best 3 visible hashtags for your description, plus extra niche options if you want broader coverage.";
+  "This free YouTube hashtag generator turns your video topic into relevant hashtags for videos and Shorts. Pick the best 3 visible hashtags for your description, plus extra niche options if you want broader coverage.";
 
 const ABOVE_FOLD_BULLETS = [
   "Visible, clickable hashtags for the title or description.",
-  "Top 3 picked for the slot YouTube displays above the title.",
+  "Top 3 picked for the slot YouTube displays above the title, out of the hashtags in the description.",
   "Shorts-friendly mix when the topic is short-form.",
 ];
 
@@ -126,7 +126,7 @@ const HOW_TO_STEPS = [
   "Generate hashtag options.",
   "Choose the top 3 that best describe the video.",
   "Put them at the end of the description or in the title if the style fits.",
-  "Keep the total under 15 hashtags.",
+  "Keep the total well under 60 hashtags, since more than 60 voids all of them.",
   "Remove anything unrelated, misleading, or too generic.",
 ];
 
@@ -166,7 +166,7 @@ const RELATED_TOOLS = [
 const FAQS = [
   {
     q: "Is this YouTube Hashtag Generator free?",
-    a: "Yes. The tool is free to use with a daily fair-use limit. There is no signup or paid account required.",
+    a: "Yes. This free YouTube hashtag generator has a daily fair-use limit of 15 generations per IP. There is no signup or paid account required.",
   },
   {
     q: "Do YouTube hashtags help with views?",
@@ -174,35 +174,35 @@ const FAQS = [
   },
   {
     q: "Where should I put YouTube hashtags?",
-    a: "Most creators put hashtags at the end of the description. You can also place them in the title, but that can make the title look cluttered. YouTube may display up to 3 hashtags above the video title.",
+    a: "Most creators put hashtags at the end of the description. To add one, type # in the title or description and YouTube suggests hashtags as you type. Hashtags in the title or description link to a results page of other content using that hashtag. Up to three of the description hashtags appear by the video title.",
   },
   {
     q: "How many hashtags should I use on YouTube?",
-    a: "Use 3 to 5 strong hashtags for most videos. YouTube allows up to 15, but if you go beyond 15, YouTube may ignore all hashtags on the video.",
+    a: "Use 3 to 5 strong hashtags for most videos. If a video or playlist has more than 60 hashtags, YouTube ignores each hashtag on that content, so a small set is safer than a long list.",
   },
   {
     q: "Why do only 3 hashtags show above the title?",
-    a: "YouTube limits the visible hashtag display above the title. Extra hashtags can still exist in the description, but the first 3 are the most visible and should be chosen carefully.",
+    a: "Out of the hashtags in the description, up to three considered most engaging appear by the video title. The rest still show in the description, but those three are the most visible and should be chosen carefully.",
   },
   {
     q: "Should I use #shorts?",
-    a: "Use #shorts when the video is actually a YouTube Short. Do not add it to regular long-form videos just to chase Shorts traffic.",
+    a: "Use #shorts when the video is actually a YouTube Short. Do not add the tag to regular long-form videos just to chase Shorts traffic.",
   },
   {
     q: "What is the difference between YouTube tags and hashtags?",
-    a: "Tags are hidden metadata entered in YouTube Studio. Hashtags are visible clickable labels placed in the title or description. Use tags for metadata support and hashtags for visible topic labels.",
+    a: "Tags are hidden metadata entered in YouTube Studio and are not displayed on the watch page. Hashtags are visible clickable labels placed in the title or description. Tags play a minimal role in discovery, so use hashtags for visible topic labels.",
   },
   {
     q: "Can I use trending hashtags from other niches?",
-    a: "No. Use only hashtags that accurately describe the video. Misleading hashtags can hurt trust and may trigger YouTube's misleading-metadata enforcement.",
+    a: "No. Use only hashtags that accurately describe the video. Misleading or unrelated hashtags can lead to removal from uploads or search.",
   },
   {
     q: "Should hashtags be broad or specific?",
-    a: "Use a mix. One broad hashtag can help categorize the video, but specific niche hashtags are usually more useful for relevance. The top 3 should make the topic clear at a glance.",
+    a: "Use a mix. One broad hashtag can help categorize the video, but niche and long-tail hashtags are usually more useful for relevance. The top 3 should make the topic clear at a glance.",
   },
   {
     q: "Can I use this for YouTube Shorts?",
-    a: "Yes. Enter the Shorts topic and include that it is a Short if relevant. The tool can generate Shorts-friendly hashtags alongside normal topic hashtags.",
+    a: "Yes. Enter the Shorts topic and include that it is a Short if relevant. This YouTube hashtag generator can produce Shorts-friendly hashtags alongside normal topic hashtags.",
   },
 ];
 
@@ -257,7 +257,7 @@ export default function YouTubeHashtagGeneratorPage() {
             through hashtag pages.
           </p>
           <p className="mt-4 text-base text-gray-700 leading-relaxed">
-            This YouTube Hashtag Generator takes your video topic and
+            This AI YouTube hashtag generator takes your video topic and
             creates relevant hashtags for the visible part of your
             metadata. It is especially useful when you want a balanced
             mix of broad reach, niche clarity, and Shorts-friendly topic
@@ -277,9 +277,10 @@ export default function YouTubeHashtagGeneratorPage() {
             Why the top 3 hashtags matter most
           </h2>
           <p className="mt-5 text-base text-gray-700 leading-relaxed">
-            YouTube may display up to 3 hashtags above the video title.
-            Those are the hashtags viewers actually see before they open
-            or watch the video.
+            Out of the hashtags in the description, up to three considered
+            most engaging appear by the video title. All of them still
+            show in the description, but those three are what viewers see
+            before they open or watch the video.
           </p>
           <p className="mt-4 text-base text-gray-700 leading-relaxed">
             That makes the top 3 more important than the rest. They
@@ -373,7 +374,7 @@ export default function YouTubeHashtagGeneratorPage() {
           </div>
 
           <p className="mt-8 text-base text-gray-700 leading-relaxed">
-            Use the Hashtag Generator for visible hashtags. Use the{" "}
+            Use this hashtag generator for visible hashtags. Use the{" "}
             <Link
               href="/tools/youtube-tag-generator"
               className="text-brand-700 hover:underline"
@@ -392,12 +393,12 @@ export default function YouTubeHashtagGeneratorPage() {
             How many YouTube hashtags should you use?
           </h2>
           <p className="mt-5 text-base text-gray-700 leading-relaxed">
-            YouTube allows up to 15 hashtags across the title and
-            description. If you use more than 15, YouTube may ignore all
-            hashtags on the video.
+            If a video or playlist has more than 60 hashtags, YouTube
+            ignores each hashtag on that content.
           </p>
           <p className="mt-4 text-base text-gray-700 leading-relaxed">
-            In practice, most videos should use 3 to 5 relevant hashtags:
+            In practice, 3 to 5 relevant hashtags cover most videos. A good
+            set mixes broad and niche hashtags:
           </p>
 
           <ul className="mt-6 space-y-2">
@@ -416,8 +417,10 @@ export default function YouTubeHashtagGeneratorPage() {
           </ul>
 
           <p className="mt-8 text-base text-gray-700 leading-relaxed">
-            Do not add hashtags that do not match the video. Unrelated
-            trending hashtags can make the metadata look misleading.
+            Do not add hashtags that do not match the video. Too many
+            hashtags, misleading or unrelated hashtags, or plain
+            descriptive tags in the description can lead to removal from
+            uploads or search.
           </p>
         </div>
       </section>
@@ -431,6 +434,9 @@ export default function YouTubeHashtagGeneratorPage() {
           <p className="mt-5 text-base text-gray-700 leading-relaxed">
             Shorts often rely on hashtags more than long-form videos
             because they give the short clip quick topical context.
+            Videos uploaded after Oct 15, 2024 with a square or vertical
+            aspect ratio up to three minutes long are categorized as
+            Shorts.
           </p>
           <p className="mt-4 text-base text-gray-700 leading-relaxed">
             Useful Shorts hashtag patterns:
@@ -497,7 +503,7 @@ export default function YouTubeHashtagGeneratorPage() {
       <section className="border-t border-gray-100 bg-gray-50/40 py-16 sm:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl font-semibold tracking-tight text-gray-900 sm:text-3xl text-center">
-            Frequently asked
+            YouTube hashtag generator FAQ
           </h2>
           <dl className="mt-10 divide-y divide-gray-200 rounded-2xl border border-gray-200 bg-white">
             {FAQS.map((item) => (
@@ -581,11 +587,11 @@ export default function YouTubeHashtagGeneratorPage() {
       <section className="border-t border-gray-100 bg-gray-50/40 py-20 sm:py-24">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl font-semibold tracking-tight text-gray-900 sm:text-4xl">
-            Ready to pick your top 3 hashtags?
+            Ready to generate YouTube hashtags?
           </h2>
           <p className="mt-4 text-base text-gray-600 sm:text-lg leading-relaxed">
-            Enter a video or Shorts topic and get a relevant hashtag mix
-            in seconds.
+            Enter a video or Shorts topic and this free YouTube hashtag
+            generator returns a relevant hashtag mix in seconds.
           </p>
           <div className="mt-10">
             <a

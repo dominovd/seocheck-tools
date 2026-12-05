@@ -47,10 +47,10 @@ export const metadata = {
 };
 
 const HERO_SUBTITLE =
-  "Analyze the last 100 uploads from any YouTube channel and find the videos whose raw view count sits well above the channel's own median. Study the breakout patterns to plan smarter topics, titles, and formats.";
+  "This free YouTube outlier finder analyzes the last 100 uploads from any channel and shows the videos whose raw view count sits well above the channel's own median. Study the breakout patterns to plan smarter topics, titles, and formats.";
 
 const ABOVE_FOLD_BULLETS = [
-  "Surface videos that escaped the channel's normal performance.",
+  "Surface outlier videos that escaped the channel's normal performance.",
   "See breakout view counts alongside the channel's own median, not a generic benchmark.",
   "Find repeatable exceptions you can turn into the next series, follow-up, or angle.",
 ];
@@ -107,8 +107,8 @@ const HOW_TO_READ: Signal[] = [
 ];
 
 const HOW_IT_WORKS_STEPS = [
-  "The channel input is resolved to a YouTube channel ID and uploads playlist.",
-  "The latest 100 uploads are fetched from the channel's public upload history.",
+  "The channel input is resolved to a YouTube channel ID and uploads playlist, so you can paste an @handle, a channel URL, or a channel ID.",
+  "The latest 100 uploads are fetched from the channel's public uploads playlist through the YouTube Data API, with no API key needed from you.",
   "The tool calculates the median view count across those uploads.",
   "Each video's raw view count is compared against the channel median.",
   "Videos whose views comfortably beat the median are surfaced as outliers, with the strongest breakouts flagged as well above baseline.",
@@ -175,28 +175,28 @@ const RELATED_TOOLS = [
 
 const FAQS = [
   {
-    q: "What is a YouTube outlier video?",
-    a: "A YouTube outlier is a video that performs far above a channel's usual view baseline. In this tool, we surface any video whose raw view count comfortably exceeds the channel's own median across the analyzed window of recent uploads.",
+    q: "What is an outlier video on YouTube?",
+    a: "An outlier video performs far above its own channel's usual level. This YouTube outlier finder surfaces any video whose raw view count comfortably exceeds the channel's own median across the analyzed window of recent uploads.",
   },
   {
-    q: "Is this YouTube Outlier Finder free?",
-    a: "Yes. The tool is free to use with a daily fair-use limit of 5 analyses per IP. There is no signup, no trial, and no paid account required.",
+    q: "Is this YouTube outlier finder free and does it need an API key?",
+    a: "Yes. The YouTube outlier finder is free to use with a daily fair-use limit of 5 analyses per IP. There is no signup, no trial, and no paid account required. You do not need a YouTube API key: the tool reads public data through the YouTube Data API on its own.",
   },
   {
-    q: "Why compare videos to the channel median?",
-    a: "Channel-relative comparison is more useful than raw view count. A 30,000-view video may be ordinary for one channel and a major breakout for another. The median gives a stable baseline because it is not distorted by one unusually large video.",
+    q: "Why use the median instead of the average?",
+    a: "Channel-relative comparison is more useful than raw view count. A 30,000-view video may be ordinary for one channel and a major breakout for another. The median gives a stable baseline because one viral video does not move it, while a single huge upload can pull the average far off.",
   },
   {
     q: "Why analyze the latest 100 uploads?",
     a: "The latest 100 uploads usually reflect the channel's current audience, style, and publishing strategy. All-time data can be polluted by old viral hits, inactive formats, deleted trends, or videos from a different stage of the channel.",
   },
   {
-    q: "Can I use it for competitor research?",
+    q: "How do I find outlier videos on YouTube for competitor research?",
     a: "Yes. Paste any public YouTube channel to find which recent videos overperformed that channel's baseline. It is useful for competitor research because it shows what broke through, not just what has the most views overall.",
   },
   {
-    q: "What should I do after finding an outlier?",
-    a: "Look for the reason behind the spike: topic, title promise, format, timing, audience bridge, or thumbnail/title packaging. Then create adjacent ideas that reuse the lesson without copying the original video.",
+    q: "How do I turn YouTube outliers into video ideas?",
+    a: "Look for the reason behind the spike: topic, title promise, format, timing, audience bridge, or thumbnail and title packaging. Then turn the pattern into adjacent ideas for titles, thumbnails, formats, and hooks that reuse the lesson without copying the original video.",
   },
   {
     q: "What if my channel has no outliers?",
@@ -207,7 +207,7 @@ const FAQS = [
     a: "Competitor Analyzer studies a channel's top videos by views and summarizes broad recurring patterns. Outlier Finder focuses on recent uploads and asks which videos performed unusually well compared with that same channel's normal baseline.",
   },
   {
-    q: "Does this use private YouTube analytics?",
+    q: "Does this outlier video finder use private YouTube analytics?",
     a: "No. The tool only uses public YouTube data: channel, upload, title, publish date, and view-count information available through YouTube's public Data API. It cannot see private CTR, retention, revenue, or traffic-source data.",
   },
   {
@@ -269,8 +269,8 @@ export default function YouTubeOutlierFinderPage() {
             The videos that matter most are often the exceptions.
           </p>
           <p className="mt-4 text-base text-gray-700 leading-relaxed">
-            Outlier Finder looks for uploads that performed far above a
-            channel&apos;s normal baseline. It does not ask &ldquo;what is
+            The YouTube outlier finder looks for uploads that performed far
+            above a channel&apos;s normal baseline. It does not ask &ldquo;what is
             the biggest video on this channel?&rdquo; It asks a more useful
             creator question: which recent videos beat this channel&apos;s
             usual performance by a wide margin, and what changed when
@@ -300,8 +300,8 @@ export default function YouTubeOutlierFinderPage() {
             What the Outlier Finder shows
           </h2>
           <p className="mt-5 text-base text-gray-700 leading-relaxed">
-            For each channel, the tool analyzes recent uploads and gives
-            you:
+            For each channel, the outlier finder analyzes recent uploads and
+            gives you:
           </p>
 
           <ol className="mt-8 space-y-4">
@@ -334,7 +334,7 @@ export default function YouTubeOutlierFinderPage() {
             When to use it
           </h2>
           <p className="mt-5 text-base text-gray-700 leading-relaxed">
-            Use Outlier Finder when you need evidence for what to make
+            Use the outlier finder when you need evidence for what to make
             next:
           </p>
 
@@ -440,9 +440,10 @@ export default function YouTubeOutlierFinderPage() {
           </ol>
 
           <p className="mt-6 text-sm text-gray-600 leading-relaxed">
-            Median is used instead of average because one huge video can
-            distort the average. The median gives a cleaner view of what
-            &ldquo;normal&rdquo; performance looks like for that channel.
+            Median is used instead of average because one viral video does
+            not move the median, while it can distort the average. The
+            median gives a cleaner view of what &ldquo;normal&rdquo;
+            performance looks like for that channel.
           </p>
 
           <p className="mt-6 text-xs text-gray-500 leading-relaxed">
@@ -461,7 +462,7 @@ export default function YouTubeOutlierFinderPage() {
             What to do after you find outliers
           </h2>
           <p className="mt-5 text-base text-gray-700 leading-relaxed">
-            Turn each breakout into a practical next step:
+            Turn each outlier video into a practical next step:
           </p>
 
           <ol className="mt-8 space-y-4">
@@ -499,7 +500,7 @@ export default function YouTubeOutlierFinderPage() {
       <section className="border-t border-gray-100 bg-gray-50/40 py-16 sm:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl font-semibold tracking-tight text-gray-900 sm:text-3xl text-center">
-            Frequently asked
+            YouTube outlier finder FAQ
           </h2>
           <dl className="mt-10 divide-y divide-gray-200 rounded-2xl border border-gray-200 bg-white">
             {FAQS.map((item) => (
@@ -584,11 +585,10 @@ export default function YouTubeOutlierFinderPage() {
       <section className="border-t border-gray-100 bg-gray-50/40 py-20 sm:py-24">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl font-semibold tracking-tight text-gray-900 sm:text-4xl">
-            Ready to find a channel&apos;s breakout videos?
+            Ready to find videos that beat their channel?
           </h2>
           <p className="mt-4 text-base text-gray-600 sm:text-lg leading-relaxed">
-            Paste a channel handle and get a free YouTube outlier report in
-            seconds.
+            Paste a channel handle, URL, or channel ID and get a free YouTube outlier report in seconds.
           </p>
           <div className="mt-10">
             <a

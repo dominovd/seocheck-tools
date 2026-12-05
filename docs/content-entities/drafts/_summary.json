@@ -1,0 +1,182 @@
+[
+  {
+    "slug": "youtube-niche-check",
+    "edits": 22,
+    "rejected": 5,
+    "flagged": 4,
+    "exact_before": 6,
+    "exact_after": 8,
+    "per1000_after": 4.7
+  },
+  {
+    "slug": "youtube-outlier-finder",
+    "edits": 22,
+    "rejected": 6,
+    "flagged": 0,
+    "exact_before": 5,
+    "exact_after": 10,
+    "per1000_after": 6
+  },
+  {
+    "slug": "youtube-competitor-analyzer",
+    "edits": 25,
+    "rejected": 12,
+    "flagged": 0,
+    "exact_before": 5,
+    "exact_after": 12,
+    "per1000_after": 8.5
+  },
+  {
+    "slug": "youtube-channel-audit",
+    "edits": 22,
+    "rejected": 0,
+    "flagged": 6,
+    "exact_before": 9,
+    "exact_after": 17,
+    "per1000_after": 11.2
+  },
+  {
+    "slug": "youtube-video-audit",
+    "edits": 31,
+    "rejected": 1,
+    "flagged": 9,
+    "exact_before": 7,
+    "exact_after": 20,
+    "per1000_after": 15.6
+  },
+  {
+    "slug": "youtube-thumbnail-preview",
+    "edits": 22,
+    "rejected": 13,
+    "flagged": 0,
+    "exact_before": 6,
+    "exact_after": 10,
+    "per1000_after": 7.5
+  },
+  {
+    "slug": "youtube-thumbnail-downloader",
+    "edits": 19,
+    "rejected": 0,
+    "flagged": 4,
+    "exact_before": 5,
+    "exact_after": 11,
+    "per1000_after": 9.2
+  },
+  {
+    "slug": "youtube-money-calculator",
+    "edits": 25,
+    "rejected": 0,
+    "flagged": 3,
+    "exact_before": 5,
+    "exact_after": 14,
+    "per1000_after": 9.5
+  },
+  {
+    "slug": "youtube-tag-extractor",
+    "edits": 24,
+    "rejected": 6,
+    "flagged": 1,
+    "exact_before": 7,
+    "exact_after": 12,
+    "per1000_after": 8.8
+  },
+  {
+    "slug": "youtube-keyword-tool",
+    "edits": 19,
+    "rejected": 1,
+    "flagged": 2,
+    "exact_before": 10,
+    "exact_after": 14,
+    "per1000_after": 10.9
+  },
+  {
+    "slug": "youtube-channel-id-finder",
+    "edits": 25,
+    "rejected": 1,
+    "flagged": 3,
+    "exact_before": 3,
+    "exact_after": 6,
+    "per1000_after": 4.7
+  },
+  {
+    "slug": "youtube-embed-code-generator",
+    "edits": 24,
+    "rejected": 6,
+    "flagged": 5,
+    "exact_before": 5,
+    "exact_after": 7,
+    "per1000_after": 4.8
+  },
+  {
+    "slug": "youtube-chapter-generator",
+    "edits": 21,
+    "rejected": 0,
+    "flagged": 3,
+    "exact_before": 5,
+    "exact_after": 8,
+    "per1000_after": 6
+  },
+  {
+    "slug": "youtube-title-generator",
+    "edits": 14,
+    "rejected": 2,
+    "flagged": 3,
+    "exact_before": 13,
+    "exact_after": 15,
+    "per1000_after": 11.1
+  },
+  {
+    "slug": "youtube-description-generator",
+    "edits": 19,
+    "rejected": 7,
+    "flagged": 8,
+    "exact_before": 6,
+    "exact_after": 10,
+    "per1000_after": 6.8
+  },
+  {
+    "slug": "youtube-tag-generator",
+    "edits": 19,
+    "rejected": 4,
+    "flagged": 0,
+    "exact_before": 5,
+    "exact_after": 10,
+    "per1000_after": 11.4
+  },
+  {
+    "slug": "youtube-hashtag-generator",
+    "edits": 22,
+    "rejected": 6,
+    "flagged": 6,
+    "exact_before": 6,
+    "exact_after": 10,
+    "per1000_after": 8.1
+  },
+  {
+    "slug": "youtube-video-idea-generator",
+    "edits": 19,
+    "rejected": 8,
+    "flagged": 1,
+    "exact_before": 6,
+    "exact_after": 9,
+    "per1000_after": 6
+  },
+  {
+    "slug": "youtube-title-score-checker",
+    "edits": 22,
+    "rejected": 4,
+    "flagged": 5,
+    "exact_before": 6,
+    "exact_after": 11,
+    "per1000_after": 8
+  },
+  {
+    "slug": "youtube-channel-name-generator",
+    "edits": 25,
+    "rejected": 0,
+    "flagged": 2,
+    "exact_before": 11,
+    "exact_after": 10,
+    "per1000_after": 6.4
+  }
+]

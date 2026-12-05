@@ -1,0 +1,215 @@
+{
+  "slug": "youtube-outlier-finder",
+  "model": "deepseek-chat",
+  "keyword": "youtube outlier finder",
+  "usage": {
+    "prompt_tokens": 8882,
+    "completion_tokens": 1699,
+    "total_tokens": 10581,
+    "prompt_tokens_details": {
+      "cached_tokens": 1664
+    },
+    "prompt_cache_hit_tokens": 1664,
+    "prompt_cache_miss_tokens": 7218
+  },
+  "counts": {
+    "before": {
+      "words_approx": 1555,
+      "exact": 5,
+      "per1000": 3.2,
+      "variants": {
+        "youtube outlier videos": 0,
+        "find outlier videos on youtube": 0,
+        "outlier video finder": 0,
+        "youtube outliers": 0,
+        "viral video finder": 0,
+        "videos that beat their channel": 0
+      }
+    },
+    "after": {
+      "words_approx": 1660,
+      "exact": 10,
+      "per1000": 6,
+      "variants": {
+        "youtube outlier videos": 0,
+        "find outlier videos on youtube": 1,
+        "outlier video finder": 1,
+        "youtube outliers": 1,
+        "viral video finder": 0,
+        "videos that beat their channel": 1
+      }
+    }
+  },
+  "edits": [
+    {
+      "find": "\"Analyze the last 100 uploads from any YouTube channel and find the videos whose raw view count sits well above the channel's own median. Study the breakout patterns to plan smarter topics, titles, and formats.\"",
+      "replace": "\"This free YouTube outlier finder analyzes the last 100 uploads from any channel and shows the videos whose raw view count sits well above the channel's own median. Study the breakout patterns to plan smarter topics, titles, and formats.\"",
+      "why": "Second exact use in the first 120 words (subtitle).",
+      "flags": []
+    },
+    {
+      "find": "\"Surface videos that escaped the channel's normal performance.\"",
+      "replace": "\"Surface outlier videos that escaped the channel's normal performance.\"",
+      "why": "Variant 'outlier videos' in above-fold bullets.",
+      "flags": []
+    },
+    {
+      "find": "Outlier Finder looks for uploads that performed far above a\n            channel&apos;s normal baseline.",
+      "replace": "The YouTube outlier finder looks for uploads that performed far\n            above a channel&apos;s normal baseline.",
+      "why": "Exact keyword use in body block.",
+      "flags": []
+    },
+    {
+      "find": "For each channel, the tool analyzes recent uploads and gives\n            you:",
+      "replace": "For each channel, the outlier finder analyzes recent uploads and\n            gives you:",
+      "why": "Core phrase use in block intro.",
+      "flags": []
+    },
+    {
+      "find": "Use Outlier Finder when you need evidence for what to make\n            next:",
+      "replace": "Use the outlier finder when you need evidence for what to make\n            next:",
+      "why": "Core phrase use in block intro.",
+      "flags": []
+    },
+    {
+      "find": "The channel input is resolved to a YouTube channel ID and uploads playlist.",
+      "replace": "The channel input is resolved to a YouTube channel ID and uploads playlist, so you can paste an @handle, a channel URL, or a channel ID.",
+      "why": "Covers input formats entity.",
+      "flags": []
+    },
+    {
+      "find": "The latest 100 uploads are fetched from the channel's public upload history.",
+      "replace": "The latest 100 uploads are fetched from the channel's public uploads playlist through the YouTube Data API, with no API key needed from you.",
+      "why": "Covers YouTube Data API / no API key entity.",
+      "flags": []
+    },
+    {
+      "find": "Median is used instead of average because one huge video can\n            distort the average. The median gives a cleaner view of what\n            &ldquo;normal&rdquo; performance looks like for that channel.",
+      "replace": "Median is used instead of average because one viral video does\n            not move the median, while it can distort the average. The\n            median gives a cleaner view of what &ldquo;normal&rdquo;\n            performance looks like for that channel.",
+      "why": "Explains median vs average in words, removes threshold framing.",
+      "flags": []
+    },
+    {
+      "find": "Turn each breakout into a practical next step:",
+      "replace": "Turn each outlier video into a practical next step:",
+      "why": "Variant 'outlier video' in block intro.",
+      "flags": []
+    },
+    {
+      "find": "Frequently asked",
+      "replace": "YouTube outlier finder FAQ",
+      "why": "FAQ heading with exact keyword.",
+      "flags": []
+    },
+    {
+      "find": "q: \"What is a YouTube outlier video?\"",
+      "replace": "q: \"What is an outlier video on YouTube?\"",
+      "why": "FAQ question phrased like a search, with variant.",
+      "flags": []
+    },
+    {
+      "find": "a: \"A YouTube outlier is a video that performs far above a channel's usual view baseline. In this tool, we surface any video whose raw view count comfortably exceeds the channel's own median across the analyzed window of recent uploads.\"",
+      "replace": "a: \"An outlier video performs far above its own channel's usual level. This YouTube outlier finder surfaces any video whose raw view count comfortably exceeds the channel's own median across the analyzed window of recent uploads.\"",
+      "why": "Definition entity plus exact keyword in FAQ answer.",
+      "flags": []
+    },
+    {
+      "find": "q: \"Is this YouTube Outlier Finder free?\"",
+      "replace": "q: \"Is this YouTube outlier finder free and does it need an API key?\"",
+      "why": "FAQ question with exact keyword and API key entity.",
+      "flags": []
+    },
+    {
+      "find": "a: \"Yes. The tool is free to use with a daily fair-use limit of 5 analyses per IP. There is no signup, no trial, and no paid account required.\"",
+      "replace": "a: \"Yes. The YouTube outlier finder is free to use with a daily fair-use limit of 5 analyses per IP. There is no signup, no trial, and no paid account required. You do not need a YouTube API key: the tool reads public data through the YouTube Data API on its own.\"",
+      "why": "Exact keyword plus API key entity in FAQ answer.",
+      "flags": []
+    },
+    {
+      "find": "q: \"Why compare videos to the channel median?\"",
+      "replace": "q: \"Why use the median instead of the average?\"",
+      "why": "FAQ question matching a listed searcher question.",
+      "flags": []
+    },
+    {
+      "find": "a: \"Channel-relative comparison is more useful than raw view count. A 30,000-view video may be ordinary for one channel and a major breakout for another. The median gives a stable baseline because it is not distorted by one unusually large video.\"",
+      "replace": "a: \"Channel-relative comparison is more useful than raw view count. A 30,000-view video may be ordinary for one channel and a major breakout for another. The median gives a stable baseline because one viral video does not move it, while a single huge upload can pull the average far off.\"",
+      "why": "Median vs average explained in words, no invented numbers.",
+      "flags": []
+    },
+    {
+      "find": "q: \"Can I use it for competitor research?\"",
+      "replace": "q: \"How do I find outlier videos on YouTube for competitor research?\"",
+      "why": "FAQ question with variant 'find outlier videos on YouTube'.",
+      "flags": []
+    },
+    {
+      "find": "q: \"What should I do after finding an outlier?\"",
+      "replace": "q: \"How do I turn YouTube outliers into video ideas?\"",
+      "why": "FAQ question with variant 'YouTube outliers' and ideas entity.",
+      "flags": []
+    },
+    {
+      "find": "a: \"Look for the reason behind the spike: topic, title promise, format, timing, audience bridge, or thumbnail/title packaging. Then create adjacent ideas that reuse the lesson without copying the original video.\"",
+      "replace": "a: \"Look for the reason behind the spike: topic, title promise, format, timing, audience bridge, or thumbnail and title packaging. Then turn the pattern into adjacent ideas for titles, thumbnails, formats, and hooks that reuse the lesson without copying the original video.\"",
+      "why": "Covers turning outliers into ideas entity.",
+      "flags": []
+    },
+    {
+      "find": "q: \"Does this use private YouTube analytics?\"",
+      "replace": "q: \"Does this outlier video finder use private YouTube analytics?\"",
+      "why": "FAQ question with variant 'outlier video finder'.",
+      "flags": []
+    },
+    {
+      "find": "Ready to find a channel&apos;s breakout videos?",
+      "replace": "Ready to find videos that beat their channel?",
+      "why": "Final CTA heading with variant 'videos that beat their channel'.",
+      "flags": []
+    },
+    {
+      "find": "Paste a channel handle and get a free YouTube outlier report in\n            seconds.",
+      "replace": "Paste a channel handle, URL, or channel ID and get a free YouTube outlier report in seconds.",
+      "why": "Covers input formats entity in CTA.",
+      "flags": []
+    }
+  ],
+  "rejected": [
+    {
+      "find": "Find the videos that escaped the baseline",
+      "replace": "Find outlier videos that beat their channel",
+      "why": "H2 with variant 'outlier videos' / 'videos that beat their channel'.",
+      "reason": "find occurs 2 times"
+    },
+    {
+      "find": "What the Outlier Finder shows",
+      "replace": "What the outlier finder shows",
+      "why": "H2 with core phrase 'outlier finder'.",
+      "reason": "find occurs 2 times"
+    },
+    {
+      "find": "When to use it",
+      "replace": "When to use the outlier finder",
+      "why": "H2 with core phrase.",
+      "reason": "find occurs 2 times"
+    },
+    {
+      "find": "How to read an outlier",
+      "replace": "How to read a YouTube outlier",
+      "why": "H2 with variant 'YouTube outlier'.",
+      "reason": "find occurs 2 times"
+    },
+    {
+      "find": "How the analysis works",
+      "replace": "How the outlier finder works",
+      "why": "H2 with core phrase.",
+      "reason": "find occurs 2 times"
+    },
+    {
+      "find": "What to do after you find outliers",
+      "replace": "What to do after you find YouTube outliers",
+      "why": "H2 with variant 'YouTube outliers'.",
+      "reason": "find occurs 3 times"
+    }
+  ]
+}

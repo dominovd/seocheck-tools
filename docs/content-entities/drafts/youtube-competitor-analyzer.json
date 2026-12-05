@@ -1,0 +1,267 @@
+{
+  "slug": "youtube-competitor-analyzer",
+  "model": "deepseek-chat",
+  "keyword": "youtube competitor analysis",
+  "usage": {
+    "prompt_tokens": 8337,
+    "completion_tokens": 3030,
+    "total_tokens": 11367,
+    "prompt_tokens_details": {
+      "cached_tokens": 1664
+    },
+    "prompt_cache_hit_tokens": 1664,
+    "prompt_cache_miss_tokens": 6673
+  },
+  "counts": {
+    "before": {
+      "words_approx": 1264,
+      "exact": 5,
+      "per1000": 4,
+      "variants": {
+        "youtube competitor analysis tools": 0,
+        "youtube competitive analysis": 0,
+        "analyze youtube competitors": 0,
+        "track youtube competitors": 0,
+        "youtube channel benchmarking": 0
+      }
+    },
+    "after": {
+      "words_approx": 1406,
+      "exact": 12,
+      "per1000": 8.5,
+      "variants": {
+        "youtube competitor analysis tools": 2,
+        "youtube competitive analysis": 1,
+        "analyze youtube competitors": 0,
+        "track youtube competitors": 1,
+        "youtube channel benchmarking": 0
+      }
+    }
+  },
+  "edits": [
+    {
+      "find": "Paste any competitor channel for free and see what is already working: their top videos by views, latest uploads, title angles, engagement signals, and 3 AI-backed patterns you can use for your next content bet.",
+      "replace": "Run a free YouTube competitor analysis on any channel and see what is already working: their top videos by views, latest uploads, title angles, engagement signals, and 3 AI-backed patterns you can use for your next content bet.",
+      "why": "Adds keyword to subtitle for 2 uses in first 120 words",
+      "flags": []
+    },
+    {
+      "find": "See the competitor's best-performing videos, not just their newest uploads.",
+      "replace": "See the competitor's best-performing videos by views, not just their newest uploads.",
+      "why": "Covers top-performing videos entity",
+      "flags": []
+    },
+    {
+      "find": "Compare historical winners with current publishing direction.",
+      "replace": "Compare historical winners with current publishing direction and upload frequency.",
+      "why": "Covers upload frequency entity",
+      "flags": []
+    },
+    {
+      "find": "Find repeatable title and format patterns before you script your next video.",
+      "replace": "Find repeatable title, thumbnail, and format patterns before you script your next video.",
+      "why": "Covers titles and thumbnails entity",
+      "flags": []
+    },
+    {
+      "find": "Find the YouTube videos your competitors are winning with",
+      "replace": "What a YouTube competitor analysis shows you",
+      "why": "Adds keyword to H2 heading",
+      "flags": []
+    },
+    {
+      "find": "Find the videos that proved demand in the niche. These are the competitor's strongest public signals, useful for topic research and format discovery.",
+      "replace": "Find the videos that proved demand in the niche, sorted by views. These are the competitor's strongest public signals, useful for topic research and format discovery.",
+      "why": "Covers top-performing videos sorted by views entity",
+      "flags": []
+    },
+    {
+      "find": "See whether the channel is doubling down, testing new angles, or moving away from its historical winners.",
+      "replace": "See whether the channel is doubling down, testing new angles, or moving away from its historical winners, and compare upload frequency.",
+      "why": "Covers upload frequency entity",
+      "flags": []
+    },
+    {
+      "find": "Each title is classified by angle (how-to, listicle, curiosity, comparison, story, contrarian) so you can spot which formats the channel keeps winning with.",
+      "replace": "Each title is classified by angle (how-to, listicle, curiosity, comparison, story, contrarian) so you can spot which formats the channel keeps winning with, and what thumbnail promises to pair with them.",
+      "why": "Covers titles and thumbnails entity",
+      "flags": []
+    },
+    {
+      "find": "Use a public channel that already gets meaningful views in the topic you want to enter or grow.",
+      "replace": "Use a public channel that already gets meaningful views in the topic you want to enter or grow. Search results and same-niche channels with a similar audience are the best starting points.",
+      "why": "Covers identifying competitors entity",
+      "flags": []
+    },
+    {
+      "find": "Note repeated topics, formats, promise types, title structures, and audience pains. These are public signals of what works.",
+      "replace": "Note repeated topics, formats, promise types, title structures, video length, and audience pains. These are public signals of what works.",
+      "why": "Covers video length entity",
+      "flags": []
+    },
+    {
+      "find": "A single channel can be lucky. Patterns that repeat across multiple competitors are stronger evidence of demand.",
+      "replace": "A single channel can be lucky. Patterns that repeat across multiple competitors are stronger evidence of demand, and the gaps between them show where you can enter.",
+      "why": "Covers content themes and gaps entity",
+      "flags": []
+    },
+    {
+      "find": "Move into the YouTube keyword tool, title scorer, tag extractor, and video audit to build the upload package.",
+      "replace": "Move into the YouTube keyword tool, title analyzer, tag extractor, and video audit to build the upload package.",
+      "why": "Fixes tool name to match catalog",
+      "flags": []
+    },
+    {
+      "find": "Audit competitor positioning before recommending title, topic, or metadata changes.",
+      "replace": "Audit competitor positioning before recommending title, topic, or metadata changes, and turn the findings into a plan.",
+      "why": "Covers content themes and gaps entity",
+      "flags": []
+    },
+    {
+      "find": "Frequently asked",
+      "replace": "YouTube competitor analysis FAQ",
+      "why": "Adds keyword to FAQ heading",
+      "flags": []
+    },
+    {
+      "find": "What is a YouTube competitor analysis tool?",
+      "replace": "How do I find my YouTube competitors?",
+      "why": "Matches searcher question",
+      "flags": []
+    },
+    {
+      "find": "A YouTube competitor analysis tool helps you study another channel's public performance signals: top videos, recent uploads, titles, views, engagement, and publishing patterns. This tool turns those signals into a quick content research snapshot so you can plan better topics, titles, and formats.",
+      "replace": "Start with search results for your main topics and channels in the same niche with a similar audience. A YouTube competitor analysis tool helps you study their public performance signals: top videos, recent uploads, titles, views, engagement, and publishing patterns. This tool turns those signals into a quick content research snapshot so you can plan better topics, titles, and formats.",
+      "why": "Covers identifying competitors entity and answers question",
+      "flags": []
+    },
+    {
+      "find": "Is this YouTube competitor analyzer free?",
+      "replace": "Is this YouTube competitor analysis tool free?",
+      "why": "Adds keyword to FAQ question",
+      "flags": []
+    },
+    {
+      "find": "What can I learn from a competitor's top videos?",
+      "replace": "What metrics should I compare in a YouTube competitive analysis?",
+      "why": "Matches searcher question",
+      "flags": []
+    },
+    {
+      "find": "Top videos reveal proven demand. Look for repeated topics, title formulas, formats, audience problems, thumbnail promises, and video lengths. If several competitors win with the same pattern, it may be a strong opportunity for your own channel.",
+      "replace": "Compare top videos by views, upload frequency, titles and thumbnails, keywords and tags, video length, and content themes. Top videos reveal proven demand. Look for repeated topics, title formulas, formats, audience problems, thumbnail promises, and video lengths. If several competitors win with the same pattern, it may be a strong opportunity for your own channel.",
+      "why": "Covers metrics entities and answers question",
+      "flags": []
+    },
+    {
+      "find": "Can I use this for YouTube SEO?",
+      "replace": "Can I see another YouTuber's analytics?",
+      "why": "Matches searcher question",
+      "flags": []
+    },
+    {
+      "find": "Yes. The tool helps with YouTube SEO research by showing which topics and title structures already perform in a niche. Pair it with a YouTube keyword tool, title checker, and tag extractor before publishing.",
+      "replace": "No. You can only see public data: subscriber count, video count, views, likes, comments, titles, and publish dates. Private metrics like watch time, click-through rate, retention, and earnings are not available. This YouTube competitor analysis tool does not access YouTube Studio analytics.",
+      "why": "Covers private metrics entity and answers question",
+      "flags": []
+    },
+    {
+      "find": "Does this show private analytics?",
+      "replace": "What are the best YouTube competitor analysis tools?",
+      "why": "Matches searcher question",
+      "flags": []
+    },
+    {
+      "find": "No. The analyzer only uses public channel and video data available through YouTube's official systems. It does not access private YouTube Studio analytics.",
+      "replace": "The best YouTube competitor analysis tools combine public channel data with video-level signals. This one shows top videos by views, latest uploads, title angles, and AI patterns. Pair it with a keyword tool and tag extractor for a full workflow.",
+      "why": "Answers question and covers keywords/tags entity",
+      "flags": []
+    },
+    {
+      "find": "Do you store the channels I analyze?",
+      "replace": "How often should I analyze competitors?",
+      "why": "Matches searcher question",
+      "flags": []
+    },
+    {
+      "find": "Results are cached by channel ID for 24 hours. The tool does not keep a per-user history of who searched for which channel.",
+      "replace": "Re-run a YouTube competitor analysis when you plan a new topic cluster, and check latest uploads to track YouTube competitors over time. Results are cached by channel ID for 24 hours. The tool does not keep a per-user history of who searched for which channel.",
+      "why": "Covers track youtube competitors and answers question",
+      "flags": []
+    }
+  ],
+  "rejected": [
+    {
+      "find": "Most YouTube SEO tools stop at keywords, tags, or surface-level channel stats. This competitor analyzer starts with the question creators actually care about: what is already working in this niche?",
+      "replace": "Most YouTube SEO tools stop at keywords, tags, or surface-level channel stats. This YouTube competitor analysis tool starts with the question creators actually care about: what is already working in this niche?",
+      "why": "Adds keyword and covers keywords/tags entity",
+      "reason": "find not in file"
+    },
+    {
+      "find": "Paste a competing YouTube channel and the tool pulls the videos that earned the most views, compares them with the channel&apos;s latest uploads, scores the titles, and summarizes the patterns that show up again and again. Instead of guessing whether to copy a topic, angle, format, or title structure, you get a quick read on the content strategy behind the channel.",
+      "replace": "Paste a competing YouTube channel and the tool pulls the videos that earned the most views, compares them with the channel&apos;s latest uploads, scores the titles, and summarizes the patterns that show up again and again. Instead of guessing whether to copy a topic, angle, format, or title structure, you get a quick read on the content strategy behind the channel. You can also track YouTube competitors over time by re-running the analysis and comparing upload frequency and video length.",
+      "why": "Covers track youtube competitors and video length entities",
+      "reason": "find not in file"
+    },
+    {
+      "find": "Use it when you are planning a new niche, refreshing a channel strategy, validating a video idea, or trying to understand why a smaller competitor keeps getting outsized views.",
+      "replace": "Use it when you are planning a new niche, refreshing a channel strategy, validating a video idea, or trying to understand why a smaller competitor keeps getting outsized views. Public subscriber count gives basic size context, but the video-level signals show what actually earns views.",
+      "why": "Covers subscriber count entity",
+      "reason": "find not in file"
+    },
+    {
+      "find": "What you get from each competitor analysis",
+      "replace": "What you get from each YouTube competitive analysis",
+      "why": "Adds variant to H2 heading",
+      "reason": "find occurs 2 times"
+    },
+    {
+      "find": "How to use it for YouTube SEO research",
+      "replace": "How to do a YouTube competitor analysis",
+      "why": "Adds keyword to how-to H2 heading",
+      "reason": "find occurs 2 times"
+    },
+    {
+      "find": "The goal is not to clone a competitor. The goal is to see the market clearly before you invest time in a video that has no proof of demand.",
+      "replace": "The goal is not to clone a competitor. The goal is to see the market clearly before you invest time in a video that has no proof of demand. That is what makes YouTube channel benchmarking useful.",
+      "why": "Covers youtube channel benchmarking variant",
+      "reason": "find not in file"
+    },
+    {
+      "find": "Why this is different from a basic YouTube channel checker",
+      "replace": "Why this beats basic YouTube competitor analysis tools",
+      "why": "Adds keyword to H2 heading",
+      "reason": "find occurs 2 times"
+    },
+    {
+      "find": "A basic YouTube channel checker tells you how many subscribers, videos, and views a channel has. That is useful, but it rarely tells you what to make next.",
+      "replace": "A basic YouTube channel checker tells you how many subscribers, videos, and views a channel has. That is useful, but it rarely tells you what to make next. Public subscriber count is rounded down to three significant figures, and channels can hide it.",
+      "why": "Covers subscriber count entity and verified fact",
+      "reason": "find not in file"
+    },
+    {
+      "find": "This tool is built for competitive content research. It connects channel metrics to individual videos, title quality, publishing recency, and AI pattern detection. That makes it more useful for YouTube SEO strategy, topic validation, and channel growth planning than a raw metrics scraper.",
+      "replace": "This tool is built for competitive content research. It connects channel metrics to individual videos, title quality, publishing recency, and AI pattern detection. That makes it more useful for YouTube SEO strategy, topic validation, and channel growth planning than a raw metrics scraper. You cannot see private metrics like watch time, click-through rate, or retention, so the analysis stays on public signals.",
+      "why": "Covers private metrics entity",
+      "reason": "find not in file"
+    },
+    {
+      "find": "Best use cases",
+      "replace": "Best use cases for YouTube competitor analysis",
+      "why": "Adds keyword to H2 heading",
+      "reason": "find occurs 2 times"
+    },
+    {
+      "find": "How the analysis works",
+      "replace": "How the YouTube competitor analysis works",
+      "why": "Adds keyword to H2 heading",
+      "reason": "find occurs 2 times"
+    },
+    {
+      "find": "When you submit a channel, SEO Check Tools resolves the handle or URL to a YouTube channel ID, fetches the channel&apos;s strongest videos and newest uploads, then enriches each result with public performance data.",
+      "replace": "When you submit a channel, SEO Check Tools resolves the handle or URL to a YouTube channel ID, fetches the channel&apos;s strongest videos and newest uploads, then enriches each result with public performance data. Channel video count includes public videos only.",
+      "why": "Covers verified fact about videoCount",
+      "reason": "find not in file"
+    }
+  ]
+}

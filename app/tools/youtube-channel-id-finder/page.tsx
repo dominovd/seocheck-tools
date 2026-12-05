@@ -38,10 +38,10 @@ export const metadata = {
 };
 
 const HERO_SUBTITLE =
-  "Paste a YouTube handle, channel URL, video URL, Shorts link, or legacy /user/ URL and get the permanent UC channel ID, canonical channel URL, and RSS feed link.";
+  "This YouTube channel ID finder turns a handle, channel URL, video URL, Shorts link, or legacy /user/ URL into the permanent channel ID, canonical channel URL, and RSS feed link.";
 
 const ABOVE_FOLD_BULLETS = [
-  "Convert handles, custom URLs, video links, and Shorts to UC IDs.",
+  "Find a YouTube channel ID from a handle, custom URL, video link, or Shorts URL.",
   "Get the permanent ID, canonical URL, and RSS feed link in one step.",
   "Direct /channel/UC URLs resolve instantly without a network call.",
 ];
@@ -87,13 +87,13 @@ const IDENTIFIERS = [
   {
     label: "HANDLE",
     name: "@handle",
-    body: "A readable public handle. Useful for sharing, but it can change.",
+    body: "A readable public handle, such as @name. Useful for sharing, but YouTube may change, reclaim or remove it.",
     accent: "slate",
   },
   {
     label: "LEGACY",
     name: "/c/ or /user/ URLs",
-    body: "Older YouTube URL formats. They may still work, but they are not the underlying channel ID.",
+    body: "Older YouTube URL formats. Existing custom URLs keep working and the /user/ URL still works, but neither is the underlying channel ID.",
     accent: "amber",
   },
   {
@@ -158,23 +158,23 @@ const RELATED_TOOLS = [
 const FAQS = [
   {
     q: "What is a YouTube channel ID?",
-    a: "A YouTube channel ID is the permanent identifier for a channel. It starts with UC and is used by YouTube APIs, RSS feeds, embeds, analytics tools, and automation workflows.",
+    a: "A YouTube channel ID is the permanent identifier for a channel, for example UCUZHFZ9jIKrLroW8LcyJEQQ in youtube.com/channel/UCUZHFZ9jIKrLroW8LcyJEQQ. It is used by YouTube APIs, RSS feeds, embeds, analytics tools, and automation workflows.",
   },
   {
     q: "How do I find my YouTube channel ID?",
-    a: "Paste your channel handle, channel URL, or any video from your channel into the tool. It will return the permanent UC... channel ID.",
+    a: "Paste your channel handle, channel URL, or any video from your channel into the channel ID finder. It returns the permanent channel ID. By hand, sign in as the channel's primary owner, open Settings, then Advanced settings, where the channel ID and user ID are shown.",
   },
   {
-    q: "Can I find a channel ID from a YouTube handle?",
-    a: "Yes. Paste the full handle URL, such as youtube.com/@MrBeast, or paste the raw handle, such as @MrBeast. The tool resolves it to the permanent channel ID when public metadata is available.",
+    q: "Can I get a channel ID from a handle, username or custom URL?",
+    a: "Yes. Paste the full handle URL, such as youtube.com/@MrBeast, the raw handle, a legacy /user/ URL, or a legacy /c/ custom URL. The channel ID finder resolves it to the permanent channel ID when public metadata is available.",
   },
   {
-    q: "Can I find a channel ID from a video URL?",
-    a: "Yes. Paste a regular YouTube video URL, Shorts URL, or youtu.be link. The tool extracts the uploader's channel ID from the video metadata.",
+    q: "Can I find a channel ID from a video link?",
+    a: "Yes. Paste a regular YouTube video URL, Shorts URL, or youtu.be link. The channel ID finder extracts the uploader's channel ID from the video metadata.",
   },
   {
     q: "What is the difference between a channel ID and a handle?",
-    a: "A handle is the public @name people see and share. A channel ID is the permanent UC... identifier behind the channel. Handles can change; channel IDs stay stable.",
+    a: "A handle is the public @name people see and share. A channel ID is the permanent identifier behind the channel. YouTube may change, reclaim or remove a handle; the channel ID stays attached to the same channel.",
   },
   {
     q: "Why do APIs and RSS feeds need the channel ID?",
@@ -189,12 +189,12 @@ const FAQS = [
     a: "Yes. Legacy custom URLs and username URLs are supported when YouTube still exposes enough metadata to resolve the channel.",
   },
   {
-    q: "Why did the tool return no result?",
-    a: "The URL may be invalid, the channel may not exist, the video may be private or unavailable, or YouTube may not expose enough metadata for that page. Try a different public video or the channel's handle URL.",
+    q: "Why is the channel not found?",
+    a: "Check for a typo, and make sure you pasted a handle or URL rather than a channel name. The channel may also be deleted or terminated, the video may be private or unavailable, or YouTube may not expose enough metadata for that page. Try a different public video or the channel's handle URL.",
   },
   {
-    q: "Do you store the URLs I paste?",
-    a: "Lookup results may be cached temporarily to keep the tool fast and reduce repeated requests. The tool does not need your YouTube login and does not access private channel data.",
+    q: "Is this YouTube channel ID finder free?",
+    a: "Yes. It is free with no signup, and you can run up to 50 lookups a day per IP. Lookup results may be cached temporarily to keep the tool fast and reduce repeated requests. The tool does not need your YouTube login and does not access private channel data.",
   },
 ];
 
@@ -242,7 +242,7 @@ export default function YouTubeChannelIdFinderPage() {
       <section className="border-t border-gray-100 bg-gray-50/40 py-16 sm:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl font-semibold tracking-tight text-gray-900 sm:text-3xl">
-            Find the permanent ID behind any YouTube channel
+            How to find a YouTube channel ID
           </h2>
           <p className="mt-5 text-base text-gray-700 leading-relaxed">
             YouTube gives every channel a permanent ID that starts with{" "}
@@ -261,7 +261,7 @@ export default function YouTubeChannelIdFinderPage() {
             technical work.
           </p>
           <p className="mt-4 text-base text-gray-700 leading-relaxed">
-            This YouTube Channel ID Finder converts those public URLs into
+            This YouTube channel ID finder converts those public URLs into
             the permanent{" "}
             <span className="font-mono text-sm">UC...</span> channel ID.
           </p>
@@ -272,10 +272,15 @@ export default function YouTubeChannelIdFinderPage() {
       <section className="border-t border-gray-100 bg-white py-16 sm:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl font-semibold tracking-tight text-gray-900 sm:text-3xl">
-            When you need a YouTube channel ID
+            When you need a channel ID finder
           </h2>
           <p className="mt-5 text-base text-gray-700 leading-relaxed">
             Use the channel ID when you are setting up:
+          </p>
+          <p className="mt-4 text-base text-gray-700 leading-relaxed">
+            Common cases include API integrations, embeds and feeds,
+            analytics tools, Content ID or ad targeting, and contacting
+            YouTube support about a specific channel.
           </p>
 
           <ul className="mt-8 space-y-3">
@@ -304,10 +309,16 @@ export default function YouTubeChannelIdFinderPage() {
       <section className="border-t border-gray-100 bg-gray-50/40 py-16 sm:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl font-semibold tracking-tight text-gray-900 sm:text-3xl">
-            Supported input formats
+            Supported input formats for the channel ID finder
           </h2>
           <p className="mt-5 text-base text-gray-700 leading-relaxed">
-            The tool accepts:
+            The channel ID finder accepts these YouTube URL types:{" "}
+            <span className="font-mono text-sm">/channel/UC...</span>,{" "}
+            <span className="font-mono text-sm">/@handle</span>, the legacy{" "}
+            <span className="font-mono text-sm">/c/</span> custom URL, and the
+            legacy <span className="font-mono text-sm">/user/</span> username
+            URL. New custom URLs can no longer be set up or changed, and
+            usernames are no longer required, but existing ones keep working.
           </p>
 
           <div className="mt-8 overflow-hidden rounded-2xl border border-gray-200 bg-white">
@@ -343,7 +354,7 @@ export default function YouTubeChannelIdFinderPage() {
       <section className="border-t border-gray-100 bg-white py-16 sm:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl font-semibold tracking-tight text-gray-900 sm:text-3xl">
-            What you get back
+            What the channel ID finder returns
           </h2>
           <p className="mt-5 text-base text-gray-700 leading-relaxed">
             The result should show:
@@ -386,10 +397,13 @@ export default function YouTubeChannelIdFinderPage() {
       <section className="border-t border-gray-100 bg-gray-50/40 py-16 sm:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl font-semibold tracking-tight text-gray-900 sm:text-3xl">
-            Channel ID vs handle vs video ID
+            Channel ID vs handle vs channel name
           </h2>
           <p className="mt-5 text-base text-gray-700 leading-relaxed">
-            These identifiers are easy to confuse:
+            These identifiers are easy to confuse. A handle starts with @,
+            is not case-sensitive, and each channel has one, but YouTube may
+            change, reclaim or remove it. The channel ID stays attached to the
+            same channel.
           </p>
 
           <div className="mt-8 grid gap-4 sm:grid-cols-2">
@@ -422,7 +436,7 @@ export default function YouTubeChannelIdFinderPage() {
       <section className="border-t border-gray-100 bg-white py-16 sm:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl font-semibold tracking-tight text-gray-900 sm:text-3xl">
-            How it works
+            How to find a YouTube channel ID with this tool
           </h2>
 
           <ol className="mt-8 space-y-4">
@@ -440,7 +454,9 @@ export default function YouTubeChannelIdFinderPage() {
 
           <p className="mt-6 text-sm text-gray-600 leading-relaxed">
             No private account access is required. The channel ID is
-            public metadata.
+            public metadata. To find your own channel ID and user ID by hand,
+            sign in as the channel's primary owner, click your profile picture,
+            then Settings, then Advanced settings.
           </p>
         </div>
       </section>
@@ -451,7 +467,7 @@ export default function YouTubeChannelIdFinderPage() {
       <section className="border-t border-gray-100 bg-gray-50/40 py-16 sm:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl font-semibold tracking-tight text-gray-900 sm:text-3xl text-center">
-            Frequently asked
+            YouTube channel ID finder FAQ
           </h2>
           <dl className="mt-10 divide-y divide-gray-200 rounded-2xl border border-gray-200 bg-white">
             {FAQS.map((item) => (
@@ -535,11 +551,11 @@ export default function YouTubeChannelIdFinderPage() {
       <section className="border-t border-gray-100 bg-gray-50/40 py-20 sm:py-24">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl font-semibold tracking-tight text-gray-900 sm:text-4xl">
-            Ready to find a channel ID?
+            Ready to find a YouTube channel ID?
           </h2>
           <p className="mt-4 text-base text-gray-600 sm:text-lg leading-relaxed">
             Paste a handle, channel URL, or video link and get the
-            permanent UC ID in seconds.
+            permanent channel ID in seconds.
           </p>
           <div className="mt-10">
             <a

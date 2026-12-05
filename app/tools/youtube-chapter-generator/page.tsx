@@ -38,10 +38,11 @@ export const metadata = {
 };
 
 const HERO_SUBTITLE =
-  "Format YouTube timestamps into a clean chapter block and catch the rules that make chapters fail: missing 0:00, too few sections, short chapters, and out-of-order timestamps.";
+  "Use this YouTube chapter generator to format timestamps into a clean chapter block and catch the rules that make chapters fail: missing 0:00, too few sections, short chapters, and out-of-order timestamps.";
 
 const ABOVE_FOLD_BULLETS = [
   "Validates the 0:00 start, 3-chapter minimum, and 10-second rule.",
+  "Also works as a YouTube timestamp generator.",
   "Fixes ordering issues before YouTube silently ignores the block.",
   "Plain or dash-separated output, ready to paste into the description.",
 ];
@@ -148,7 +149,7 @@ const RELATED_TOOLS = [
 
 const FAQS = [
   {
-    q: "Is this YouTube Chapter Generator free?",
+    q: "Is this YouTube chapter generator free?",
     a: "Yes. It is free, browser-side, and does not require signup.",
   },
   {
@@ -156,24 +157,24 @@ const FAQS = [
     a: "Timestamps are the text entries in your description. Chapters are the clickable sections YouTube creates from those timestamps when the format follows its rules.",
   },
   {
-    q: "What are YouTube's chapter requirements?",
-    a: "Use a first timestamp of 0:00, add at least 3 chapters, keep every chapter at least 10 seconds long, and make sure timestamps are in ascending order.",
+    q: "What format does a YouTube timestamp generator need?",
+    a: "The first timestamp in the description must start with 00:00. A video needs at least three timestamps listed in ascending order to get chapters, and the minimum length for a video chapter is 10 seconds. Paste one labeled timestamp per line into the description.",
   },
   {
     q: "Why are my YouTube chapters not showing?",
     a: "Usually one rule is broken: the first timestamp is not 0:00, there are fewer than 3 chapters, one chapter is too short, or the timestamps are not in order. YouTube may ignore the whole chapter block when this happens.",
   },
   {
-    q: "Do YouTube chapters help SEO?",
-    a: "They can help indirectly by improving navigation, satisfaction, and retention on videos where viewers want to jump between sections. They also give YouTube and viewers a clearer view of the video's structure.",
+    q: "Do YouTube chapters help with Google key moments?",
+    a: "Google Search may automatically enable key moments for YouTube videos from description timestamps, and it prefers timestamps you list yourself, one per line, labeled, and in chronological order. Chapters also give viewers a clearer view of the video's structure.",
   },
   {
     q: "Can I generate timestamps for a YouTube video automatically?",
     a: "This tool formats and validates timestamp lines you provide. If you need fully automatic timestamps, start from a transcript or outline, then paste the draft here to clean and validate it.",
   },
   {
-    q: "Do YouTube Shorts support chapters?",
-    a: "No. Chapters are for long-form YouTube videos, not Shorts.",
+    q: "Can I turn off automatic chapters?",
+    a: "Yes. Automatic chapters are controlled in YouTube Studio under Content, video, Show more, Allow automatic chapters. You can turn them off for all uploads in Settings, Upload defaults, Advanced settings. Manual chapters override automatic chapters.",
   },
   {
     q: "Can I use emojis in chapter titles?",
@@ -185,7 +186,7 @@ const FAQS = [
   },
   {
     q: "Why does YouTube show automatic chapters instead of mine?",
-    a: "If your manual chapter block is invalid, YouTube may still show auto-generated chapters. Check the manual timestamp rules first, then review the auto-chapter setting in YouTube Studio if needed.",
+    a: "If your manual chapter block is invalid, YouTube may still show auto-generated chapters. Check the manual timestamp rules first, then review the Allow automatic chapters setting in YouTube Studio if needed. Chapters you add manually override automatic chapters.",
   },
   {
     q: "Do you store my chapter text?",
@@ -235,7 +236,7 @@ export default function YouTubeChapterGeneratorPage() {
       <section className="border-t border-gray-100 bg-gray-50/40 py-16 sm:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl font-semibold tracking-tight text-gray-900 sm:text-3xl">
-            Generate YouTube chapters YouTube will actually read
+            How to add chapters to a YouTube video
           </h2>
           <p className="mt-5 text-base text-gray-700 leading-relaxed">
             YouTube chapters are simple on the surface: add timestamps to
@@ -245,9 +246,10 @@ export default function YouTubeChapterGeneratorPage() {
             not render, and YouTube does not explain why.
           </p>
           <p className="mt-4 text-base text-gray-700 leading-relaxed">
-            This free YouTube Chapter Generator formats your timestamp
+            This free YouTube chapter generator formats your timestamp
             list and checks the rules that matter before you paste it
-            into YouTube Studio.
+            into YouTube Studio. It also flags the most common reason
+            chapters fail: the first timestamp does not start at 00:00.
           </p>
         </div>
       </section>
@@ -256,7 +258,7 @@ export default function YouTubeChapterGeneratorPage() {
       <section className="border-t border-gray-100 bg-white py-16 sm:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl font-semibold tracking-tight text-gray-900 sm:text-3xl">
-            What the tool checks
+            What the chapter generator checks
           </h2>
 
           <ul className="mt-8 space-y-3">
@@ -281,7 +283,7 @@ export default function YouTubeChapterGeneratorPage() {
       <section className="border-t border-gray-100 bg-gray-50/40 py-16 sm:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl font-semibold tracking-tight text-gray-900 sm:text-3xl">
-            Why YouTube chapters fail
+            Why YouTube chapters with timestamps fail
           </h2>
           <p className="mt-5 text-base text-gray-700 leading-relaxed">
             Most broken chapter blocks fail for small reasons: the first
@@ -293,7 +295,9 @@ export default function YouTubeChapterGeneratorPage() {
           </p>
           <p className="mt-4 text-base text-gray-700 leading-relaxed">
             The generator turns that invisible failure into a checklist,
-            so you can fix the issue before publishing.
+            so you can fix the issue before publishing. A video needs at
+            least three timestamps in ascending order, and the minimum
+            length for a chapter is 10 seconds.
           </p>
         </div>
       </section>
@@ -302,7 +306,7 @@ export default function YouTubeChapterGeneratorPage() {
       <section className="border-t border-gray-100 bg-white py-16 sm:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl font-semibold tracking-tight text-gray-900 sm:text-3xl">
-            Chapters are navigation, not decoration
+            Descriptive chapter titles beat "Part 1"
           </h2>
           <p className="mt-5 text-base text-gray-700 leading-relaxed">
             Good chapter titles help viewers decide where to jump. They
@@ -332,7 +336,7 @@ export default function YouTubeChapterGeneratorPage() {
       <section className="border-t border-gray-100 bg-gray-50/40 py-16 sm:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl font-semibold tracking-tight text-gray-900 sm:text-3xl">
-            Manual chapters vs YouTube auto chapters
+            Manual chapters vs automatic chapters in YouTube Studio
           </h2>
           <p className="mt-5 text-base text-gray-700 leading-relaxed">
             YouTube can generate automatic chapters for some videos, but
@@ -340,9 +344,13 @@ export default function YouTubeChapterGeneratorPage() {
             control over the labels, structure, and exact start points.
           </p>
           <p className="mt-4 text-base text-gray-700 leading-relaxed">
-            If YouTube shows chapters even when your manual block is
-            invalid, you may be seeing auto-generated chapters instead of
-            your description timestamps.
+            Chapters you add manually override automatic chapters. If
+            YouTube shows chapters even when your manual block is invalid,
+            you may be seeing auto-generated chapters instead of your
+            description timestamps. Automatic chapters are controlled in
+            YouTube Studio under Content, video, Show more, Allow
+            automatic chapters, and can be turned off for all uploads in
+            Settings, Upload defaults, Advanced settings.
           </p>
         </div>
       </section>
@@ -351,7 +359,7 @@ export default function YouTubeChapterGeneratorPage() {
       <section className="border-t border-gray-100 bg-white py-16 sm:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl font-semibold tracking-tight text-gray-900 sm:text-3xl">
-            How it works
+            How to generate YouTube timestamps
           </h2>
 
           <ol className="mt-8 space-y-4">
@@ -373,7 +381,7 @@ export default function YouTubeChapterGeneratorPage() {
       <section className="border-t border-gray-100 bg-gray-50/40 py-16 sm:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl font-semibold tracking-tight text-gray-900 sm:text-3xl">
-            Practical chapter rules
+            YouTube chapter generator rules
           </h2>
 
           <div className="mt-8 rounded-2xl border border-brand-100 bg-brand-50/30 p-5">
@@ -476,7 +484,7 @@ export default function YouTubeChapterGeneratorPage() {
       <section className="border-t border-gray-100 bg-gray-50/40 py-16 sm:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl font-semibold tracking-tight text-gray-900 sm:text-3xl text-center">
-            Frequently asked
+            YouTube chapter generator FAQ
           </h2>
           <dl className="mt-10 divide-y divide-gray-200 rounded-2xl border border-gray-200 bg-white">
             {FAQS.map((item) => (

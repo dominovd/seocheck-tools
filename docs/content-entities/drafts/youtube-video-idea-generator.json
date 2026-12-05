@@ -1,0 +1,211 @@
+{
+  "slug": "youtube-video-idea-generator",
+  "model": "deepseek-chat",
+  "keyword": "youtube video idea generator",
+  "usage": {
+    "prompt_tokens": 9568,
+    "completion_tokens": 1730,
+    "total_tokens": 11298,
+    "prompt_tokens_details": {
+      "cached_tokens": 1664
+    },
+    "prompt_cache_hit_tokens": 1664,
+    "prompt_cache_miss_tokens": 7904
+  },
+  "counts": {
+    "before": {
+      "words_approx": 1331,
+      "exact": 6,
+      "per1000": 4.5,
+      "variants": {
+        "youtube video ideas generator": 0,
+        "AI youtube video idea generator": 1,
+        "youtube video ideas": 3,
+        "youtube content ideas": 0,
+        "what to post on youtube": 0,
+        "youtube shorts ideas": 0
+      }
+    },
+    "after": {
+      "words_approx": 1508,
+      "exact": 9,
+      "per1000": 6,
+      "variants": {
+        "youtube video ideas generator": 0,
+        "AI youtube video idea generator": 1,
+        "youtube video ideas": 2,
+        "youtube content ideas": 1,
+        "what to post on youtube": 0,
+        "youtube shorts ideas": 2
+      }
+    }
+  },
+  "edits": [
+    {
+      "find": "const HERO_SUBTITLE =\n  \"Enter your niche, audience, or channel topic and get 10 YouTube video ideas you can actually film, each with a clear angle, format direction, and premise for the viewer payoff.\";",
+      "replace": "const HERO_SUBTITLE =\n  \"This YouTube video idea generator takes your niche, audience, or channel topic and returns 10 YouTube video ideas you can actually film, each with a clear angle, format direction, and premise for the viewer payoff.\";",
+      "why": "Second keyword use in the first 120 words (subtitle).",
+      "flags": []
+    },
+    {
+      "find": "\"Built for content planning, not random topic spam.\"",
+      "replace": "\"Built for content planning, not random topic spam. Works for long-form and YouTube Shorts ideas.\"",
+      "why": "Covers the Shorts ideas variant above the fold.",
+      "flags": []
+    },
+    {
+      "find": "The YouTube Video Idea Generator turns your niche or channel\n            topic into 10 concrete video concepts.",
+      "replace": "The YouTube video idea generator turns your niche or channel\n            topic into 10 concrete video concepts.",
+      "why": "Exact keyword casing in body copy.",
+      "flags": []
+    },
+    {
+      "find": "Use it when you know the area you want to create in, but need\n            sharper angles for your next upload, content calendar, series,\n            or niche test.",
+      "replace": "Use it when you know the area you want to create in, but need\n            sharper angles for your next upload, content calendar, series,\n            or niche test. It works the same for gaming, tech, cooking,\n            fitness, finance, travel, and education channels.",
+      "why": "Covers the ideas-by-niche entity in an existing block.",
+      "flags": []
+    },
+    {
+      "find": "That is the difference this tool is designed to create.",
+      "replace": "That is the difference a good video idea generator is designed to create.",
+      "why": "Core phrase use in body copy.",
+      "flags": []
+    },
+    {
+      "find": "The quality of the input controls the quality of the output.",
+      "replace": "The quality of the input controls the quality of the output. Name the niche, the keywords viewers search, and the working title you have in mind, and the ideas come back closer to something you can film.",
+      "why": "Covers the niche input, keywords viewers search, and working title entities.",
+      "flags": []
+    },
+    {
+      "find": "Specific inputs create ideas that sound like real uploads\n            instead of generic prompts.",
+      "replace": "Specific inputs create YouTube content ideas that sound like\n            real uploads instead of generic prompts.",
+      "why": "Variant use in body copy.",
+      "flags": []
+    },
+    {
+      "find": "AI can generate angles, but it cannot guarantee demand. Before\n            you commit to a video, run the idea through a quick validation\n            pass:",
+      "replace": "AI can generate angles, but it cannot guarantee demand. Before\n            you commit to a video, search the idea on YouTube, read the\n            search suggestions, and check the comments on similar videos.\n            Then run the idea through a quick validation pass:",
+      "why": "Covers the validating-an-idea entity.",
+      "flags": []
+    },
+    {
+      "find": "Frequently asked",
+      "replace": "YouTube video idea generator FAQ",
+      "why": "FAQ heading with the keyword.",
+      "flags": []
+    },
+    {
+      "find": "q: \"Is this YouTube Video Idea Generator free?\"",
+      "replace": "q: \"Is this YouTube video idea generator free?\"",
+      "why": "FAQ question with the exact keyword, search-style casing.",
+      "flags": []
+    },
+    {
+      "find": "q: \"How do I get better YouTube video ideas?\"",
+      "replace": "q: \"How do I come up with ideas for YouTube videos?\"",
+      "why": "FAQ question phrased like a search.",
+      "flags": []
+    },
+    {
+      "find": "q: \"Are these ideas unique?\"",
+      "replace": "q: \"Will other people get the same ideas?\"",
+      "why": "FAQ question phrased like a search.",
+      "flags": []
+    },
+    {
+      "find": "a: \"Ideas are starting points, not protected inventions. Some angles may resemble videos that already exist because they are based on common YouTube formats. Your execution, examples, experience, and audience positioning make the idea yours.\",",
+      "replace": "a: \"Ideas are starting points, not protected inventions. Some angles may resemble videos that already exist because they are based on common YouTube formats, and a common topic can produce similar output for different creators. Your execution, examples, experience, and unique angle make the idea yours.\",",
+      "why": "Covers the unique angle entity.",
+      "flags": []
+    },
+    {
+      "find": "q: \"What should I do after picking an idea?\"",
+      "replace": "q: \"Does YouTube have its own video idea generator?\"",
+      "why": "New FAQ question matching a searcher query.",
+      "flags": []
+    },
+    {
+      "find": "a: \"Validate the topic, write several title options, check the thumbnail concept, and build a simple outline. A good workflow is: Idea Generator, Keyword Tool, Title Generator, Thumbnail Preview, then Video Audit after publishing.\",",
+      "replace": "a: \"Yes. The Inspiration tab in YouTube Studio (Content > Get Inspired) gives AI idea and outline suggestions, in English only, on desktop. Starting August 2026 YouTube is gradually deprecating the Inspiration tab and points creators to Ask Studio, an AI partner inside YouTube Studio that can brainstorm video ideas and save them as Idea cards. Ask Studio is not available to creators under 18, Official Artist Channels or Made for Kids channels. After picking an idea here, validate the topic, write several title options, check the thumbnail concept, and build a simple outline: Idea Generator, Keyword Tool, Title Generator, Thumbnail Preview, then Video Audit after publishing.\",",
+      "why": "Answers the YouTube-native generator question with verified facts and keeps the workflow answer.",
+      "flags": [
+        "new numbers: 2026, 18"
+      ]
+    },
+    {
+      "find": "q: \"Can I use it for a YouTube series?\"",
+      "replace": "q: \"Can it give me YouTube Shorts ideas and ideas for beginners?\"",
+      "why": "New FAQ question covering Shorts and beginner variants.",
+      "flags": []
+    },
+    {
+      "find": "Turn an idea into a ready-to-publish video",
+      "replace": "Turn a YouTube video idea into a ready-to-publish video",
+      "why": "H2 with the keyword variant.",
+      "flags": []
+    },
+    {
+      "find": "Ready to plan your next 10 videos?",
+      "replace": "Ready to plan your next 10 YouTube videos?",
+      "why": "Final CTA heading with the keyword variant.",
+      "flags": []
+    },
+    {
+      "find": "Enter a niche and get 10 filmable concepts with angles and\n            premises in seconds.",
+      "replace": "Enter a niche and the YouTube video idea generator returns 10\n            filmable concepts with angles and premises in seconds.",
+      "why": "Final CTA paragraph with the exact keyword.",
+      "flags": []
+    }
+  ],
+  "rejected": [
+    {
+      "find": "Go from vague niche to filmable video concepts",
+      "replace": "How the YouTube video idea generator works",
+      "why": "H2 with the exact keyword, replacing a vague heading.",
+      "reason": "find occurs 2 times"
+    },
+    {
+      "find": "What makes a good YouTube idea?",
+      "replace": "What makes a good YouTube video idea?",
+      "why": "H2 with the core phrase.",
+      "reason": "find occurs 2 times"
+    },
+    {
+      "find": "How to get better ideas from the tool",
+      "replace": "How to get better YouTube video ideas from the tool",
+      "why": "H2 with the keyword variant.",
+      "reason": "find occurs 2 times"
+    },
+    {
+      "find": "Use ideas as a content planning system",
+      "replace": "Use the YouTube video ideas as a content planning system",
+      "why": "H2 with the keyword variant.",
+      "reason": "find occurs 2 times"
+    },
+    {
+      "find": "Validate the idea before you film",
+      "replace": "Validate a YouTube video idea before you film",
+      "why": "H2 with the keyword variant.",
+      "reason": "find occurs 2 times"
+    },
+    {
+      "find": "Best use cases",
+      "replace": "Best use cases for the video idea generator",
+      "why": "H2 with the core phrase.",
+      "reason": "find occurs 2 times"
+    },
+    {
+      "find": "How the AI works",
+      "replace": "How the AI YouTube video idea generator works",
+      "why": "H2 with the keyword variant.",
+      "reason": "find occurs 2 times"
+    },
+    {
+      "find": "a: \"Yes. Describe the series concept, audience, and repeatable format. For example: \"weekly teardown series of failed startup landing pages for solo founders.\" The output will be closer to episode ideas than random one-off topics.\",",
+      "replace": "a: \"Yes. Describe the format, audience, and repeatable concept, and the output works as YouTube Shorts ideas or as a beginner series. For example: \"weekly teardown series of failed startup landing pages for solo founders.\" Shorts can be up to three minutes long if square or vertical, so a vertical idea can run longer than a quick clip. Beginners and faceless channels can describe the format they can produce without showing their face.\",",
+      "why": "Covers Shorts ideas, beginner and faceless channel entities with a verified fact.",
+      "reason": "find not in file"
+    }
+  ]
+}

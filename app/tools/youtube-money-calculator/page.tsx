@@ -38,10 +38,10 @@ export const metadata = {
 };
 
 const HERO_SUBTITLE =
-  "Estimate YouTube ad revenue from views, niche, audience region, CPM/RPM assumptions, monetized playback ratio, and YouTube's revenue share.";
+  "Use this YouTube money calculator to estimate ad revenue from views, niche, audience region, CPM/RPM assumptions, monetized playback ratio, and YouTube's revenue share.";
 
 const ABOVE_FOLD_BULLETS = [
-  "Realistic low, typical, and high earning range, not one fake-precise number.",
+  "Realistic low, typical, and high earning range from the YouTube money calculator, not one fake-precise number.",
   "Niche CPM presets and audience region multiplier baked in.",
   "Revenue share and monetized playback ratio shown alongside the result.",
 ];
@@ -148,15 +148,15 @@ const FAQS = [
     a: "Yes. It is free to use and does not require signup.",
   },
   {
-    q: "Is this a YouTube earnings checker?",
+    q: "Is this a YouTube earnings calculator?",
     a: "It is an estimator. It can calculate a realistic revenue range from views, niche, and audience region, but it cannot access private YouTube Studio revenue data.",
   },
   {
-    q: "How accurate is the estimate?",
+    q: "How accurate is a YouTube money calculator?",
     a: "It is useful for planning and comparison, not exact accounting. Real earnings depend on your RPM, audience geography, video length, ad fill, seasonality, monetization status, and YouTube Analytics data.",
   },
   {
-    q: "What is the difference between CPM and RPM?",
+    q: "What is the difference between RPM and CPM on YouTube?",
     a: "CPM is what advertisers pay per 1,000 ad impressions. RPM is revenue per 1,000 views from the creator's perspective. RPM is usually more useful when estimating what a channel earns.",
   },
   {
@@ -168,28 +168,28 @@ const FAQS = [
     a: "Public tools can estimate revenue from visible views and assumptions, but they cannot know the channel's real YouTube Studio earnings. For your own channel, YouTube Studio is the source of truth.",
   },
   {
-    q: "Does this include Shorts revenue?",
-    a: "The default estimate is best for long-form ad revenue. Shorts use a different monetization model, so treat Shorts estimates separately unless the tool adds a dedicated Shorts mode.",
+    q: "Does this calculator cover YouTube Shorts revenue?",
+    a: "The default estimate is best for long-form ad revenue. Shorts earn differently: Shorts Feed ad revenue is pooled monthly, split between the Creator Pool and music licensing, and creators keep 45% of allocated revenue regardless of music use. Treat Shorts estimates separately unless the tool adds a dedicated Shorts mode.",
   },
   {
     q: "Does this include sponsorships?",
     a: "No. Sponsorships, affiliate revenue, memberships, merch, paid courses, and other creator income streams are not included.",
   },
   {
-    q: "Why does finance earn more than gaming?",
-    a: "Finance advertisers often have higher customer value and pay more to reach viewers. Gaming has large audience demand, but ad rates are usually lower.",
+    q: "Why does my YouTube RPM change during the year?",
+    a: "CPM varies with time of year, viewer geography and ad formats, and RPM may go down when unmonetized views increase. Finance and legal topics still tend to attract advertisers with higher customer value than gaming, where ad rates are usually lower.",
   },
   {
-    q: "How do I check my real YouTube RPM?",
-    a: "Open YouTube Studio, go to Analytics, then Revenue. Your RPM and estimated revenue are shown there if your channel is monetized and has enough data.",
+    q: "How do I check my real YouTube RPM against this calculator?",
+    a: "Open YouTube Studio, go to Analytics, then the Revenue tab. Your RPM and estimated revenue are shown there if your channel is monetized and has enough data. Earnings are paid between the 21st and 26th of the month once the local payment threshold is reached.",
   },
   {
-    q: "Why is my real revenue lower than the estimate?",
+    q: "Why is my real revenue lower than the YouTube revenue calculator estimate?",
     a: "Common reasons include low ad fill, non-monetized views, limited ads, Shorts traffic, lower-paying audience regions, January seasonality, copyright claims, or videos that are not fully monetized.",
   },
   {
-    q: "Why is my real revenue higher than the estimate?",
-    a: "Your channel may have a high-value audience, strong US/UK/Canada traffic, long videos with mid-rolls, strong advertiser demand, or high seasonal CPMs.",
+    q: "What do I need to start earning money on YouTube?",
+    a: "You need to join the YouTube Partner Program: 1,000 subscribers with 4,000 qualified watch hours in the last 12 months, or 1,000 subscribers with 10 million qualified Shorts views in the last 90 days. YouTube pays 55% of net revenue from ads on the watch page and 70% of net revenue from memberships, Super Chat, Super Stickers and Super Thanks. YPP updates apply starting February 1, 2027, so accept the updated terms by January 31, 2027.",
   },
 ];
 
@@ -259,7 +259,7 @@ export default function YouTubeMoneyCalculatorPage() {
       <section className="border-t border-gray-100 bg-white py-16 sm:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl font-semibold tracking-tight text-gray-900 sm:text-3xl">
-            What the calculator estimates
+            What the YouTube money calculator estimates
           </h2>
           <p className="mt-5 text-base text-gray-700 leading-relaxed">
             The tool estimates YouTube Partner Program ad revenue. It
@@ -336,7 +336,7 @@ export default function YouTubeMoneyCalculatorPage() {
       <section className="border-t border-gray-100 bg-white py-16 sm:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl font-semibold tracking-tight text-gray-900 sm:text-3xl">
-            CPM vs RPM: the difference that matters
+            RPM vs CPM: the difference that matters
           </h2>
 
           <div className="mt-8 grid gap-4 sm:grid-cols-2">
@@ -348,8 +348,7 @@ export default function YouTubeMoneyCalculatorPage() {
                 Advertiser side
               </p>
               <p className="mt-3 text-sm text-gray-700 leading-relaxed">
-                CPM is what advertisers pay per 1,000 ad impressions. It
-                explains why some topics monetize better than others.
+                CPM is the cost per 1,000 ad impressions before revenue share. Playback-based CPM is the cost per 1,000 playbacks where an ad is shown. CPM varies with time of year, viewer geography and ad formats.
               </p>
             </div>
             <div className="rounded-2xl border border-brand-100 bg-brand-50/30 p-5">
@@ -360,8 +359,7 @@ export default function YouTubeMoneyCalculatorPage() {
                 Creator side
               </p>
               <p className="mt-3 text-sm text-gray-700 leading-relaxed">
-                RPM is revenue per 1,000 video views after revenue share
-                and after accounting for views that did not show ads.
+                RPM is how much money you have earned per 1,000 video views, calculated after YouTube's revenue share. It includes ads, channel memberships, YouTube Premium, Super Chat and Super Stickers, and it is lower than CPM because it counts unmonetized views.
               </p>
             </div>
           </div>
@@ -398,7 +396,7 @@ export default function YouTubeMoneyCalculatorPage() {
       <section className="border-t border-gray-100 bg-white py-16 sm:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl font-semibold tracking-tight text-gray-900 sm:text-3xl">
-            How it works
+            How to use the YouTube money calculator
           </h2>
 
           <ol className="mt-8 space-y-4">
@@ -459,7 +457,7 @@ export default function YouTubeMoneyCalculatorPage() {
       <section className="border-t border-gray-100 bg-white py-16 sm:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl font-semibold tracking-tight text-gray-900 sm:text-3xl">
-            What affects YouTube RPM?
+            What affects YouTube RPM and earnings?
           </h2>
 
           <ul className="mt-8 grid gap-2 sm:grid-cols-2">
@@ -504,14 +502,14 @@ export default function YouTubeMoneyCalculatorPage() {
           </p>
 
           <h3 className="mt-10 text-lg font-semibold text-gray-900">
-            Why sponsorships are not included
+            Why other revenue is not in the estimate
           </h3>
           <p className="mt-3 text-base text-gray-700 leading-relaxed">
             Sponsorship revenue depends on the creator&apos;s brand,
             audience trust, conversion power, negotiation, deliverables,
-            exclusivity, and deal structure. A calculator can estimate
-            ad revenue from views; it cannot reliably estimate private
-            sponsorship deals.
+            exclusivity, and deal structure. A YouTube money calculator can
+            estimate ad revenue from views; it cannot reliably estimate
+            private sponsorship deals.
           </p>
         </div>
       </section>
@@ -522,7 +520,7 @@ export default function YouTubeMoneyCalculatorPage() {
       <section className="border-t border-gray-100 bg-gray-50/40 py-16 sm:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl font-semibold tracking-tight text-gray-900 sm:text-3xl text-center">
-            Frequently asked
+            YouTube money calculator FAQ
           </h2>
           <dl className="mt-10 divide-y divide-gray-200 rounded-2xl border border-gray-200 bg-white">
             {FAQS.map((item) => (
@@ -606,7 +604,7 @@ export default function YouTubeMoneyCalculatorPage() {
       <section className="border-t border-gray-100 bg-gray-50/40 py-20 sm:py-24">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl font-semibold tracking-tight text-gray-900 sm:text-4xl">
-            Ready to estimate YouTube earnings?
+            Ready to use the YouTube money calculator?
           </h2>
           <p className="mt-4 text-base text-gray-600 sm:text-lg leading-relaxed">
             Enter views, pick a niche, and choose a region. The range
@@ -617,7 +615,7 @@ export default function YouTubeMoneyCalculatorPage() {
               href="#"
               className="inline-flex items-center gap-1.5 rounded-md bg-brand-500 px-6 py-3 text-sm font-medium text-white shadow-sm hover:bg-brand-600 transition"
             >
-              Calculate earnings
+              Calculate YouTube earnings
               <ArrowRight className="h-4 w-4" strokeWidth={2} />
             </a>
           </div>

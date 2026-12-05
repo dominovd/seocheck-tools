@@ -46,39 +46,39 @@ export const metadata = {
 };
 
 const HERO_SUBTITLE =
-  "Preview your thumbnail and title the way viewers will actually see them: in YouTube search, home feed, sidebar, mobile, and dark mode. Catch weak contrast, tiny text, awkward cropping, and title truncation before you publish.";
+  "This YouTube thumbnail tester shows your thumbnail and title the way viewers will actually see them: in YouTube search, home feed, sidebar, mobile, and dark mode. Use the YouTube thumbnail preview to catch weak contrast, tiny text, awkward cropping, and title truncation before you publish.";
 
 const ABOVE_FOLD_BULLETS = [
-  "Test the thumbnail and title across 5 real YouTube surfaces.",
-  "Catch title truncation, weak contrast, and tiny text at small size.",
-  "Toggle dark mode to check contrast for night-time viewers.",
+  "Test the thumbnail and title across 5 real YouTube surfaces in one preview.",
+  "Catch title truncation, weak contrast, and tiny text at the smallest rendered size.",
+  "Toggle dark mode to check thumbnail contrast on a dark background.",
 ];
 
 const SURFACES = [
   {
     Icon: Search,
     name: "Desktop search",
-    body: "Larger thumbnail, title, and surrounding context. The most competitive surface for query-driven discovery.",
+    body: "Larger thumbnail, title, and surrounding context. The most competitive surface for query-driven discovery, and the easiest place to read small text.",
   },
   {
     Icon: House,
     name: "Home feed",
-    body: "Browse-style card where the thumbnail does most of the work. Viewers scan fast, so the image has to land instantly.",
+    body: "Browse-style card where the thumbnail does most of the work. Viewers scan fast, so the image has to land instantly, and UI overlays like the duration badge can cover a corner.",
   },
   {
     Icon: PanelRight,
     name: "Sidebar / next-up",
-    body: "Small thumbnail and aggressively truncated title. If the key phrase sits past character 60-70, viewers will not see it.",
+    body: "The smallest rendered size on desktop, with an aggressively truncated title. If the key phrase sits past character 60-70, viewers will not see it.",
   },
   {
     Icon: Smartphone,
     name: "Mobile feed",
-    body: "The surface where most viewers first judge the video. The thumbnail dominates, the title shrinks.",
+    body: "The surface where most viewers first judge the video. The thumbnail dominates, the title shrinks, and the progress bar sits along the bottom edge.",
   },
   {
     Icon: Moon,
     name: "Light and dark themes",
-    body: "Contrast check for different viewing environments. Dark backgrounds and dark text can blend into the YouTube UI at night.",
+    body: "Contrast check for different viewing environments. Thumbnail contrast changes on a dark background, and dark text can blend into the YouTube UI at night.",
   },
 ];
 
@@ -111,9 +111,9 @@ const PAIR_CLASSES: Record<string, { ring: string; bg: string; label: string }> 
 };
 
 const USE_STEPS = [
-  "Paste a YouTube URL, video ID, Shorts URL, or direct image URL.",
+  "Paste a YouTube URL, video ID, Shorts URL, or direct image URL into the YouTube thumbnail preview tool.",
   "Enter the title you plan to publish with.",
-  "Check desktop search, home feed, sidebar, and mobile previews.",
+  "Check the desktop search, home feed, sidebar, and mobile previews.",
   "Toggle dark mode.",
   "Rewrite the title or adjust the thumbnail until the promise is clear in every view.",
 ];
@@ -153,16 +153,16 @@ const RELATED_TOOLS = [
 
 const FAQS = [
   {
-    q: "Is this YouTube Thumbnail Preview Tool free?",
-    a: "Yes. The tool is free to use and does not require signup.",
+    q: "Is this YouTube thumbnail preview tool free?",
+    a: "Yes. The YouTube thumbnail preview tool is free to use and does not require signup.",
   },
   {
     q: "What can I paste into the thumbnail field?",
     a: "You can paste a YouTube video URL, Shorts URL, youtu.be link, video ID, or a direct image URL ending in a format like .jpg, .png, or .webp.",
   },
   {
-    q: "Can I preview a thumbnail before the video is uploaded?",
-    a: "Yes, if the thumbnail image is available at a public direct image URL. Paste the image URL and enter the title you plan to use.",
+    q: "How do I test a YouTube thumbnail before upload?",
+    a: "Paste a direct image URL for the thumbnail and enter the title you plan to use. The image stays in your browser and is not uploaded, so you can test a YouTube thumbnail before upload.",
   },
   {
     q: "Does this tool generate thumbnails?",
@@ -173,8 +173,8 @@ const FAQS = [
     a: "Viewers see the title and thumbnail together. A thumbnail can create curiosity, but the title usually clarifies the promise. Testing them together helps you avoid repeated text, unclear stakes, and titles that get cut before the important words.",
   },
   {
-    q: "Which preview matters most?",
-    a: "Mobile and sidebar are the harshest tests because space is limited. If the packaging works there, it usually works in larger desktop views too.",
+    q: "How small does a YouTube thumbnail get in the preview?",
+    a: "The sidebar is the smallest rendered size on desktop, and mobile is close. If the thumbnail and title still read there, they usually work in larger desktop views too.",
   },
   {
     q: "Can this predict my YouTube CTR?",
@@ -185,12 +185,12 @@ const FAQS = [
     a: "YouTube truncates titles differently across surfaces. Sidebar and mobile views often show less text than desktop search. Put the main promise or keyword early so viewers see it before truncation.",
   },
   {
-    q: "Does dark mode matter?",
-    a: "Yes. Many viewers use YouTube in dark mode. Low-contrast thumbnails, black backgrounds, and dark text can lose clarity against dark UI surfaces.",
+    q: "Does the thumbnail preview show dark mode?",
+    a: "Yes. Many viewers use YouTube in dark mode, and thumbnail contrast changes on a dark background. Black backgrounds and dark text can lose clarity against dark UI surfaces.",
   },
   {
-    q: "Do you store my thumbnail or title?",
-    a: "No. The preview runs in the browser. YouTube thumbnails are loaded from YouTube's public image URLs, and direct image URLs are loaded from the URL you provide.",
+    q: "Are my images uploaded or stored?",
+    a: "No. The YouTube thumbnail preview runs in the browser and the image is not uploaded. YouTube thumbnails are loaded from YouTube's public image URLs, and direct image URLs are loaded from the URL you provide.",
   },
 ];
 

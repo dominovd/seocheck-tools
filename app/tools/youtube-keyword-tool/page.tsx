@@ -27,7 +27,7 @@ export const metadata = buildMetadata({
 });
 
 const HERO_SUBTITLE =
-  "Find what people are searching for on YouTube. Enter a seed keyword and get keyword ideas, autocomplete suggestions, long-tail topics, questions, comparisons, and video angles.";
+  "Find what people are searching for on YouTube. This free YouTube keyword tool turns a seed keyword into keyword ideas, autocomplete suggestions, long-tail topics, questions, comparisons, and video angles.";
 
 type Card = { Icon: typeof Lightbulb; title: string; body: string };
 
@@ -35,12 +35,12 @@ const WHAT_YOU_GET: Card[] = [
   {
     Icon: Lightbulb,
     title: "Keyword ideas",
-    body: "Find YouTube search terms related to your seed topic.",
+    body: "Find YouTube search terms related to your seed topic, from broad phrases to long-tail keywords.",
   },
   {
     Icon: Search,
     title: "Autocomplete suggestions",
-    body: "Use YouTube's own search suggestions to discover what viewers are typing.",
+    body: "YouTube autocomplete is the main seed source: use YouTube's own search suggestions to discover what viewers are typing.",
   },
   {
     Icon: ListChecks,
@@ -60,13 +60,13 @@ const WHAT_YOU_GET: Card[] = [
   {
     Icon: Globe,
     title: "Regional research",
-    body: "Compare keyword ideas across audience regions to find local gaps and content angles.",
+    body: "Compare keyword ideas across audience regions to find content gaps and local angles.",
   },
 ];
 
 const HOW_TO_STEPS = [
   {
-    title: "Enter a seed keyword",
+    title: "Enter a seed keyword in the keyword tool",
     body: 'Start with a broad topic like "drone review," "react tutorial," "sourdough," or "budget gaming setup." The tool expands it into related YouTube keyword ideas.',
   },
   {
@@ -79,11 +79,11 @@ const HOW_TO_STEPS = [
   },
   {
     title: "Expand for long-tail keywords",
-    body: "Use expanded variants to find more specific phrases, questions, comparisons, and niche topics that many creators miss.",
+    body: "Use expanded variants to turn one seed keyword into long-tail keywords: more specific phrases, questions, comparisons, and niche topics that many creators miss.",
   },
   {
     title: "Group keywords into video ideas",
-    body: 'Use questions for tutorials, comparisons for review videos, "best" searches for list videos, and long-tail phrases for focused uploads.',
+    body: 'Use questions for tutorials, comparisons for review videos, "best" searches for list videos, and long-tail phrases for focused uploads. Then place the keywords in the title, description, tags, hashtags, chapters, and captions.',
   },
 ];
 
@@ -93,14 +93,14 @@ const SEO_TIPS = [
   'Look for question keywords. Searches that begin with "how," "what," "why," or "should" often make strong tutorial and explainer videos.',
   'Use comparison keywords for buying intent. Queries like "X vs Y," "best X for Y," and "X alternatives" often attract viewers who are actively deciding.',
   "Do not chase keywords that do not match the video. A keyword can bring the wrong audience if the video does not satisfy the search intent.",
-  "Use keywords naturally in titles and descriptions. Put the main phrase where it helps clarity. Avoid repeating the same keyword unnaturally.",
+  "Use keywords naturally in titles and descriptions. Put the main phrase where it helps clarity. Avoid repeating the same keyword unnaturally. Tags play a minimal role in discovery, so title, thumbnail and description matter more.",
   "Build topic clusters. Turn one seed into a group of 5-10 related videos so your channel becomes easier to understand around a niche.",
 ];
 
 const USE_CASES = [
   {
     title: "Plan video topics",
-    body: "Use keyword suggestions to choose topics people already search for instead of guessing from scratch.",
+    body: "Use keyword suggestions to choose video topic ideas people already search for instead of guessing from scratch.",
   },
   {
     title: "Write stronger titles",
@@ -168,7 +168,7 @@ const FAQS = [
   },
   {
     q: "Where do the keyword suggestions come from?",
-    a: "The suggestions are based on YouTube autocomplete-style keyword ideas. These are useful because they reflect how viewers phrase searches on YouTube.",
+    a: "The suggestions are based on YouTube autocomplete-style keyword ideas. These are useful because they reflect how viewers phrase searches on YouTube. YouTube keywords also differ from Google keywords: viewers search YouTube with how-to, review and entertainment intent.",
   },
   {
     q: "What is YouTube keyword research?",
@@ -183,8 +183,12 @@ const FAQS = [
     a: 'Long-tail keywords are more specific phrases, usually several words long. They often describe a clearer intent, such as "best camera for beginner YouTubers" instead of just "camera."',
   },
   {
-    q: "Why doesn't this show search volume?",
-    a: "This tool focuses on YouTube-native keyword discovery rather than estimated search volume. Paid SEO platforms may estimate volume, but autocomplete-style suggestions are useful for finding real phrasing and content angles.",
+    q: "How do I see YouTube keyword search volume?",
+    a: "YouTube publishes no per-keyword search volume. This tool focuses on YouTube-native keyword discovery rather than estimated volume. Paid SEO platforms may estimate volume, but autocomplete-style suggestions are useful for finding real phrasing and content angles.",
+  },
+  {
+    q: "How does this compare with the YouTube Studio Trends tab?",
+    a: "YouTube Studio > Analytics > Trends tab shows top searches based on your audience and saves over the last 28 days, breakout videos, and content gaps for Shorts. Some Trends insights are limited to certain countries, languages and devices. This keyword tool works from autocomplete-style suggestions for any seed you type, so the two complement each other.",
   },
   {
     q: "Does audience region matter?",
@@ -195,7 +199,7 @@ const FAQS = [
     a: "Yes, but use them selectively. Pick the most relevant variants for your actual video. Do not paste every keyword into tags if the terms do not match the content.",
   },
   {
-    q: "Can I use this as a YouTube keyword generator?",
+    q: "Can I use this free YouTube keyword tool as a YouTube keyword generator?",
     a: "Yes. It works as a YouTube keyword generator by expanding one seed topic into related keyword ideas, questions, comparisons, and long-tail phrases.",
   },
   {
@@ -203,8 +207,8 @@ const FAQS = [
     a: "No. This tool helps you find keyword ideas. It does not track where your video ranks for a keyword. For ranking checks, you need a rank tracking workflow or a dedicated rank checker.",
   },
   {
-    q: "How should I use keywords in a YouTube title?",
-    a: "Use the main keyword naturally if it helps viewers understand the video. The title should still sound human, specific, and clickable. Do not stuff multiple keyword variations into one title.",
+    q: "Where do I put keywords for YouTube videos?",
+    a: "Use the main keyword naturally in the title, description, tags, hashtags, chapters, and captions. The title should still sound human, specific, and clickable. Do not stuff multiple keyword variations into one title. The title max is 100 characters and the description max is 5,000 characters.",
   },
 ];
 
@@ -312,7 +316,7 @@ export default function YouTubeKeywordToolPage() {
       <section className="border-t border-gray-100 bg-gray-50/40 py-16 sm:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl font-semibold tracking-tight text-gray-900 sm:text-3xl">
-            About the YouTube Keyword Tool
+            About this free YouTube keyword tool
           </h2>
           <p className="mt-5 text-base text-gray-700 leading-relaxed">
             The YouTube Keyword Tool helps creators find search-driven topic
@@ -327,10 +331,7 @@ export default function YouTubeKeywordToolPage() {
             videos.
           </p>
           <p className="mt-4 text-base text-gray-700 leading-relaxed">
-            It does not replace paid keyword research tools with search
-            volume, CPC, or rank tracking. Instead, it gives fast
-            YouTube-native keyword ideas you can use for content planning,
-            titles, tags, descriptions, and topic clusters.
+            It does not show YouTube keyword search volume, CPC, or rank tracking, because YouTube publishes no per-keyword volume. Instead, it gives fast YouTube-native keyword ideas you can use for content planning, titles, tags, descriptions, and topic clusters.
           </p>
         </div>
       </section>
@@ -340,7 +341,7 @@ export default function YouTubeKeywordToolPage() {
         <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-2xl text-center">
             <h2 className="text-2xl font-semibold tracking-tight text-gray-900 sm:text-3xl">
-              How creators use YouTube keyword research
+              How creators use a YouTube keyword research tool
             </h2>
           </div>
 
@@ -368,7 +369,7 @@ export default function YouTubeKeywordToolPage() {
       <section className="border-t border-gray-100 bg-gray-50/40 py-16 sm:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl font-semibold tracking-tight text-gray-900 sm:text-3xl text-center">
-            Frequently asked
+            YouTube keyword tool FAQ
           </h2>
           <dl className="mt-10 divide-y divide-gray-200 rounded-2xl border border-gray-200 bg-white">
             {FAQS.map((item) => (
@@ -452,7 +453,7 @@ export default function YouTubeKeywordToolPage() {
       <section className="border-t border-gray-100 bg-gray-50/40 py-20 sm:py-24">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl font-semibold tracking-tight text-gray-900 sm:text-4xl">
-            Ready to find YouTube keywords?
+            Ready to run the YouTube keyword tool?
           </h2>
           <p className="mt-4 text-base text-gray-600 sm:text-lg leading-relaxed">
             Enter a seed topic and generate free YouTube keyword ideas in

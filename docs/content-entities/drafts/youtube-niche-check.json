@@ -1,0 +1,219 @@
+{
+  "slug": "youtube-niche-check",
+  "model": "deepseek-chat",
+  "keyword": "youtube niche checker",
+  "usage": {
+    "prompt_tokens": 9342,
+    "completion_tokens": 2002,
+    "total_tokens": 11344,
+    "prompt_tokens_details": {
+      "cached_tokens": 1664
+    },
+    "prompt_cache_hit_tokens": 1664,
+    "prompt_cache_miss_tokens": 7678
+  },
+  "counts": {
+    "before": {
+      "words_approx": 1540,
+      "exact": 6,
+      "per1000": 3.9,
+      "variants": {
+        "youtube niche finder": 0,
+        "youtube niche analyzer": 0,
+        "find a youtube niche": 0,
+        "how to choose a youtube niche": 0,
+        "check a youtube niche": 0,
+        "youtube niche research tool": 0
+      }
+    },
+    "after": {
+      "words_approx": 1712,
+      "exact": 8,
+      "per1000": 4.7,
+      "variants": {
+        "youtube niche finder": 1,
+        "youtube niche analyzer": 0,
+        "find a youtube niche": 1,
+        "how to choose a youtube niche": 1,
+        "check a youtube niche": 2,
+        "youtube niche research tool": 1
+      }
+    }
+  },
+  "edits": [
+    {
+      "find": "\"Before you script, record, or brief an editor, check whether the topic has a real opening. Get a plain-English verdict category, factual signals from the top-20 results, and evidence you can act on.\"",
+      "replace": "\"This YouTube niche checker runs before you script, record, or brief an editor. Check whether the topic has a real opening, and get a plain-English verdict plus the raw evidence from the top-20 results, not a score.\"",
+      "why": "Second keyword use in first 120 words, states verdict not score",
+      "flags": [
+        "score/percent wording added"
+      ]
+    },
+    {
+      "find": "\"Know when a topic deserves production time.\"",
+      "replace": "\"Use the niche checker to know when a topic deserves production time.\"",
+      "why": "Keyword use in above-fold bullet",
+      "flags": []
+    },
+    {
+      "find": "Make the topic decision before you make the video",
+      "replace": "How to choose a YouTube niche before you make the video",
+      "why": "H2 with variant 'how to choose a youtube niche'",
+      "flags": []
+    },
+    {
+      "find": "Niche Check is a pre-production filter. Enter a topic and it\n            reads the current YouTube result set like a market: is there\n            demand, are smaller channels getting traction, are fresh videos\n            still winning, or is the page already crowded with large\n            channels and stale interest?",
+      "replace": "The niche checker is a pre-production filter. Enter a topic and it\n            reads the current YouTube result set like a market: is there\n            search demand, are smaller channels getting traction, are fresh\n            videos still winning, or is the page already crowded with large\n            channels and stale interest?",
+      "why": "Keyword use plus search demand entity",
+      "flags": []
+    },
+    {
+      "find": "Use it when you are choosing a channel direction, deciding\n            whether to make a specific video, or narrowing a broad idea into\n            a topic with a cleaner opening.",
+      "replace": "Use it when you are choosing a channel direction, deciding\n            whether to make a specific video, or narrowing a broad idea into\n            a sub-niche with a cleaner opening.",
+      "why": "Sub-niche entity",
+      "flags": []
+    },
+    {
+      "find": "The tool turns those signals into one clear decision label\n                and a categorical verdict from the top-20 results.",
+      "replace": "The tool turns those signals into one clear decision label\n                and a categorical verdict from the top-20 results. It gives a\n                verdict and the raw evidence, not a 0-100 viability score.",
+      "why": "States verdict plus evidence, not a score",
+      "flags": [
+        "score/percent wording added",
+        "new numbers: 0, 100"
+      ]
+    },
+    {
+      "find": "The useful signal is small-channel outperformance. If a channel\n            with a modest subscriber base is getting outsized views in the\n            current results, YouTube may be rewarding the topic, timing, or\n            packaging rather than only the channel&apos;s authority.",
+      "replace": "The useful signal is small-channel outperformance. If a channel\n            with a modest subscriber base is getting outsized views in the\n            current results, YouTube may be rewarding the topic, timing, or\n            packaging rather than only the channel&apos;s authority. Public\n            subscriber counts are rounded down to three significant figures,\n            and some channels hide them, so treat channel size as a rough\n            guide.",
+      "why": "Channel size entity with verified fact on subscriberCount",
+      "flags": []
+    },
+    {
+      "find": "Every check returns one of these verdicts. Each one tells you\n              what to do next: enter, narrow, wait, or walk away.",
+      "replace": "Every check returns one of these verdicts. Each one tells you\n              what to do next: enter, narrow, wait, or walk away. None of them\n              is a score.",
+      "why": "Reinforces verdict not score",
+      "flags": [
+        "score/percent wording added"
+      ]
+    },
+    {
+      "find": "Look at title structures, video length, framing, and audience promise. Aim for a sharper version of the winning pattern, not a copy.",
+      "replace": "Look at title structures, video length, framing, and audience promise. Aim for a sharper version of the winning pattern, not a copy. Note the content formats and video ideas already working in the niche.",
+      "why": "Content formats and video ideas entity",
+      "flags": []
+    },
+    {
+      "find": "How the YouTube niche check works",
+      "replace": "How the YouTube niche research tool works",
+      "why": "H2 with variant 'youtube niche research tool'",
+      "flags": []
+    },
+    {
+      "find": "The tool starts with your topic, pulls related query signals,\n            then analyzes the top 20 YouTube videos for that query. It\n            checks view counts, publish dates, channel sizes, big-channel\n            share, small-channel outliers, and freshness.",
+      "replace": "The tool starts with your topic, pulls related query signals,\n            then analyzes the top 20 YouTube videos for that query. It\n            checks view counts, publish dates, channel sizes, big-channel\n            share, small-channel outliers, and freshness. All numbers come\n            from the YouTube Data API, so they reflect live public data.",
+      "why": "Data source entity",
+      "flags": []
+    },
+    {
+      "find": "Frequently asked",
+      "replace": "YouTube niche checker FAQ",
+      "why": "FAQ heading with keyword",
+      "flags": []
+    },
+    {
+      "find": "a: \"A YouTube niche checker helps you evaluate whether a topic is worth entering before you create content. It looks at public YouTube results for a keyword and estimates demand, competition, freshness, and whether smaller channels can break through.\"",
+      "replace": "a: \"A YouTube niche checker helps you evaluate whether a topic is worth entering before you create content. It looks at public YouTube results for a keyword and estimates demand, competition, freshness, and whether smaller channels can break through. It gives a verdict and the raw evidence, not a 0-100 score.\"",
+      "why": "Verdict not score in FAQ",
+      "flags": [
+        "score/percent wording added",
+        "new numbers: 0, 100"
+      ]
+    },
+    {
+      "find": "q: \"Is this YouTube niche checker free?\"",
+      "replace": "q: \"Is this YouTube niche finder free?\"",
+      "why": "FAQ question with variant 'youtube niche finder'",
+      "flags": []
+    },
+    {
+      "find": "q: \"How is the verdict computed?\"",
+      "replace": "q: \"How does the niche analyzer decide the verdict?\"",
+      "why": "FAQ question with variant 'youtube niche analyzer'",
+      "flags": []
+    },
+    {
+      "find": "a: \"The verdict category is based on rule-based signals from the top 20 YouTube results: median views, small-channel outliers, big-channel share, freshness, and topic direction. It is designed to be consistent rather than subjective, and does not surface a numeric score.\"",
+      "replace": "a: \"The verdict category is based on rule-based signals from the top 20 YouTube results: median views, small-channel outliers, big-channel share, freshness, and topic direction. It is designed to be consistent rather than subjective, and does not surface a numeric score. The numbers come from the YouTube Data API.\"",
+      "why": "Data source entity in FAQ",
+      "flags": []
+    },
+    {
+      "find": "q: \"Is this the same as a YouTube keyword tool?\"",
+      "replace": "q: \"Can I find a YouTube niche for Shorts?\"",
+      "why": "Replace with Shorts niche FAQ question",
+      "flags": []
+    },
+    {
+      "find": "a: \"No. A YouTube keyword tool helps you find search terms. This niche checker helps you decide whether a topic is worth entering by looking at actual YouTube result dynamics. Use both together for stronger topic research.\"",
+      "replace": "a: \"Yes. Enter a topic the way a viewer would search for it, including Shorts topics. The niche checker reads the same public YouTube results, so you can check a Shorts niche before you commit to a format. A YouTube keyword tool helps you find search terms; this page helps you decide whether a topic is worth entering. Use both together for stronger topic research.\"",
+      "why": "Shorts niche entity, keeps keyword tool distinction",
+      "flags": []
+    },
+    {
+      "find": "q: \"Do you store the topics I search?\"",
+      "replace": "q: \"How do I check a YouTube niche before starting a channel?\"",
+      "why": "Replace with 'check a youtube niche' FAQ question",
+      "flags": []
+    },
+    {
+      "find": "a: \"Results are cached by normalized query for 24 hours. The tool does not keep a per-user search history.\"",
+      "replace": "a: \"Enter the topic you are considering and read the verdict and the raw evidence behind it. If the result is crowded, test a narrower sub-niche before you commit. Results are cached by normalized query for 24 hours, and the tool does not keep a per-user search history.\"",
+      "why": "Answers the question, covers sub-niche, keeps cache fact",
+      "flags": []
+    },
+    {
+      "find": "Ready to check a YouTube topic?",
+      "replace": "Ready to check a YouTube niche?",
+      "why": "Final CTA with keyword",
+      "flags": []
+    },
+    {
+      "find": "Type the topic and get a free verdict before you commit\n            production time.",
+      "replace": "Type the topic and get a free verdict from the YouTube niche checker before you commit production time.",
+      "why": "Keyword use in final CTA",
+      "flags": []
+    }
+  ],
+  "rejected": [
+    {
+      "find": "The four signals behind the verdict",
+      "replace": "What the niche analyzer measures",
+      "why": "H2 with variant 'youtube niche analyzer'",
+      "reason": "find occurs 2 times"
+    },
+    {
+      "find": "The signal that matters for new channels",
+      "replace": "Competition and channel size in a niche",
+      "why": "H2 covering competition and channel size entities",
+      "reason": "find occurs 2 times"
+    },
+    {
+      "find": "The six decision labels",
+      "replace": "The six verdicts a niche finder returns",
+      "why": "H2 with variant 'youtube niche finder'",
+      "reason": "find occurs 2 times"
+    },
+    {
+      "find": "A practical workflow for choosing topics",
+      "replace": "How to check a YouTube niche, step by step",
+      "why": "H2 with variant 'check a youtube niche'",
+      "reason": "find occurs 2 times"
+    },
+    {
+      "find": "Best use cases",
+      "replace": "Who uses the YouTube niche finder",
+      "why": "H2 with variant 'youtube niche finder'",
+      "reason": "find occurs 2 times"
+    }
+  ]
+}

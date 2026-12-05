@@ -1,0 +1,176 @@
+{
+  "slug": "youtube-chapter-generator",
+  "model": "deepseek-chat",
+  "keyword": "youtube chapter generator",
+  "usage": {
+    "prompt_tokens": 8702,
+    "completion_tokens": 1646,
+    "total_tokens": 10348,
+    "prompt_tokens_details": {
+      "cached_tokens": 1664
+    },
+    "prompt_cache_hit_tokens": 1664,
+    "prompt_cache_miss_tokens": 7038
+  },
+  "counts": {
+    "before": {
+      "words_approx": 1163,
+      "exact": 5,
+      "per1000": 4.3,
+      "variants": {
+        "youtube timestamp generator": 0,
+        "youtube chapters generator": 0,
+        "generate youtube timestamps": 0,
+        "youtube chapters with timestamps": 0,
+        "how to add chapters to a youtube video": 0
+      }
+    },
+    "after": {
+      "words_approx": 1330,
+      "exact": 8,
+      "per1000": 6,
+      "variants": {
+        "youtube timestamp generator": 2,
+        "youtube chapters generator": 0,
+        "generate youtube timestamps": 1,
+        "youtube chapters with timestamps": 1,
+        "how to add chapters to a youtube video": 1
+      }
+    }
+  },
+  "edits": [
+    {
+      "find": "const HERO_SUBTITLE =\n  \"Format YouTube timestamps into a clean chapter block and catch the rules that make chapters fail: missing 0:00, too few sections, short chapters, and out-of-order timestamps.\";",
+      "replace": "const HERO_SUBTITLE =\n  \"Use this YouTube chapter generator to format timestamps into a clean chapter block and catch the rules that make chapters fail: missing 0:00, too few sections, short chapters, and out-of-order timestamps.\";",
+      "why": "Second keyword use in first 120 words (subtitle).",
+      "flags": []
+    },
+    {
+      "find": "\"Validates the 0:00 start, 3-chapter minimum, and 10-second rule.\",",
+      "replace": "\"Validates the 0:00 start, 3-chapter minimum, and 10-second rule.\",\n  \"Works as a YouTube timestamp generator for long and short videos.\",",
+      "why": "Adds variant in above-fold bullets.",
+      "flags": []
+    },
+    {
+      "find": "            Generate YouTube chapters YouTube will actually read",
+      "replace": "            How to add chapters to a YouTube video",
+      "why": "H2 with variant 'how to add chapters to a youtube video'.",
+      "flags": []
+    },
+    {
+      "find": "            This free YouTube Chapter Generator formats your timestamp\n            list and checks the rules that matter before you paste it\n            into YouTube Studio.",
+      "replace": "            This free YouTube chapter generator formats your timestamp\n            list and checks the rules that matter before you paste it\n            into YouTube Studio. It also flags the most common reason\n            chapters fail: the first timestamp does not start at 00:00.",
+      "why": "Exact keyword in body plus 00:00 entity.",
+      "flags": [
+        "new numbers: 00"
+      ]
+    },
+    {
+      "find": "            What the tool checks",
+      "replace": "            What the chapter generator checks",
+      "why": "H2 with core phrase.",
+      "flags": []
+    },
+    {
+      "find": "            Why YouTube chapters fail",
+      "replace": "            Why YouTube chapters with timestamps fail",
+      "why": "H2 with variant 'youtube chapters with timestamps'.",
+      "flags": []
+    },
+    {
+      "find": "            The generator turns that invisible failure into a checklist,\n            so you can fix the issue before publishing.",
+      "replace": "            The generator turns that invisible failure into a checklist,\n            so you can fix the issue before publishing. A video needs at\n            least three timestamps in ascending order, and the minimum\n            length for a chapter is 10 seconds.",
+      "why": "Covers minimum-three and 10-second entities.",
+      "flags": [
+        "new numbers: 10"
+      ]
+    },
+    {
+      "find": "            Chapters are navigation, not decoration",
+      "replace": "            Descriptive chapter titles beat \"Part 1\"",
+      "why": "H2 covers descriptive chapter titles entity.",
+      "flags": [
+        "new numbers: 1"
+      ]
+    },
+    {
+      "find": "            Manual chapters vs YouTube auto chapters",
+      "replace": "            Manual chapters vs automatic chapters in YouTube Studio",
+      "why": "H2 covers YouTube Studio and automatic chapters entities.",
+      "flags": []
+    },
+    {
+      "find": "            If YouTube shows chapters even when your manual block is\n            invalid, you may be seeing auto-generated chapters instead of\n            your description timestamps.",
+      "replace": "            Chapters you add manually override automatic chapters. If\n            YouTube shows chapters even when your manual block is invalid,\n            you may be seeing auto-generated chapters instead of your\n            description timestamps. Automatic chapters are controlled in\n            YouTube Studio under Content, video, Show more, Allow\n            automatic chapters, and can be turned off for all uploads in\n            Settings, Upload defaults, Advanced settings.",
+      "why": "Covers manual override and Studio toggle entities.",
+      "flags": []
+    },
+    {
+      "find": "            How it works",
+      "replace": "            How to generate YouTube timestamps",
+      "why": "H2 with variant 'generate youtube timestamps'.",
+      "flags": []
+    },
+    {
+      "find": "            Practical chapter rules",
+      "replace": "            YouTube chapter generator rules",
+      "why": "H2 with exact keyword.",
+      "flags": []
+    },
+    {
+      "find": "            Frequently asked",
+      "replace": "            YouTube chapter generator FAQ",
+      "why": "FAQ heading with keyword.",
+      "flags": []
+    },
+    {
+      "find": "    q: \"Is this YouTube Chapter Generator free?\",",
+      "replace": "    q: \"Is this YouTube chapter generator free?\",",
+      "why": "FAQ question with keyword.",
+      "flags": []
+    },
+    {
+      "find": "    q: \"What are YouTube's chapter requirements?\",",
+      "replace": "    q: \"What format does a YouTube timestamp generator need?\",",
+      "why": "FAQ question with variant.",
+      "flags": []
+    },
+    {
+      "find": "    a: \"Use a first timestamp of 0:00, add at least 3 chapters, keep every chapter at least 10 seconds long, and make sure timestamps are in ascending order.\",",
+      "replace": "    a: \"The first timestamp in the description must start with 00:00. A video needs at least three timestamps listed in ascending order to get chapters, and the minimum length for a video chapter is 10 seconds. Paste one labeled timestamp per line into the description.\",",
+      "why": "Covers format, 00:00, three-timestamp, 10-second entities.",
+      "flags": []
+    },
+    {
+      "find": "    q: \"Do YouTube chapters help SEO?\",",
+      "replace": "    q: \"Do YouTube chapters help with Google key moments?\",",
+      "why": "FAQ question covers Key moments entity.",
+      "flags": []
+    },
+    {
+      "find": "    a: \"They can help indirectly by improving navigation, satisfaction, and retention on videos where viewers want to jump between sections. They also give YouTube and viewers a clearer view of the video's structure.\",",
+      "replace": "    a: \"Google Search may automatically enable key moments for YouTube videos from description timestamps, and it prefers timestamps you list yourself, one per line, labeled, and in chronological order. Chapters also give viewers a clearer view of the video's structure.\",",
+      "why": "Covers Key moments in Google Search entity.",
+      "flags": []
+    },
+    {
+      "find": "    q: \"Do YouTube Shorts support chapters?\",",
+      "replace": "    q: \"Can I turn off automatic chapters?\",",
+      "why": "FAQ question covers automatic chapters entity.",
+      "flags": []
+    },
+    {
+      "find": "    a: \"No. Chapters are for long-form YouTube videos, not Shorts.\",",
+      "replace": "    a: \"Yes. Automatic chapters are controlled in YouTube Studio under Content, video, Show more, Allow automatic chapters. You can turn them off for all uploads in Settings, Upload defaults, Advanced settings. Manual chapters override automatic chapters.\",",
+      "why": "Covers automatic chapters and manual override entities.",
+      "flags": []
+    },
+    {
+      "find": "    a: \"If your manual chapter block is invalid, YouTube may still show auto-generated chapters. Check the manual timestamp rules first, then review the auto-chapter setting in YouTube Studio if needed.\",",
+      "replace": "    a: \"If your manual chapter block is invalid, YouTube may still show auto-generated chapters. Check the manual timestamp rules first, then review the Allow automatic chapters setting in YouTube Studio if needed. Chapters you add manually override automatic chapters.\",",
+      "why": "Covers automatic chapters entity.",
+      "flags": []
+    }
+  ],
+  "rejected": []
+}

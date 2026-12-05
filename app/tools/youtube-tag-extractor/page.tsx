@@ -38,7 +38,7 @@ export const metadata = {
 };
 
 const HERO_SUBTITLE =
-  "Paste any YouTube video URL to reveal the hidden tags behind it. Use competitor tags to understand the topic map, spot missing keyword angles, and build a cleaner tag list for your next upload.";
+  "Paste any YouTube video URL into this free YouTube tag extractor to see the tags behind it. Use competitor tags to understand the topic map, spot missing keyword angles, and build a cleaner tag list for your next upload.";
 
 const ABOVE_FOLD_BULLETS = [
   "See tags YouTube hides from the public watch page.",
@@ -132,43 +132,43 @@ const RELATED_TOOLS = [
 
 const FAQS = [
   {
-    q: "Is this YouTube Tag Extractor free?",
-    a: "Yes. The YouTube Tag Extractor is free to use. There is no signup, no paid account, and no browser extension required.",
+    q: "Is this YouTube tag extractor free?",
+    a: "Yes. This free YouTube tag extractor has no signup, no paid account, and no browser extension required.",
   },
   {
-    q: "How do I see tags on a YouTube video?",
-    a: "Paste the video URL into the extractor. The tool checks the public video metadata and shows any tags that are available. You can use regular YouTube URLs, shortened youtu.be links, and Shorts URLs.",
+    q: "How do I see tags on a YouTube video with this extractor?",
+    a: "Paste the video URL into the extractor. The tool checks the public video metadata and shows any tags that are available. You can use regular YouTube URLs, shortened youtu.be links, Shorts URLs, embed links, or a bare video ID.",
   },
   {
-    q: "Can I extract tags from YouTube Shorts?",
-    a: "Yes. Shorts URLs work the same way. Some Shorts may have fewer tags than long-form videos because many creators rely more on topic, audio, captions, and viewer behavior for Shorts discovery.",
+    q: "Does the YouTube tag extractor work on Shorts?",
+    a: "Yes. Shorts URLs work the same way. Shorts carry tags too, though some may have fewer tags than long-form videos because many creators rely more on topic, audio, captions, and viewer behavior for Shorts discovery.",
   },
   {
-    q: "Do YouTube tags still help with SEO?",
-    a: "Tags have a limited role in YouTube SEO. They are useful for clarifying the topic, alternate spellings, acronyms, and misspellings, but they are much less important than the title, thumbnail, description, and viewer engagement signals.",
+    q: "Do YouTube tags still matter for SEO?",
+    a: "Tags play a minimal role in discovery, but they can help when content is commonly misspelled. They are useful for clarifying the topic, alternate spellings, and acronyms, but they are much less important than the title, thumbnail, description, and viewer engagement signals.",
   },
   {
-    q: "Should I copy competitor tags exactly?",
-    a: "No. Use competitor tags as research, not as a list to paste blindly. Keep only tags that accurately describe your own video. Copying unrelated tags can look like keyword stuffing or misleading metadata.",
+    q: "Should I copy a competitor&apos;s YouTube tags?",
+    a: "No. Use competitor tags as research, not as a list to paste blindly. Keep only tags that accurately describe your own video, and skip their branded tags. Copying unrelated tags can look like keyword stuffing or misleading metadata.",
   },
   {
-    q: "Why does a video show no tags?",
-    a: 'The uploader may not have added tags, YouTube may not expose the metadata for that video, the video may be region-limited, or the page may return limited data. A "no tags" result does not always mean the tool failed.',
+    q: "Why does a YouTube video show no tags?",
+    a: 'Tags are optional, so the uploader may not have added any. YouTube may not expose the metadata for that video, the video may be region-limited, or the page may return limited data. A "no tags" result does not always mean the tool failed.',
   },
   {
     q: "What is the YouTube tag character limit?",
     a: "YouTube allows up to 500 characters total in the tag field, including commas and spaces. Most videos do better with a focused set of accurate tags than with a stuffed list of weak variations.",
   },
   {
-    q: "What is the difference between Tag Extractor and Tag Generator?",
-    a: "Tag Extractor pulls tags from an existing YouTube video. Tag Generator creates new tag ideas from your topic. Use Extractor for competitor research, then use Generator to build a cleaner list for your own upload.",
+    q: "What is the difference between the YouTube tag extractor and the tag generator?",
+    a: "The YouTube tag extractor pulls tags from an existing YouTube video. The Tag Generator creates new tag ideas from your topic. Use the extractor for competitor research, then use the generator to build a cleaner list for your own upload.",
   },
   {
     q: "Do you store the videos I check?",
     a: "Results may be cached temporarily by video ID to keep the tool fast and reduce repeated requests. Searches are not used to build user profiles.",
   },
   {
-    q: "Is extracting YouTube tags allowed?",
+    q: "Is it allowed to see other YouTubers&apos; tags?",
     a: "The tool reads public metadata from public videos. Use the results responsibly: study how creators describe their videos, but do not add unrelated or misleading tags to your own uploads.",
   },
 ];
@@ -217,19 +217,10 @@ export default function YouTubeTagExtractorPage() {
             See the tags YouTube does not show in the interface
           </h2>
           <p className="mt-5 text-base text-gray-700 leading-relaxed">
-            YouTube tags are no longer visible on the public video page,
-            which makes competitor research harder than it used to be. But
-            tags can still appear in a video&apos;s public metadata, and
-            they still reveal how the uploader tried to describe the topic
-            to YouTube.
+            YouTube tags are not shown on the watch page, which makes competitor research harder than it used to be. But tags can still appear in a video&apos;s public metadata, and they still reveal how the uploader tried to describe the topic to YouTube.
           </p>
           <p className="mt-4 text-base text-gray-700 leading-relaxed">
-            The YouTube Tag Extractor reads that metadata and gives you
-            the tag list in a clean, copy-friendly view. Use it to
-            inspect a competitor&apos;s video, compare tag choices across
-            several videos, or check whether your own upload uses the
-            right mix of primary terms, alternate wording, and common
-            misspellings.
+            The YouTube Tag Extractor reads that metadata and gives you the tag list in a clean, copy-friendly view. Use it to inspect a competitor&apos;s video, compare tag choices across several videos, or check whether your own upload uses the right mix of primary terms, alternate wording, and common misspellings.
           </p>
           <p className="mt-4 text-base text-gray-700 leading-relaxed">
             Tags are not the main ranking lever in modern YouTube SEO.
@@ -460,7 +451,7 @@ export default function YouTubeTagExtractorPage() {
       <section className="border-t border-gray-100 bg-gray-50/40 py-16 sm:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl font-semibold tracking-tight text-gray-900 sm:text-3xl text-center">
-            Frequently asked
+            YouTube tag extractor FAQ
           </h2>
           <dl className="mt-10 divide-y divide-gray-200 rounded-2xl border border-gray-200 bg-white">
             {FAQS.map((item) => (
@@ -500,7 +491,7 @@ export default function YouTubeTagExtractorPage() {
         <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-2xl text-center">
             <h2 className="text-2xl font-semibold tracking-tight text-gray-900 sm:text-3xl">
-              Turn extracted tags into better metadata
+              Turn extracted tags into better metadata with these tools
             </h2>
             <p className="mt-3 text-base text-gray-600 leading-relaxed">
               After you inspect competitor tags, use these tools to build
@@ -545,10 +536,10 @@ export default function YouTubeTagExtractorPage() {
       <section className="border-t border-gray-100 bg-gray-50/40 py-20 sm:py-24">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl font-semibold tracking-tight text-gray-900 sm:text-4xl">
-            Ready to check a YouTube video&apos;s tags?
+            Ready to check YouTube video tags?
           </h2>
           <p className="mt-4 text-base text-gray-600 sm:text-lg leading-relaxed">
-            Paste a video URL and get the hidden tag list in seconds.
+            Paste a video URL and get the tag list in seconds.
           </p>
           <div className="mt-10">
             <a

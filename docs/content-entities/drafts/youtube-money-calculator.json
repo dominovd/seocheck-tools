@@ -1,0 +1,202 @@
+{
+  "slug": "youtube-money-calculator",
+  "model": "deepseek-chat",
+  "keyword": "youtube money calculator",
+  "usage": {
+    "prompt_tokens": 9762,
+    "completion_tokens": 1859,
+    "total_tokens": 11621,
+    "prompt_tokens_details": {
+      "cached_tokens": 1664
+    },
+    "prompt_cache_hit_tokens": 1664,
+    "prompt_cache_miss_tokens": 8098
+  },
+  "counts": {
+    "before": {
+      "words_approx": 1259,
+      "exact": 5,
+      "per1000": 4,
+      "variants": {
+        "youtube earnings calculator": 0,
+        "youtube revenue calculator": 1,
+        "how much does youtube pay per 1,000 views": 1,
+        "youtube shorts money calculator": 0,
+        "youtube rpm calculator": 0,
+        "how much do youtubers make": 0
+      }
+    },
+    "after": {
+      "words_approx": 1474,
+      "exact": 14,
+      "per1000": 9.5,
+      "variants": {
+        "youtube earnings calculator": 1,
+        "youtube revenue calculator": 2,
+        "how much does youtube pay per 1,000 views": 1,
+        "youtube shorts money calculator": 1,
+        "youtube rpm calculator": 0,
+        "how much do youtubers make": 0
+      }
+    }
+  },
+  "edits": [
+    {
+      "find": "const HERO_SUBTITLE =\n  \"Estimate YouTube ad revenue from views, niche, audience region, CPM/RPM assumptions, monetized playback ratio, and YouTube's revenue share.\";",
+      "replace": "const HERO_SUBTITLE =\n  \"Use this YouTube money calculator to estimate ad revenue from views, niche, audience region, CPM/RPM assumptions, monetized playback ratio, and YouTube's revenue share.\";",
+      "why": "Second keyword use in the first 120 words (subtitle).",
+      "flags": []
+    },
+    {
+      "find": "\"Realistic low, typical, and high earning range, not one fake-precise number.\",",
+      "replace": "\"Realistic low, typical, and high earning range from the YouTube money calculator, not one fake-precise number.\",",
+      "why": "Keyword in above-fold bullet.",
+      "flags": []
+    },
+    {
+      "find": "            Estimate YouTube earnings without pretending the number is\n            exact\n          </h2>",
+      "replace": "            What the YouTube money calculator does not pretend\n          </h2>",
+      "why": "H2 with keyword.",
+      "flags": []
+    },
+    {
+      "find": "            What the calculator estimates\n          </h2>",
+      "replace": "            What the YouTube money calculator estimates\n          </h2>",
+      "why": "H2 with keyword.",
+      "flags": []
+    },
+    {
+      "find": "            CPM vs RPM: the difference that matters\n          </h2>",
+      "replace": "            RPM vs CPM: the difference that matters\n          </h2>",
+      "why": "Entity RPM vs CPM difference as heading.",
+      "flags": []
+    },
+    {
+      "find": "                RPM is revenue per 1,000 video views after revenue share\n                and after accounting for views that did not show ads.",
+      "replace": "                RPM is how much money you have earned per 1,000 video views, calculated after YouTube's revenue share. It includes ads, channel memberships, YouTube Premium, Super Chat and Super Stickers, and it is lower than CPM because it counts unmonetized views.",
+      "why": "Verified RPM definition plus monetized vs unmonetized entity.",
+      "flags": []
+    },
+    {
+      "find": "                CPM is what advertisers pay per 1,000 ad impressions. It\n                explains why some topics monetize better than others.",
+      "replace": "                CPM is the cost per 1,000 ad impressions before revenue share. Playback-based CPM is the cost per 1,000 playbacks where an ad is shown. CPM varies with time of year, viewer geography and ad formats.",
+      "why": "Verified CPM and playback-based CPM entities.",
+      "flags": []
+    },
+    {
+      "find": "            How it works\n          </h2>",
+      "replace": "            How to use the YouTube money calculator\n          </h2>",
+      "why": "How-to H2 with keyword.",
+      "flags": []
+    },
+    {
+      "find": "            What affects YouTube RPM?\n          </h2>",
+      "replace": "            What affects YouTube RPM and earnings?\n          </h2>",
+      "why": "Heading with RPM variant.",
+      "flags": []
+    },
+    {
+      "find": "            Why sponsorships are not included\n          </h3>",
+      "replace": "            Why other revenue is not in the estimate\n          </h3>",
+      "why": "Covers other revenue entity.",
+      "flags": []
+    },
+    {
+      "find": "            Sponsorship revenue depends on the creator&apos;s brand,\n            audience trust, conversion power, negotiation, deliverables,\n            exclusivity, and deal structure. A calculator can estimate\n            ad revenue from views; it cannot reliably estimate private\n            sponsorship deals.",
+      "replace": "            Sponsorship revenue depends on the creator&apos;s brand,\n            audience trust, conversion power, negotiation, deliverables,\n            exclusivity, and deal structure. A YouTube money calculator can\n            estimate ad revenue from views; it cannot reliably estimate\n            private sponsorship deals.",
+      "why": "Keyword in body block.",
+      "flags": []
+    },
+    {
+      "find": "            Frequently asked\n          </h2>",
+      "replace": "            YouTube money calculator FAQ\n          </h2>",
+      "why": "FAQ heading with keyword.",
+      "flags": []
+    },
+    {
+      "find": "    q: \"Is this a YouTube earnings checker?\",",
+      "replace": "    q: \"Is this a YouTube earnings calculator?\",",
+      "why": "FAQ question with variant.",
+      "flags": []
+    },
+    {
+      "find": "    q: \"How accurate is the estimate?\",",
+      "replace": "    q: \"How accurate is a YouTube money calculator?\",",
+      "why": "FAQ question with keyword.",
+      "flags": []
+    },
+    {
+      "find": "    q: \"What is the difference between CPM and RPM?\",",
+      "replace": "    q: \"What is the difference between RPM and CPM on YouTube?\",",
+      "why": "FAQ question with RPM vs CPM entity.",
+      "flags": []
+    },
+    {
+      "find": "    q: \"Does this include Shorts revenue?\",\n    a: \"The default estimate is best for long-form ad revenue. Shorts use a different monetization model, so treat Shorts estimates separately unless the tool adds a dedicated Shorts mode.\",",
+      "replace": "    q: \"Does this YouTube Shorts money calculator cover Shorts revenue?\",\n    a: \"The default estimate is best for long-form ad revenue. Shorts earn differently: Shorts Feed ad revenue is pooled monthly, split between the Creator Pool and music licensing, and creators keep 45% of allocated revenue regardless of music use. Treat Shorts estimates separately unless the tool adds a dedicated Shorts mode.\",",
+      "why": "Shorts variant in FAQ plus verified Shorts revenue facts.",
+      "flags": [
+        "new numbers: 45"
+      ]
+    },
+    {
+      "find": "    q: \"Why does finance earn more than gaming?\",",
+      "replace": "    q: \"Why does my YouTube RPM change during the year?\",",
+      "why": "FAQ question on seasonality entity.",
+      "flags": []
+    },
+    {
+      "find": "    a: \"Finance advertisers often have higher customer value and pay more to reach viewers. Gaming has large audience demand, but ad rates are usually lower.\",",
+      "replace": "    a: \"CPM varies with time of year, viewer geography and ad formats, and RPM may go down when unmonetized views increase. Finance and legal topics still tend to attract advertisers with higher customer value than gaming, where ad rates are usually lower.\",",
+      "why": "Verified seasonality fact plus niche entity.",
+      "flags": []
+    },
+    {
+      "find": "    q: \"How do I check my real YouTube RPM?\",",
+      "replace": "    q: \"How do I check my real YouTube RPM against this calculator?\",",
+      "why": "FAQ question with RPM and keyword variant.",
+      "flags": []
+    },
+    {
+      "find": "    a: \"Open YouTube Studio, go to Analytics, then Revenue. Your RPM and estimated revenue are shown there if your channel is monetized and has enough data.\",",
+      "replace": "    a: \"Open YouTube Studio, go to Analytics, then the Revenue tab. Your RPM and estimated revenue are shown there if your channel is monetized and has enough data. Earnings are paid between the 21st and 26th of the month once the local payment threshold is reached.\",",
+      "why": "YouTube Studio Revenue tab and payout entities, verified.",
+      "flags": [
+        "new numbers: 21, 26"
+      ]
+    },
+    {
+      "find": "    q: \"Why is my real revenue lower than the estimate?\",",
+      "replace": "    q: \"Why is my real revenue lower than the YouTube revenue calculator estimate?\",",
+      "why": "FAQ question with variant.",
+      "flags": []
+    },
+    {
+      "find": "    q: \"Why is my real revenue higher than the estimate?\",",
+      "replace": "    q: \"What do I need to start earning money on YouTube?\",",
+      "why": "FAQ question on YPP eligibility entity.",
+      "flags": []
+    },
+    {
+      "find": "    a: \"Your channel may have a high-value audience, strong US/UK/Canada traffic, long videos with mid-rolls, strong advertiser demand, or high seasonal CPMs.\",",
+      "replace": "    a: \"You need to join the YouTube Partner Program: 1,000 subscribers with 4,000 qualified watch hours in the last 12 months, or 1,000 subscribers with 10 million qualified Shorts views in the last 90 days, plus 2-Step Verification, advanced features, no active Community Guidelines strikes, a linked AdSense for YouTube account and an available country. YouTube pays 55% of net revenue from ads on the watch page and 70% of net revenue from memberships, Super Chat, Super Stickers and Super Thanks. YPP updates apply starting February 1, 2027, so accept the updated terms by January 31, 2027.\",",
+      "why": "YPP eligibility, revenue share and 2027 date in one FAQ answer.",
+      "flags": [
+        "new numbers: 1,000, 4,000, 12, 10, 90, 2, 55, 70, 1, 2027, 31"
+      ]
+    },
+    {
+      "find": "            Ready to estimate YouTube earnings?\n          </h2>",
+      "replace": "            Ready to use the YouTube money calculator?\n          </h2>",
+      "why": "Final CTA heading with keyword.",
+      "flags": []
+    },
+    {
+      "find": "              Calculate earnings\n",
+      "replace": "              Calculate YouTube earnings\n",
+      "why": "CTA text with variant.",
+      "flags": []
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,242 @@
+{
+ "youtube-tag-generator": {
+  "2": [
+   [
+    "play a minimal role in discovery; title, thumbnail and description matter more. Still, a clean set of SEO-friendly YouTube tags helps with misspellings and alternate wording. This YouTube tag",
+    "support your title and description. This YouTube tag"
+   ]
+  ],
+  "3": [
+   [
+    " Copy all as a comma-separated list.",
+    ""
+   ]
+  ],
+  "9": [
+   [
+    "Is this free YouTube tag generator free to use?",
+    "Is this YouTube tag generator free?"
+   ]
+  ]
+ },
+ "youtube-title-generator": {
+  "1": [
+   [
+    " Each title shows its character count so you can pick a length that fits.",
+    ""
+   ]
+  ],
+  "11": [
+   [
+    "titles and/or thumbnails",
+    "titles or thumbnails"
+   ]
+  ],
+  "13": [
+   [
+    "Ready to generate YouTube titles with the free YouTube title generator?",
+    "Ready to try the free YouTube title generator?"
+   ]
+  ]
+ },
+ "youtube-hashtag-generator": {
+  "5": {
+   "full": "If a video or playlist has more than 60 hashtags, YouTube\n            ignores each hashtag on that content."
+  },
+  "15": [
+   [
+    "Videos uploaded after Oct 15, 2024 with a square or vertical aspect ratio up to three minutes long are categorized as Shorts. ",
+    ""
+   ]
+  ],
+  "19": [
+   [
+    "This YouTube hashtag and tag generator",
+    "This YouTube hashtag generator"
+   ]
+  ]
+ },
+ "youtube-tag-extractor": {
+  "2": [
+   [
+    "reads that metadata from the official YouTube Data API and",
+    "reads that metadata and"
+   ]
+  ],
+  "7": [
+   [
+    "Is this free YouTube tag extractor free to use?",
+    "Is this YouTube tag extractor free?"
+   ]
+  ],
+  "10": [
+   [
+    "embed links, or an 11-character video ID.",
+    "embed links, or a bare video ID."
+   ]
+  ],
+  "19": "x",
+  "23": [
+   [
+    " via the official YouTube Data API.",
+    "."
+   ]
+  ]
+ },
+ "youtube-keyword-tool": {},
+ "youtube-description-generator": {
+  "4": [
+   [
+    "characters < and >.",
+    "characters &lt; and &gt;."
+   ]
+  ]
+ },
+ "youtube-chapter-generator": {
+  "1": [
+   [
+    "Works as a YouTube timestamp generator for long and short videos.",
+    "Also works as a YouTube timestamp generator."
+   ]
+  ]
+ },
+ "youtube-embed-code-generator": {
+  "1": "x",
+  "4": [
+   [
+    "this youtube embedder",
+    "this YouTube embedder"
+   ]
+  ],
+  "9": [
+   [
+    "loading=\"lazy\"",
+    "loading='lazy'"
+   ]
+  ],
+  "20": [
+   [
+    "Since 25 September 2018",
+    "Since September 25, 2018,"
+   ],
+   [
+    "since 15 August 2023",
+    "since August 15, 2023"
+   ]
+  ]
+ },
+ "youtube-video-idea-generator": {
+  "15": "x",
+  "14": [
+   [
+    " Ask Studio is not available to creators under 18, Official Artist Channels or Made for Kids channels.",
+    ""
+   ]
+  ]
+ },
+ "youtube-thumbnail-downloader": {
+  "4": "x",
+  "12": [
+   [
+    "The downloader shows whatever sizes YouTube generated for the video. maxresdefault.jpg is usually 1280 x 720 and is available only when YouTube created that version. The Data API also documents fhd (1920 x 1080), qhd (2560 x 1440) and uhd (3840 x 2160) keys for some non-Shorts videos, and only one of the three is generated based on the source image resolution.",
+    "No. This downloader offers the five public sizes, up to maxresdefault.jpg (usually 1280 x 720) when YouTube created that version. Larger 1080p and 4K versions are not among them."
+   ]
+  ],
+  "13": [
+   [
+    "Is it legal to download and reuse a YouTube thumbnail?",
+    "Can I reuse someone else's YouTube thumbnail?"
+   ]
+  ],
+  "16": [
+   [
+    "Can I download thumbnails from private or unlisted videos?",
+    "Can I download thumbnails from private videos?"
+   ]
+  ]
+ },
+ "youtube-thumbnail-preview": {
+  "11": [
+   [
+    ", then compare variants side by side before upload",
+    ""
+   ]
+  ]
+ },
+ "youtube-money-calculator": {
+  "2": "x",
+  "15": [
+   [
+    "Does this YouTube Shorts money calculator cover Shorts revenue?",
+    "Does this calculator cover YouTube Shorts revenue?"
+   ]
+  ],
+  "22": [
+   [
+    ", plus 2-Step Verification, advanced features, no active Community Guidelines strikes, a linked AdSense for YouTube account and an available country.",
+    "."
+   ]
+  ]
+ },
+ "youtube-channel-id-finder": {},
+ "youtube-channel-name-generator": {
+  "24": "x"
+ },
+ "youtube-title-score-checker": {
+  "5": {
+   "full": "The checker evaluates signals that affect how a title reads on\n            YouTube. It counts characters and flags titles over the\n            100-character limit:"
+  },
+  "19": [
+   [
+    " You can also edit the title in YouTube Studio after publishing.",
+    ""
+   ]
+  ]
+ },
+ "youtube-niche-check": {
+  "16": "x",
+  "17": "x"
+ },
+ "youtube-outlier-finder": {},
+ "youtube-competitor-analyzer": {
+  "2": "x",
+  "6": [
+   [
+    ", and compare upload frequency.",
+    "."
+   ]
+  ],
+  "24": [
+   [
+    ", and check latest uploads to track YouTube competitors over time.",
+    ", and check their latest uploads again before each new topic."
+   ]
+  ]
+ },
+ "youtube-channel-audit": {},
+ "youtube-video-audit": {
+  "7": [
+   [
+    ", then audit a YouTube video again once it is fixed.",
+    "."
+   ]
+  ],
+  "13": "x",
+  "14": "x",
+  "20": "x",
+  "25": "x",
+  "12": "x",
+  "5": [
+   [
+    "only 3 hashtags show by the title",
+    "up to 3 hashtags show by the title"
+   ]
+  ],
+  "17": [
+   [
+    " It gives checks and fixes, not a score.",
+    ""
+   ]
+  ]
+ }
+}

@@ -1,0 +1,211 @@
+{
+  "slug": "youtube-title-score-checker",
+  "model": "deepseek-chat",
+  "keyword": "youtube title analyzer",
+  "usage": {
+    "prompt_tokens": 8822,
+    "completion_tokens": 1865,
+    "total_tokens": 10687,
+    "prompt_tokens_details": {
+      "cached_tokens": 1664
+    },
+    "prompt_cache_hit_tokens": 1664,
+    "prompt_cache_miss_tokens": 7158
+  },
+  "counts": {
+    "before": {
+      "words_approx": 1162,
+      "exact": 6,
+      "per1000": 5.2,
+      "variants": {
+        "youtube title checker": 0,
+        "youtube title length checker": 0,
+        "youtube seo title checker": 0,
+        "check youtube title": 0,
+        "youtube video title analyzer": 0
+      }
+    },
+    "after": {
+      "words_approx": 1371,
+      "exact": 11,
+      "per1000": 8,
+      "variants": {
+        "youtube title checker": 1,
+        "youtube title length checker": 1,
+        "youtube seo title checker": 1,
+        "check youtube title": 0,
+        "youtube video title analyzer": 0
+      }
+    }
+  },
+  "edits": [
+    {
+      "find": "\"Paste a YouTube title to get editorial signals on length, clarity, angle, keyword placement, truncation risk, and clickbait cues. Compare up to 5 title variants before you publish.\"",
+      "replace": "\"Paste a YouTube title into this free YouTube title analyzer to get editorial signals on length, clarity, angle, keyword placement, truncation risk, and clickbait cues. Compare up to 5 title variants before you publish.\"",
+      "why": "Second exact use in first 120 words (H1 plus subtitle).",
+      "flags": []
+    },
+    {
+      "find": "\"Editorial signals for any YouTube title.\",",
+      "replace": "\"Editorial signals for any YouTube title, from a title analyzer that never gives a score.\",",
+      "why": "Core phrase use in above-fold bullet.",
+      "flags": [
+        "score/percent wording added"
+      ]
+    },
+    {
+      "find": "\"Catches truncation, clickbait risk, vague angle, and weak keyword placement.\",",
+      "replace": "\"Catches truncation, clickbait risk, vague angle, and weak keyword placement, the same checks a YouTube title checker should run.\",",
+      "why": "Variant 'youtube title checker' in above-fold bullet.",
+      "flags": []
+    },
+    {
+      "find": "The YouTube Title Analyzer helps you catch title problems\n            before the video goes live. Paste one title or compare several\n            variants side-by-side and review the flagged signals.",
+      "replace": "The YouTube Title Analyzer helps you catch title problems\n            before the video goes live. Paste one title or compare several\n            variants side-by-side and review the flagged signals. A YouTube\n            title length checker is only half the job: the wording has to earn\n            the click too.",
+      "why": "Exact use plus variant 'youtube title length checker' in body block.",
+      "flags": []
+    },
+    {
+      "find": "What the analyzer checks",
+      "replace": "What the YouTube title analyzer checks",
+      "why": "H2 with exact keyword.",
+      "flags": []
+    },
+    {
+      "find": "The checker evaluates signals that affect how a title reads on\n            YouTube:",
+      "replace": "The checker evaluates signals that affect how a title reads on\n            YouTube. It counts characters and words, flags titles over the\n            100-character limit, and warns about the < and > characters Studio\n            rejects:",
+      "why": "Covers character/word count and invalid characters entities.",
+      "flags": [
+        "new numbers: 100"
+      ]
+    },
+    {
+      "find": "YouTube titles can be long, but viewers do not always see the\n            full title. Search, home, suggested videos, mobile, and\n            sidebar layouts can truncate titles differently.",
+      "replace": "YouTube titles have a character limit of 100 characters. Even\n            below that limit, viewers do not always see the full title:\n            search, home, suggested videos, mobile, and sidebar layouts can\n            truncate titles differently. That truncation is the main reason\n            to run a length check.",
+      "why": "Verified 100-character fact plus truncation entity.",
+      "flags": [
+        "new numbers: 100"
+      ]
+    },
+    {
+      "find": "Do not hide the important part at the end. If the title only\n            makes sense after the final phrase, many viewers will never\n            see it.",
+      "replace": "Do not hide the important part at the end. Front-loading the\n            keyword and the promise helps search relevance, and if the title\n            only makes sense after the final phrase, many viewers will never\n            see it.",
+      "why": "Covers keyword placement / front-loading entity.",
+      "flags": []
+    },
+    {
+      "find": "The tool rewards titles that follow strong YouTube packaging\n            habits. But a title can read cleanly through the analyzer and still be\n            wrong for the video. It can also flag several signals and still work because the\n            idea is specific, honest, or intentionally unusual.",
+      "replace": "The tool rewards titles that follow strong YouTube packaging\n            habits. But a title can read cleanly through the analyzer and still be\n            wrong for the video. It can also flag several signals and still work because the\n            idea is specific, honest, or intentionally unusual. No analyzer can\n            predict views: it only catches issues that are cheap to fix now.",
+      "why": "Covers limits-of-any-analyzer entity, honest framing.",
+      "flags": []
+    },
+    {
+      "find": "\"titles that rely on clickbait words\",",
+      "replace": "\"titles that rely on clickbait words or risk the spam policy on malicious clickbait\",",
+      "why": "Covers clickbait / policy risk entity.",
+      "flags": []
+    },
+    {
+      "find": "If two titles flag similar signals, choose the one that better\n            matches the thumbnail and makes the payoff easier to\n            understand.",
+      "replace": "If two titles flag similar signals, choose the one that better\n            matches the thumbnail and makes the payoff easier to\n            understand. Title and thumbnail are judged as one package, so\n            preview them together before you commit.",
+      "why": "Covers title plus thumbnail entity.",
+      "flags": []
+    },
+    {
+      "find": "TITLE SCORE CHECKER",
+      "replace": "TITLE ANALYZER",
+      "why": "Remove legacy 'title score checker' selling phrase from card label.",
+      "flags": []
+    },
+    {
+      "find": "Use Title Analyzer when you already have title\n                candidates and want to choose or improve one.",
+      "replace": "Use the YouTube title analyzer when you already have title\n                candidates and want to choose or improve one.",
+      "why": "Exact keyword in comparison card.",
+      "flags": []
+    },
+    {
+      "find": "Frequently asked",
+      "replace": "YouTube title analyzer FAQ",
+      "why": "FAQ heading with exact keyword.",
+      "flags": []
+    },
+    {
+      "find": "\"Is this YouTube Title Analyzer free?\",",
+      "replace": "\"Is this YouTube title analyzer free?\",",
+      "why": "FAQ question with exact keyword, sentence case.",
+      "flags": []
+    },
+    {
+      "find": "\"What is the best YouTube title length?\",\n    a: \"A practical range is 40-70 characters. Shorter titles can lack context, while longer titles are more likely to be truncated in search, browse, mobile, or sidebar layouts.\",",
+      "replace": "\"How long can a YouTube title be?\",\n    a: \"YouTube titles have a character limit of 100 characters and cannot include the < and > characters. Below that limit, shorter titles can lack context, while longer titles are more likely to be truncated in search, browse, mobile, or sidebar layouts.\",",
+      "why": "FAQ question matches search wording; states only verified facts.",
+      "flags": [
+        "new numbers: 100"
+      ]
+    },
+    {
+      "find": "\"Does YouTube title affect SEO?\",",
+      "replace": "\"Does a YouTube SEO title checker improve rankings?\",",
+      "why": "FAQ question with variant 'youtube seo title checker'.",
+      "flags": []
+    },
+    {
+      "find": "\"Yes. The title helps YouTube and viewers understand the topic. It can influence search relevance, click-through behavior, and how the video is framed, but it works together with the thumbnail, description, retention, and audience satisfaction.\",",
+      "replace": "\"It helps you write a clearer title. The title helps YouTube and viewers understand the topic, and it can influence search relevance and click-through behavior, but it works together with the thumbnail, description, retention, and audience satisfaction. No checker guarantees rankings.\",",
+      "why": "Honest answer, no ranking promise.",
+      "flags": []
+    },
+    {
+      "find": "\"What should I do after scoring a title?\",\n    a: \"Rewrite weak variants, choose the strongest title, then preview it with the thumbnail. The title and thumbnail should work together as one viewer promise.\",",
+      "replace": "\"What should I do after checking a title?\",\n    a: \"Rewrite weak variants, choose the strongest title, then preview it with the thumbnail. The title and thumbnail should work together as one viewer promise. To check a YouTube title against real viewers, Test & compare in YouTube Studio tests up to 3 titles and thumbnails and shows the option with the highest watch time to all viewers; it is desktop Studio only and requires advanced features.\",",
+      "why": "Covers Test & compare entity and 'check youtube title' variant.",
+      "flags": [
+        "new numbers: 3"
+      ]
+    },
+    {
+      "find": "\"No. The checker runs in the browser. Your title text is not uploaded, logged, or stored.\",",
+      "replace": "\"No. The checker runs in the browser. Your title text is not uploaded, logged, or stored. You can also edit the title in YouTube Studio after publishing.\",",
+      "why": "Covers YouTube Studio edit-after-publishing entity.",
+      "flags": []
+    },
+    {
+      "find": "Ready to analyze your title?",
+      "replace": "Ready to run the YouTube title analyzer?",
+      "why": "Final CTA heading with exact keyword.",
+      "flags": []
+    },
+    {
+      "find": "Score a title",
+      "replace": "Analyze a title",
+      "why": "CTA text avoids score wording.",
+      "flags": []
+    }
+  ],
+  "rejected": [
+    {
+      "find": "Check your YouTube title before you publish",
+      "replace": "How to check a YouTube title before you publish",
+      "why": "H2 with keyword and how-to phrasing.",
+      "reason": "find occurs 2 times"
+    },
+    {
+      "find": "Why title length matters",
+      "replace": "Why title length matters for a YouTube SEO title checker",
+      "why": "H2 with variant 'youtube seo title checker'.",
+      "reason": "find occurs 2 times"
+    },
+    {
+      "find": "A clean signal read is useful, but not final",
+      "replace": "A clean read from the title analyzer is useful, but not final",
+      "why": "H2 with core phrase 'title analyzer'.",
+      "reason": "find occurs 2 times"
+    },
+    {
+      "find": "How to compare title variants",
+      "replace": "How to compare title variants with a YouTube video title analyzer",
+      "why": "H2 with variant 'youtube video title analyzer'.",
+      "reason": "find occurs 2 times"
+    }
+  ]
+}

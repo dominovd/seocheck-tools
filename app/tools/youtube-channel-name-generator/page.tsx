@@ -28,7 +28,7 @@ export const metadata = buildMetadata({
 });
 
 const HERO_SUBTITLE =
-  "Generate 10 YouTube channel name ideas based on your niche, style, and creator identity. Get brandable names, username-style handles, and a quick way to check availability.";
+  "Use this YouTube channel name generator to get 10 name ideas based on your niche, style, and creator identity. Get brandable names, username-style handles, and a quick way to check availability.";
 
 type Card = { Icon: typeof ListChecks; title: string; body: string };
 
@@ -36,12 +36,12 @@ const WHAT_YOU_GET: Card[] = [
   {
     Icon: ListChecks,
     title: "10 channel name ideas",
-    body: "Generate a fresh batch of YouTube name ideas from your niche, audience, and style.",
+    body: "Generate a fresh batch of YouTube channel name ideas from your niche, audience, and style.",
   },
   {
     Icon: Sparkles,
     title: "Brandable options",
-    body: "Get short, memorable names that can grow into a recognizable creator brand.",
+    body: "Get short, memorable names that can grow into a recognizable brand name across platforms.",
   },
   {
     Icon: FileText,
@@ -51,7 +51,7 @@ const WHAT_YOU_GET: Card[] = [
   {
     Icon: AtSign,
     title: "Username-style handles",
-    body: "See handle-friendly versions you can adapt for YouTube, Instagram, TikTok, or other platforms.",
+    body: "See handle-friendly versions you can adapt for YouTube, Instagram, TikTok, or other platforms. A handle starts with @ and becomes your youtube.com/@handle URL.",
   },
   {
     Icon: MessageSquare,
@@ -61,7 +61,7 @@ const WHAT_YOU_GET: Card[] = [
   {
     Icon: Search,
     title: "Availability checks",
-    body: "Use search links to check whether a name or similar channel already exists before you commit.",
+    body: "Use search links to check whether a name or similar channel already exists, and try youtube.com/@name for the handle, before you commit.",
   },
 ];
 
@@ -80,11 +80,11 @@ const HOW_TO_STEPS = [
   },
   {
     title: "Generate names and shortlist the strongest options",
-    body: "Look for names that are easy to say, easy to remember, and still make sense after seeing the thumbnail or channel banner.",
+    body: "Look for names that are short, memorable, easy to spell, and still make sense after seeing the thumbnail or channel banner.",
   },
   {
     title: "Check availability before committing",
-    body: "Search YouTube for your top choices, check the handle, and look for similar names. Name collisions can make your channel harder to find.",
+    body: "Search YouTube for your top choices, check the handle, and look for similar names. A display name is not unique, the handle is, so name collisions can make your channel harder to find.",
   },
 ];
 
@@ -92,11 +92,11 @@ const SEO_TIPS = [
   "Keep it easy to say. If someone cannot repeat the name after hearing it once, it may be too complicated.",
   "Make the niche clear when discovery matters. Descriptive names can help new viewers understand the channel faster, especially for education, reviews, finance, fitness, travel, and tutorials.",
   "Use brandable names when you want room to grow. Short invented names can work well for media-style channels, but they usually need more time to build recognition.",
-  "Check the YouTube handle separately. Your display name and @handle can differ, but a clean matching handle is easier to remember and promote.",
-  "Avoid names too close to existing channels. Even if a name is technically available, similar names can confuse viewers and weaken search visibility.",
+  "Check the YouTube handle separately. Your channel name and @handle can differ, but a clean matching handle is easier to remember and promote. Handles are 3-30 characters and may use letters, numbers, underscores, hyphens, periods, and Latin middle dots.",
+  "Avoid numbers and special characters. They are easy to mistype and hard to say out loud, and they can make the name look less like a brand.",
   "Think beyond the first 10 videos. Do not choose a name so narrow that it blocks future topics you already know you may cover.",
   "Check trademarks and brand conflicts. Avoid names that copy companies, creators, or registered brands. When in doubt, choose a more original option.",
-  "Test it on a banner and thumbnail. A channel name should still look clean in a YouTube banner, profile card, and search result.",
+  "Test it on a banner and thumbnail. A channel name should still look clean in a YouTube banner, profile card, and search result. Keep the same name across your other social platforms so viewers can find you.",
 ];
 
 const STYLE_GUIDE = [
@@ -161,24 +161,24 @@ const RELATED_TOOLS = [
 
 const FAQS = [
   {
-    q: "Is this YouTube Channel Name Generator free?",
-    a: "Yes. The YouTube Channel Name Generator is free to use with no signup required. Some AI usage may have fair-use limits to keep the tool available.",
+    q: "Is this YouTube channel name generator free?",
+    a: "Yes. The YouTube channel name generator is free to use with no signup required. Some AI usage may have fair-use limits to keep the tool available.",
   },
   {
-    q: "What is a YouTube channel name generator?",
-    a: "A YouTube channel name generator creates name ideas from your niche, audience, style, and optional creator name. It helps you brainstorm brandable, descriptive, playful, professional, or personality-driven names before starting a channel.",
+    q: "How do I come up with YouTube channel name ideas?",
+    a: "A YouTube name generator creates name ideas from your niche, audience, style, and optional creator name. It helps you brainstorm brandable, descriptive, playful, professional, or personality-driven names before starting a channel.",
   },
   {
-    q: "How do I choose a good YouTube channel name?",
-    a: "A good YouTube channel name is easy to say, easy to remember, relevant to your niche, and not too close to an existing creator or brand. It should fit your content now while leaving enough room for future topics.",
+    q: "What makes a good YouTube channel name?",
+    a: "A good YouTube channel name is short, memorable, easy to spell, relevant to your niche, and not too close to an existing creator or brand. It should fit your content now while leaving enough room for future topics.",
   },
   {
-    q: "Can this generate YouTube usernames and handles?",
-    a: "Yes. You can use the results as YouTube username ideas or adapt them into @handles by removing spaces, simplifying spelling, or adding a short modifier related to your niche.",
+    q: "Can this generate YouTube username ideas and handles?",
+    a: "Yes. You can use the results as YouTube username ideas or adapt them into @handles by removing spaces, simplifying spelling, or adding a short modifier related to your niche. Handles must be unique and follow Community Guidelines.",
   },
   {
-    q: "Can you check if a YouTube name is available?",
-    a: "The tool can help you search candidate names, but you should verify availability manually. Search YouTube, check the @handle, look for similar channels, and check broader brand or trademark conflicts before committing.",
+    q: "How do I check if a YouTube channel name is taken?",
+    a: "The tool can help you search candidate names, but you should verify availability manually. Search YouTube, try youtube.com/@name for the handle, look for similar channels, and check broader brand or trademark conflicts before committing.",
   },
   {
     q: "Should I use my real name for my YouTube channel?",
@@ -193,12 +193,12 @@ const FAQS = [
     a: "Shorter is usually better. Many strong channel names are 1-3 words and easy to fit on a banner, profile card, and thumbnail. Avoid long names that are hard to remember or type.",
   },
   {
-    q: "What is the difference between a channel name and a YouTube handle?",
-    a: "Your channel name is the display name viewers see. Your YouTube handle is the unique @name used for mentions, channel URLs, and identity across YouTube. They can be different, but matching or similar names are easier to remember.",
+    q: "What is the difference between a channel name, a handle, and a username?",
+    a: "Your channel name is the display name viewers see. Your YouTube handle is the unique @name used for mentions and your youtube.com/@handle URL. They can be different, but matching or similar names are easier to remember.",
   },
   {
-    q: "Can I rename my existing YouTube channel?",
-    a: "Yes, YouTube lets creators change channel names, but renaming an established channel can confuse subscribers and weaken brand recall. Before renaming, make sure the new name fits your future content direction.",
+    q: "Can I change my YouTube channel name later?",
+    a: "Yes. You can change your channel name twice within a 14-day period. Changing the name removes the verification badge, and the new name may take a few days to show across YouTube. If the name won't update, delete any channel name translations first.",
   },
   {
     q: "Are generated channel names copyrightable?",
@@ -206,7 +206,7 @@ const FAQS = [
   },
   {
     q: "Can I use these names for commercial channels?",
-    a: "Yes, you can use generated ideas for personal, client, or commercial channels. You should still edit, verify, and check availability before using a name publicly.",
+    a: "Yes, you can use generated ideas for personal, client, or commercial channels. You should still edit, verify, and check availability before using a name publicly. Names and handles must follow Community Guidelines.",
   },
 ];
 
@@ -257,7 +257,7 @@ export default function YouTubeChannelNameGeneratorPage() {
       <section className="border-t border-gray-100 bg-gray-50/40 py-16 sm:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl font-semibold tracking-tight text-gray-900 sm:text-3xl text-center">
-            How to use the YouTube Channel Name Generator
+            How to use the YouTube channel name generator
           </h2>
 
           <ol className="mt-12 space-y-6">
@@ -284,7 +284,7 @@ export default function YouTubeChannelNameGeneratorPage() {
       <section className="border-t border-gray-100 bg-white py-16 sm:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl font-semibold tracking-tight text-gray-900 sm:text-3xl">
-            YouTube channel naming tips
+            YouTube channel name ideas: naming tips
           </h2>
           <p className="mt-4 text-base text-gray-700 leading-relaxed">
             A good YouTube channel name should be memorable, searchable, and
@@ -312,7 +312,7 @@ export default function YouTubeChannelNameGeneratorPage() {
       <section className="border-t border-gray-100 bg-gray-50/40 py-16 sm:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl font-semibold tracking-tight text-gray-900 sm:text-3xl">
-            About the AI YouTube Channel Name Generator
+            About the AI YouTube name generator
           </h2>
           <p className="mt-5 text-base text-gray-700 leading-relaxed">
             The AI YouTube Channel Name Generator helps new creators, rebrands,
@@ -338,7 +338,7 @@ export default function YouTubeChannelNameGeneratorPage() {
       <section className="border-t border-gray-100 bg-white py-16 sm:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl font-semibold tracking-tight text-gray-900 sm:text-3xl">
-            Choosing the right channel name style
+            Choosing the right YouTube channel name style
           </h2>
 
           <ul className="mt-8 space-y-5">
@@ -360,7 +360,7 @@ export default function YouTubeChannelNameGeneratorPage() {
       <section className="border-t border-gray-100 bg-gray-50/40 py-16 sm:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl font-semibold tracking-tight text-gray-900 sm:text-3xl">
-            How to check if a YouTube channel name is available
+            How to check if a YouTube channel name is taken
           </h2>
           <p className="mt-5 text-base text-gray-700 leading-relaxed">
             A name can look available but still be risky if another creator,
@@ -395,7 +395,7 @@ export default function YouTubeChannelNameGeneratorPage() {
       <section className="border-t border-gray-100 bg-white py-16 sm:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl font-semibold tracking-tight text-gray-900 sm:text-3xl text-center">
-            Frequently asked
+            YouTube channel name generator FAQ
           </h2>
           <dl className="mt-10 divide-y divide-gray-200 rounded-2xl border border-gray-200 bg-white">
             {FAQS.map((item) => (

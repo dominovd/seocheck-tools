@@ -1,0 +1,219 @@
+{
+  "slug": "youtube-description-generator",
+  "model": "deepseek-chat",
+  "keyword": "youtube description generator",
+  "usage": {
+    "prompt_tokens": 9118,
+    "completion_tokens": 2436,
+    "total_tokens": 11554,
+    "prompt_tokens_details": {
+      "cached_tokens": 1664
+    },
+    "prompt_cache_hit_tokens": 1664,
+    "prompt_cache_miss_tokens": 7454
+  },
+  "counts": {
+    "before": {
+      "words_approx": 1164,
+      "exact": 6,
+      "per1000": 5.2,
+      "variants": {
+        "youtube video description generator": 0,
+        "AI youtube description generator": 1,
+        "free youtube description generator": 2,
+        "youtube description template": 0,
+        "how to write a youtube description": 0,
+        "SEO youtube description": 0
+      }
+    },
+    "after": {
+      "words_approx": 1469,
+      "exact": 10,
+      "per1000": 6.8,
+      "variants": {
+        "youtube video description generator": 0,
+        "AI youtube description generator": 1,
+        "free youtube description generator": 4,
+        "youtube description template": 2,
+        "how to write a youtube description": 0,
+        "SEO youtube description": 0
+      }
+    }
+  },
+  "edits": [
+    {
+      "find": "\"Turn your video brief into a publish-ready YouTube description with a strong first line, natural SEO keywords, summary, call to action, links section, chapter placeholder, and hashtags.\"",
+      "replace": "\"This free YouTube description generator turns your video brief into a publish-ready description: a strong first line, natural SEO keywords, summary, call to action, links, chapter placeholder, and hashtags.\"",
+      "why": "Second exact use in the first 120 words plus the free variant.",
+      "flags": []
+    },
+    {
+      "find": "\"Strong viewer promise in the first 120 characters.\"",
+      "replace": "\"Strong viewer promise in the first few lines before Show more.\"",
+      "why": "Replace the unsupported character count with YouTube's own wording.",
+      "flags": []
+    },
+    {
+      "find": "\"Review the first 120 characters.\"",
+      "replace": "\"Review the first few lines before Show more.\"",
+      "why": "Remove the unsupported character count.",
+      "flags": []
+    },
+    {
+      "find": "A good YouTube description is not filler under the video. It\n            helps viewers understand what they will get, gives YouTube\n            more context about the topic, and creates a clean place for\n            chapters, links, credits, disclosures, and hashtags.",
+      "replace": "A good YouTube description is not filler under the video. It\n            helps viewers understand what they will get, gives YouTube\n            more context about the topic, and creates a clean place for\n            chapters, links, credits, disclosures, and hashtags. YouTube\n            suggests choosing 1-2 main words that describe the video and\n            using them in both the title and the description, and each\n            video should have a unique description.",
+      "why": "Cover the keywords entity and the unique description tip.",
+      "flags": [
+        "new numbers: 1, 2"
+      ]
+    },
+    {
+      "find": "The YouTube Description Generator turns a short video brief\n            into a structured description you can paste into YouTube\n            Studio. It writes the opening lines, summarizes the video\n            naturally, leaves room for chapters, adds a call to action,\n            and includes a clean hashtag line.",
+      "replace": "The YouTube description generator turns a short video brief\n            into a structured description you can paste into YouTube\n            Studio. It writes the opening lines, summarizes the video\n            naturally, leaves room for chapters, adds a call to action,\n            and includes a clean hashtag line. A video description can be\n            up to 5,000 characters, and descriptions may not contain the\n            characters < and >.",
+      "why": "Exact use plus the 5,000-character and forbidden-character facts.",
+      "flags": [
+        "new numbers: 5,000"
+      ]
+    },
+    {
+      "find": "The goal is a useful description, not a block of SEO stuffing.",
+      "replace": "The goal is a useful description, not a block of SEO stuffing.\n            A tag-like list of keywords in a description is against\n            YouTube policy, so keep the wording natural.",
+      "why": "Cover the no keyword stuffing entity.",
+      "flags": []
+    },
+    {
+      "find": "The first part of a YouTube description can appear in search,\n            previews, and the collapsed &quot;more&quot; area. That means\n            the opening should work like a compact subtitle for the video.",
+      "replace": "Only the first part of a YouTube description shows before\n            &quot;Show more&quot; on desktop or &quot;more&quot; on mobile.\n            That means the opening should work like a compact subtitle for\n            the video, with the main keyword and the viewer promise in the\n            first few lines.",
+      "why": "Cover the Show more cutoff entity with YouTube's wording.",
+      "flags": []
+    },
+    {
+      "find": "Descriptions should read naturally. Repeating the same keyword\n            ten times is not useful. A clear description with specific\n            terms is better than a keyword-stuffed one.",
+      "replace": "Descriptions should read naturally. Repeating the same keyword\n            ten times is not useful. A clear description with specific\n            terms is better than a keyword-stuffed one, and a unique\n            description per video beats a template you reuse everywhere.",
+      "why": "Cover the unique description entity.",
+      "flags": []
+    },
+    {
+      "find": "Specific briefs create descriptions that sound like the actual\n            video instead of generic channel copy.",
+      "replace": "Specific briefs create descriptions that sound like the actual\n            video instead of generic channel copy. A tutorial, a review, a\n            vlog, a gaming video, and a podcast episode each need their own\n            brief, so treat the output as a YouTube description template\n            you fill in, not a fixed script.",
+      "why": "Cover the templates by video type entity.",
+      "flags": []
+    },
+    {
+      "find": "For videos longer than a few minutes, use chapters. For\n            tutorials, reviews, and long explainers, chapters make the\n            video easier to scan and can help viewers jump to the section\n            they need.",
+      "replace": "For videos longer than a few minutes, use chapters. Chapters\n            live in the description as timestamps: the first must be 00:00,\n            you need at least three in ascending order, and each chapter\n            must last at least 10 seconds. For tutorials, reviews, and long\n            explainers, chapters make the video easier to scan and can help\n            viewers jump to the section they need.",
+      "why": "Cover the timestamps and chapters entity with verified rules.",
+      "flags": [
+        "new numbers: 00, 10"
+      ]
+    },
+    {
+      "find": "Frequently asked",
+      "replace": "YouTube description generator FAQ",
+      "why": "FAQ heading with the keyword.",
+      "flags": []
+    },
+    {
+      "find": "q: \"Is this YouTube Description Generator free?\",\n    a: \"Yes. The tool is free to use with a daily fair-use limit. There is no signup or paid account required.\",",
+      "replace": "q: \"Is this YouTube description generator free?\",\n    a: \"Yes. This free YouTube description generator runs on a daily fair-use limit of 15 generations per IP per day. There is no signup or paid account required, and a result that is already cached does not use a generation.\",",
+      "why": "FAQ question with the free variant and the exact limit.",
+      "flags": [
+        "new numbers: 15"
+      ]
+    },
+    {
+      "find": "q: \"How long should a YouTube description be?\",\n    a: \"Many strong descriptions are between 800 and 2,500 characters, but length is less important than usefulness. Write enough to summarize the video, add context, include links, and support the title naturally.\",",
+      "replace": "q: \"How long can a YouTube description be?\",\n    a: \"A video description can be up to 5,000 characters. Length matters less than usefulness: write enough to summarize the video, add context, include links, and support the title naturally, and keep the key information in the first few lines before Show more.\",",
+      "why": "FAQ question matches search wording and states only the verified limit.",
+      "flags": [
+        "new numbers: 5,000"
+      ]
+    },
+    {
+      "find": "q: \"Does the YouTube description affect SEO?\",\n    a: \"Yes, as a support signal. The description helps YouTube understand the topic and gives viewers extra context, but it works alongside the title, thumbnail, retention, viewer satisfaction, and traffic source.\",",
+      "replace": "q: \"How do I write an SEO-friendly YouTube description?\",\n    a: \"Choose 1-2 main words that describe the video and use them in both the title and the description, then write a unique description that reads naturally. The description helps YouTube understand the topic and gives viewers extra context, but it works alongside the title, thumbnail, retention, viewer satisfaction, and traffic source.\",",
+      "why": "FAQ question with the SEO variant and the main words tip.",
+      "flags": [
+        "new numbers: 1, 2"
+      ]
+    },
+    {
+      "find": "q: \"Where should hashtags go in the description?\",\n    a: \"Most creators place hashtags at the end of the description. YouTube may display up to 3 hashtags above the title, so choose the first 3 carefully.\",",
+      "replace": "q: \"Where should hashtags go in a YouTube description?\",\n    a: \"Most creators place hashtags at the end of the description. Up to three hashtags from the description, the ones YouTube considers most engaging, appear by the video title. Hashtags contain no spaces, and if a video has more than 60 hashtags, YouTube ignores all hashtags on it.\",",
+      "why": "FAQ question with the keyword and the verified hashtag rules.",
+      "flags": [
+        "new numbers: 60"
+      ]
+    },
+    {
+      "find": "q: \"Can this generate descriptions for YouTube Shorts?\",\n    a: \"Yes. Use a shorter brief and mention that the video is a Short. Shorts descriptions are often shorter, but they can still include a clear topic line, CTA, and hashtags.\",",
+      "replace": "q: \"Does the YouTube description generator work for Shorts?\",\n    a: \"Yes. Use a shorter brief and mention that the video is a Short. Shorts descriptions are often shorter, but they can still include a clear topic line, CTA, and hashtags, and the same 5,000-character limit applies.\",",
+      "why": "FAQ question with the exact keyword and the Shorts entity.",
+      "flags": [
+        "new numbers: 5,000"
+      ]
+    },
+    {
+      "find": "q: \"What should I do after generating the description?\",\n    a: \"Replace placeholders, add real links and chapters, check the first lines, then paste it into YouTube Studio. After publishing, use Video Audit to check whether the full metadata package is complete.\",",
+      "replace": "q: \"What should I do after generating the description?\",\n    a: \"Replace placeholders, add real links and chapters, check the first lines, then paste it into YouTube Studio. After publishing, use Video Audit to check whether the full metadata package is complete.\",\n  },\n  {\n    q: \"Is there a YouTube description template I can copy?\",\n    a: \"The generator builds one for you: an opening hook, a short summary, a chapter placeholder, a call to action, a links section, and hashtags. Paste the output into YouTube Studio and edit it to match the final video.\",",
+      "why": "New FAQ item covering the template entity.",
+      "flags": []
+    },
+    {
+      "find": "q: \"Is AI-generated description text safe to use?\",\n    a: \"Yes, as long as you review it and make sure it accurately describes the video. Remove anything exaggerated, false, or not actually covered in the upload.\",",
+      "replace": "q: \"Is AI-generated description text safe to use?\",\n    a: \"Yes, as long as you review it and make sure it accurately describes the video. Remove anything exaggerated, false, or not actually covered in the upload, and never add unrelated or misleading hashtags, which may lead to removal of the video.\",",
+      "why": "Cover the misleading hashtags fact.",
+      "flags": []
+    },
+    {
+      "find": "Ready to generate your description?",
+      "replace": "Ready to generate your YouTube description?",
+      "why": "Final CTA heading with the keyword.",
+      "flags": []
+    }
+  ],
+  "rejected": [
+    {
+      "find": "Generate a YouTube description that is ready to publish",
+      "replace": "How to write a YouTube description with the generator",
+      "why": "H2 with the how-to-write variant.",
+      "reason": "find occurs 2 times"
+    },
+    {
+      "find": "What the generated description includes",
+      "replace": "What the YouTube video description generator includes",
+      "why": "H2 with the video description generator variant.",
+      "reason": "find occurs 2 times"
+    },
+    {
+      "find": "Why the first lines matter",
+      "replace": "Why the first lines of your YouTube description matter",
+      "why": "H2 with the exact keyword.",
+      "reason": "find occurs 2 times"
+    },
+    {
+      "find": "Does the YouTube description help SEO?",
+      "replace": "Does the YouTube description generator help YouTube SEO?",
+      "why": "H2 with the SEO variant.",
+      "reason": "find occurs 2 times"
+    },
+    {
+      "find": "How to get better descriptions from the generator",
+      "replace": "How to get a better SEO YouTube description from the generator",
+      "why": "H2 with the SEO youtube description variant.",
+      "reason": "find occurs 2 times"
+    },
+    {
+      "find": "Recommended publish workflow",
+      "replace": "Recommended YouTube description workflow",
+      "why": "H2 with the exact keyword.",
+      "reason": "find occurs 2 times"
+    },
+    {
+      "find": "Description Generator vs Chapter Generator",
+      "replace": "YouTube description generator vs Chapter Generator",
+      "why": "H2 with the exact keyword.",
+      "reason": "find occurs 2 times"
+    }
+  ]
+}

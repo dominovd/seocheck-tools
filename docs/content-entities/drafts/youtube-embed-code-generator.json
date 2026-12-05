@@ -1,0 +1,237 @@
+{
+  "slug": "youtube-embed-code-generator",
+  "model": "deepseek-chat",
+  "keyword": "youtube embed code generator",
+  "usage": {
+    "prompt_tokens": 8893,
+    "completion_tokens": 2056,
+    "total_tokens": 10949,
+    "prompt_tokens_details": {
+      "cached_tokens": 1664
+    },
+    "prompt_cache_hit_tokens": 1664,
+    "prompt_cache_miss_tokens": 7229
+  },
+  "counts": {
+    "before": {
+      "words_approx": 1276,
+      "exact": 5,
+      "per1000": 3.9,
+      "variants": {
+        "youtube embedder": 0,
+        "embed youtube video": 0,
+        "youtube iframe generator": 0,
+        "responsive youtube embed": 1,
+        "how to embed a youtube video on a website": 0,
+        "youtube embed code": 8
+      }
+    },
+    "after": {
+      "words_approx": 1461,
+      "exact": 7,
+      "per1000": 4.8,
+      "variants": {
+        "youtube embedder": 1,
+        "embed youtube video": 0,
+        "youtube iframe generator": 0,
+        "responsive youtube embed": 1,
+        "how to embed a youtube video on a website": 0,
+        "youtube embed code": 9
+      }
+    }
+  },
+  "edits": [
+    {
+      "find": "\"Paste a YouTube URL and generate clean iframe embed code with autoplay, mute, start/end time, loop, captions, controls, responsive layout, and privacy-enhanced youtube-nocookie mode.\"",
+      "replace": "\"This YouTube embed code generator turns any video link into clean iframe embed code with autoplay, mute, start/end time, loop, captions, controls, responsive layout, and privacy-enhanced youtube-nocookie mode.\"",
+      "why": "Second keyword use in first 120 words (subtitle).",
+      "flags": []
+    },
+    {
+      "find": "\"Autoplay, mute, captions, loop, controls, and start/end time in one place.\"",
+      "replace": "\"Autoplay, mute, captions, loop, controls, and start/end time in one embed code generator.\"",
+      "why": "Keyword use in above-fold bullets.",
+      "flags": []
+    },
+    {
+      "find": "Generate YouTube embed code without editing iframe parameters\n            by hand",
+      "replace": "How to embed a YouTube video without editing iframe parameters by hand",
+      "why": "H2 with variant 'how to embed a YouTube video'.",
+      "flags": []
+    },
+    {
+      "find": "This free YouTube Embed Code\n            Generator gives you the useful options in one place: autoplay,",
+      "replace": "This free YouTube embed code\n            generator gives you the useful options in one place: autoplay,",
+      "why": "Keyword use in body intro.",
+      "flags": []
+    },
+    {
+      "find": "player, then copy the generated HTML into your website, CMS,\n            blog post, documentation page, course page, or landing page.",
+      "replace": "player, then copy the generated HTML into your website, CMS,\n            blog post, documentation page, course page, or landing page.\n            The default Share &gt; Embed code from YouTube is the baseline;\n            this youtube embedder adds the options that button leaves out.",
+      "why": "Covers native Share > Embed entity and 'youtube embedder' variant.",
+      "flags": []
+    },
+    {
+      "find": "Most modern browsers block autoplay when video starts with\n            sound. That is why this tool pairs autoplay with mute. A muted\n            autoplay embed is much more likely to work, especially inside\n            landing pages, product pages, and documentation pages.",
+      "replace": "Most modern browsers block autoplay when video starts with\n            sound. That is why this tool pairs autoplay with mute. In Chrome,\n            muted autoplay is always allowed, while autoplay with sound needs\n            prior user interaction or engagement. A muted autoplay embed is\n            much more likely to work, especially inside landing pages,\n            product pages, and documentation pages. Note that autoplayed\n            embedded videos do not increment the view count.",
+      "why": "Covers autoplay, mute, allow=autoplay and no-view-count entities.",
+      "flags": []
+    },
+    {
+      "find": "Start and end times are converted into the parameters YouTube\n            expects. You can enter seconds or timestamp-style values like{\" \"}\n            <span className=\"font-mono text-sm\">1:23</span>.",
+      "replace": "Start and end times are converted into the parameters YouTube\n            expects. You can enter seconds or timestamp-style values like{\" \"}\n            <span className=\"font-mono text-sm\">1:23</span>. Both take whole\n            seconds, and a start time may seek to a keyframe up to about 2\n            seconds earlier.",
+      "why": "Verified fact on start/end seconds and keyframe.",
+      "flags": [
+        "new numbers: 2"
+      ]
+    },
+    {
+      "find": "The generator adds that automatically, so you do not have to\n            remember the syntax.",
+      "replace": "The generator adds that automatically, so you do not have to\n            remember the syntax. To loop, set loop=1 plus playlist=VIDEO_ID.",
+      "why": "Verified loop fact and entity.",
+      "flags": [
+        "new numbers: 1"
+      ]
+    },
+    {
+      "find": "Tips for embedding YouTube on a page",
+      "replace": "Tips for embedding a YouTube video on a website",
+      "why": "H2 with variant 'how to embed a YouTube video on a website'.",
+      "flags": []
+    },
+    {
+      "find": "use one primary video per section, and consider lazy-loading embeds inside your site template.",
+      "replace": "use one primary video per section, and consider lazy-loading embeds inside your site template with loading=\"lazy\".",
+      "why": "Covers lazy loading entity.",
+      "flags": []
+    },
+    {
+      "find": "Frequently asked",
+      "replace": "YouTube embed code generator FAQ",
+      "why": "FAQ heading with keyword.",
+      "flags": []
+    },
+    {
+      "find": "q: \"Is this YouTube Embed Code Generator free?\"",
+      "replace": "q: \"Is this YouTube embed code generator free?\"",
+      "why": "FAQ question with keyword.",
+      "flags": []
+    },
+    {
+      "find": "q: \"What YouTube URLs can I paste?\"",
+      "replace": "q: \"What YouTube URLs can I paste into the embed code generator?\"",
+      "why": "FAQ question with core phrase.",
+      "flags": []
+    },
+    {
+      "find": "a: \"You can paste standard watch URLs, youtu.be short links, Shorts URLs, embed URLs, or a raw YouTube video ID.\"",
+      "replace": "a: \"You can paste standard watch URLs, youtu.be short links, Shorts URLs, embed URLs, or a raw YouTube video ID. The tool extracts the video ID and builds the iframe embed code from it, so any of these formats works.\"",
+      "why": "Covers supported URL formats / video ID and iframe embed code entities.",
+      "flags": []
+    },
+    {
+      "find": "a: \"Turn on autoplay in the generator. For better browser support, keep mute enabled too. Most browsers block autoplay with sound.\"",
+      "replace": "a: \"Turn on autoplay in the embed code generator. For better browser support, keep mute enabled too. Most browsers block autoplay with sound, and autoplayed embeds do not count as views.\"",
+      "why": "Keyword use plus no-view-count fact in FAQ.",
+      "flags": []
+    },
+    {
+      "find": "q: \"How do start and end times work?\"",
+      "replace": "q: \"How do I start an embedded YouTube video at a specific time?\"",
+      "why": "FAQ question matching searcher wording.",
+      "flags": []
+    },
+    {
+      "find": "q: \"How do I loop a YouTube embed?\"",
+      "replace": "q: \"How do I loop an embedded YouTube video?\"",
+      "why": "FAQ question with variant.",
+      "flags": []
+    },
+    {
+      "find": "a: \"Enable loop. The generator adds the required loop parameter and the matching playlist parameter, which YouTube needs when looping a single video.\"",
+      "replace": "a: \"Enable loop. The generator adds loop=1 and playlist=VIDEO_ID, which YouTube needs when looping a single video.\"",
+      "why": "Verified loop fact wording.",
+      "flags": [
+        "new numbers: 1"
+      ]
+    },
+    {
+      "find": "q: \"What is youtube-nocookie.com?\"",
+      "replace": "q: \"What is youtube-nocookie.com and privacy-enhanced mode?\"",
+      "why": "FAQ question with entity.",
+      "flags": []
+    },
+    {
+      "find": "q: \"Can I hide related videos completely?\"",
+      "replace": "q: \"Can I hide related videos or the YouTube logo in an embed?\"",
+      "why": "FAQ question with related videos and logo entities.",
+      "flags": []
+    },
+    {
+      "find": "a: \"No. YouTube no longer lets embeds fully hide related videos. The available option restricts related videos more narrowly, usually toward the same channel, when supported by YouTube.\"",
+      "replace": "a: \"No. Since 25 September 2018 related videos cannot be disabled; rel=0 limits them to the same channel. You also cannot remove the YouTube logo: modestbranding has had no effect since 15 August 2023, and showinfo was removed in 2018.\"",
+      "why": "Verified rel=0 and modestbranding facts; answers logo question plainly.",
+      "flags": [
+        "new numbers: 25, 2018, 0, 15, 2023"
+      ]
+    },
+    {
+      "find": "q: \"Does this work with YouTube Shorts?\"",
+      "replace": "q: \"Does the embed code generator work with YouTube Shorts?\"",
+      "why": "FAQ question with core phrase.",
+      "flags": []
+    },
+    {
+      "find": "q: \"Do you store the video URL I paste?\"",
+      "replace": "q: \"Why is my embedded YouTube video not showing?\"",
+      "why": "Replace weak FAQ with troubleshooting question.",
+      "flags": []
+    },
+    {
+      "find": "a: \"No. The tool only uses the URL to extract the video ID and generate the embed code.\"",
+      "replace": "a: \"The most common causes are that the owner turned off embedding in YouTube Studio (Details > Show more > Allow embedding), that the video is age-restricted and redirects viewers to YouTube, or that your page does not send an HTTP Referer, which shows error 153. Check those first, then re-copy the embed code.\"",
+      "why": "Covers embedding disabled, age-restricted and error 153 entities.",
+      "flags": [
+        "new numbers: 153"
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "find": "What you can customize",
+      "replace": "What the embed code generator can customize",
+      "why": "H2 with core phrase 'embed code generator'.",
+      "reason": "find occurs 2 times"
+    },
+    {
+      "find": "Plain iframe vs responsive embed",
+      "replace": "Plain iframe vs responsive YouTube embed",
+      "why": "H2 with variant 'responsive youtube embed'.",
+      "reason": "find occurs 2 times"
+    },
+    {
+      "find": "Autoplay, mute, and browser rules",
+      "replace": "Autoplay, mute, and browser rules for embedded video",
+      "why": "H2 with variant 'embed youtube video'.",
+      "reason": "find occurs 2 times"
+    },
+    {
+      "find": "Privacy-enhanced YouTube embeds",
+      "replace": "Privacy-enhanced YouTube embeds with youtube-nocookie",
+      "why": "H2 with privacy-enhanced entity.",
+      "reason": "find occurs 2 times"
+    },
+    {
+      "find": "Start time, end time, and loop behavior",
+      "replace": "Start time, end time, and loop in your embed code",
+      "why": "H2 with 'embed code' variant.",
+      "reason": "find occurs 2 times"
+    },
+    {
+      "find": "How it works",
+      "replace": "How to use the YouTube embed code generator",
+      "why": "H2 with keyword.",
+      "reason": "find occurs 2 times"
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "slug": "youtube-channel-audit",
+  "model": "deepseek-chat",
+  "keyword": "youtube channel audit",
+  "usage": {
+    "prompt_tokens": 8053,
+    "completion_tokens": 2121,
+    "total_tokens": 10174,
+    "prompt_tokens_details": {
+      "cached_tokens": 1664
+    },
+    "prompt_cache_hit_tokens": 1664,
+    "prompt_cache_miss_tokens": 6389
+  },
+  "counts": {
+    "before": {
+      "words_approx": 1325,
+      "exact": 9,
+      "per1000": 6.8,
+      "variants": {
+        "youtube audit": 0,
+        "how to audit a youtube channel": 0,
+        "free youtube channel audit": 2,
+        "youtube channel audit checklist": 1,
+        "youtube channel audit tool": 0,
+        "audit your youtube channel": 1
+      }
+    },
+    "after": {
+      "words_approx": 1519,
+      "exact": 17,
+      "per1000": 11.2,
+      "variants": {
+        "youtube audit": 0,
+        "how to audit a youtube channel": 0,
+        "free youtube channel audit": 4,
+        "youtube channel audit checklist": 2,
+        "youtube channel audit tool": 0,
+        "audit your youtube channel": 1
+      }
+    }
+  },
+  "edits": [
+    {
+      "find": "Paste any YouTube channel to see raw metrics for the last 30 uploads (views, cadence, median stats) plus editorial recommendations for title, description, hashtags, and chapters, with severity-ranked recurring fixes.",
+      "replace": "Run a free YouTube channel audit on any channel: raw metrics for the last 30 uploads (views, cadence, median stats) plus editorial recommendations for title, description, hashtags, and chapters, with severity-ranked recurring fixes.",
+      "why": "Second keyword use in the first 120 words, adds the 'free youtube channel audit' variant.",
+      "flags": []
+    },
+    {
+      "find": "Channel Audit turns recent uploads into a channel-wide SEO\n              report, so you can stop fixing one video at a time and find the\n              pattern worth improving first.",
+      "replace": "The YouTube channel audit turns recent uploads into a channel-wide SEO\n              report, so you can stop fixing one video at a time and find the\n              pattern worth improving first.",
+      "why": "Keyword in the 'What you'll get' block intro.",
+      "flags": []
+    },
+    {
+      "find": "Use your own channel or a public competitor channel. The audit works with public uploads only.",
+      "replace": "Use your own channel or a public competitor channel. The YouTube channel audit works with public uploads only.",
+      "why": "Keyword in the first how-to step.",
+      "flags": []
+    },
+    {
+      "find": "Start with the channel overview panel to understand how the recent uploads look at a glance across cadence, median views, and typical length.",
+      "replace": "Start with the channel overview panel to understand how the recent uploads look at a glance across cadence, median views, and typical length. Upload consistency and recency show up here first.",
+      "why": "Covers the upload consistency and recency entity.",
+      "flags": []
+    },
+    {
+      "find": "Checks whether recent titles are clear, specific, searchable, and likely to earn clicks without overpromising.",
+      "replace": "Checks whether recent titles are clear, specific, searchable, and likely to earn clicks without overpromising. Titles are capped at 100 characters, and < and > are not allowed.",
+      "why": "Covers the video titles entity with a verified fact.",
+      "flags": [
+        "new numbers: 100"
+      ]
+    },
+    {
+      "find": "Checks whether descriptions give YouTube and viewers enough context, include useful keywords naturally, and support the video topic.",
+      "replace": "Checks whether descriptions give YouTube and viewers enough context, include useful keywords naturally, and support the video topic. Descriptions can run up to 5,000 characters.",
+      "why": "Covers the descriptions entity with a verified fact.",
+      "flags": [
+        "new numbers: 5,000"
+      ]
+    },
+    {
+      "find": "Checks whether videos use relevant hashtags without stuffing unrelated or overly broad tags.",
+      "replace": "Checks whether videos use relevant hashtags without stuffing unrelated or overly broad tags. Tags are a classic audit item too: they are capped at 500 characters total.",
+      "why": "Covers the tags entity with a verified fact.",
+      "flags": [
+        "new numbers: 500"
+      ]
+    },
+    {
+      "find": "Checks whether videos use helpful timestamps when the format benefits from navigation and structured sections.",
+      "replace": "Checks whether videos use helpful timestamps when the format benefits from navigation and structured sections. Chapters need a first timestamp at 00:00 and at least 3 timestamps in ascending order.",
+      "why": "Covers the chapters entity with a verified fact.",
+      "flags": [
+        "new numbers: 00, 3"
+      ]
+    },
+    {
+      "find": "Looks across multiple uploads to find repeated weak spots, such as vague titles, thin descriptions, missing chapters, or inconsistent metadata.",
+      "replace": "Looks across multiple uploads to find repeated weak spots, such as vague titles, thin descriptions, missing chapters, or inconsistent metadata. Shorts, long-form and live videos behave differently, so audit each format on its own.",
+      "why": "Covers the Shorts, long-form and live audited separately entity.",
+      "flags": []
+    },
+    {
+      "find": "\"Are upcoming uploads using what the audit found?\",",
+      "replace": "\"Are upcoming uploads using what the audit found?\",\n  \"Do thumbnails look custom rather than auto-picked?\",\n  \"Is the channel description, banner and profile picture up to date?\",\n  \"Does the handle (@name) match the brand?\",\n  \"Are playlists grouping related videos?\",\n  \"Do videos have captions for accessibility and search?\",",
+      "why": "Covers thumbnails, channel description/About, banner and profile picture, handle, playlists and captions entities in the checklist.",
+      "flags": []
+    },
+    {
+      "find": "Use this checklist when reviewing your channel manually or\n            interpreting the audit results.",
+      "replace": "Use this YouTube channel audit checklist when reviewing your channel manually or\n            interpreting the audit results.",
+      "why": "Keyword in the checklist block intro.",
+      "flags": []
+    },
+    {
+      "find": "q: \"What is a YouTube Channel Audit?\",",
+      "replace": "q: \"What should a YouTube channel audit include?\",",
+      "why": "FAQ question phrased like a search, uses the keyword.",
+      "flags": []
+    },
+    {
+      "find": "a: \"A YouTube Channel Audit checks recent uploads and looks for recurring SEO and packaging issues across the channel. Instead of auditing one video, it shows patterns across titles, descriptions, hashtags, chapters, and overall upload quality.\",",
+      "replace": "a: \"A YouTube channel audit checks recent uploads and looks for recurring SEO and packaging issues across the channel. Instead of auditing one video, it shows patterns across titles, descriptions, hashtags, chapters, and overall upload quality. A full manual pass also covers thumbnails, the channel description, banner, profile picture, handle, playlists and captions.\",",
+      "why": "Answers the new question and covers branding and organization entities.",
+      "flags": []
+    },
+    {
+      "find": "a: \"Paste your channel handle, URL, or ID into the tool and run the audit. The tool checks recent public uploads and returns raw YouTube metrics, per-dimension editorial band counts, focus areas, and recurring recommended fixes.\",",
+      "replace": "a: \"Paste your channel handle, URL, or ID into the tool and run the audit. The free YouTube channel audit checks recent public uploads and returns raw YouTube metrics, per-dimension editorial band counts, focus areas, and recurring recommended fixes.\",",
+      "why": "Uses the 'free youtube channel audit' variant in the FAQ answer.",
+      "flags": []
+    },
+    {
+      "find": "q: \"Will this work on a channel that is not mine?\",",
+      "replace": "q: \"Can I audit someone else's YouTube channel?\",",
+      "why": "FAQ question phrased like a search, uses the keyword.",
+      "flags": []
+    },
+    {
+      "find": "a: \"Yes. You can audit any public YouTube channel. This is useful for competitor research, client checks, or comparing your channel with creators in the same niche.\",",
+      "replace": "a: \"Yes. You can audit someone else's YouTube channel as long as it is public. This is useful for competitor research, client checks, or comparing your channel with creators in the same niche.\",",
+      "why": "Matches the reworded question and uses the keyword.",
+      "flags": []
+    },
+    {
+      "find": "q: \"Why is the daily limit 5 audits?\",",
+      "replace": "q: \"How often should I audit my YouTube channel?\",",
+      "why": "FAQ question phrased like a search, uses the keyword.",
+      "flags": []
+    },
+    {
+      "find": "a: \"Channel audits use YouTube API requests and AI analysis. The daily limit keeps the tool free and available while preventing abuse.\",",
+      "replace": "a: \"A quarterly pass is a common rhythm, and again after a format change or a run of weak uploads. Channel audits use YouTube API requests and AI analysis, so the daily limit of 5 keeps the tool free and available while preventing abuse.\",",
+      "why": "Answers the new question and covers the audit frequency entity.",
+      "flags": [
+        "new numbers: 5"
+      ]
+    },
+    {
+      "find": "a: \"No. YouTube Studio is still the source for impressions, CTR, retention, traffic sources, and audience data. Channel Audit is a fast SEO and packaging review that helps you decide what to fix.\",",
+      "replace": "a: \"No. YouTube Studio is still the source for impressions, CTR, retention, traffic sources, and audience data. Half of channels and videos have impressions CTR between 2% and 10%, and average view duration is a content signal only Studio shows. The YouTube channel audit is a fast SEO and packaging review that helps you decide what to fix.\",",
+      "why": "Covers the CTR and impressions and audience retention entities with a verified fact.",
+      "flags": [
+        "new numbers: 2, 10"
+      ]
+    },
+    {
+      "find": "Frequently asked",
+      "replace": "YouTube channel audit FAQ",
+      "why": "FAQ heading carries the keyword.",
+      "flags": []
+    },
+    {
+      "find": "Use these tools to drill into the weak areas from your channel\n              audit.",
+      "replace": "Use these tools to drill into the weak areas from your YouTube channel audit.",
+      "why": "Keyword in the related tools block intro.",
+      "flags": []
+    },
+    {
+      "find": "Paste your channel handle and get a free YouTube Channel Audit in\n            seconds.",
+      "replace": "Paste your channel handle and get a free YouTube channel audit in\n            seconds.",
+      "why": "Sentence case and keyword in the final CTA.",
+      "flags": []
+    }
+  ],
+  "rejected": []
+}

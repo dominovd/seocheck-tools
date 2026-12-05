@@ -41,7 +41,7 @@ export const metadata = {
 };
 
 const HERO_SUBTITLE =
-  "Get tags grouped by the job each tag does, keep the ones that fit your video and copy them into YouTube Studio.";
+  "This free YouTube tag generator groups tags by the job each one does. Keep the ones that fit your video, then copy the comma list into YouTube Studio.";
 
 const HERO_FACTS = ["Free, no signup", "15 generations a day", "Checks the 500-character limit"];
 
@@ -61,7 +61,7 @@ const GOOD_LIST = [
   {
     n: "03",
     name: "Spelling variants",
-    body: "Real misspellings, spacing and acronyms. YouTube says this is where tags help most.",
+    body: "Real misspellings, spacing and acronyms. YouTube says tags can be useful when the content is commonly misspelled.",
     tags: ["sour dough", "homeworkout"],
   },
   {
@@ -102,7 +102,7 @@ const WORKFLOW = [
   { title: "Generate tags", body: "Start from your topic here, keep what fits.", current: true },
   { title: "Check competitors", body: "Open 3 to 5 similar videos and take only terms that fit.", tool: { name: "Tag Extractor", href: "/tools/youtube-tag-extractor" } },
   { title: "Trim", body: "Drop duplicates and weak broad tags until you are under 500." },
-  { title: "Paste", body: "Copy the comma list into YouTube Studio." },
+  { title: "Paste", body: "Copy the comma list into YouTube Studio: Details, Show more, Tags." },
 ];
 
 const CHAIN = [
@@ -116,23 +116,23 @@ const CHAIN = [
 
 const FAQS = [
   {
-    q: "Is this YouTube Tag Generator free?",
+    q: "Is this YouTube tag generator free?",
     a: "Yes. You get 15 generations a day per IP with no signup, paid account, or browser extension. The examples on this page do not count toward the limit.",
   },
   {
-    q: "How many YouTube tags should I use?",
-    a: "Use as many accurate tags as you need while staying under YouTube's 500-character limit. A focused set of relevant tags is better than a long list of weak or unrelated terms. Drop any generated tag that describes a different video.",
+    q: "How many tags should I use on YouTube?",
+    a: "Use as many accurate tags as you need while staying under YouTube's 500-character limit. A focused set of relevant tags is better than a long list of weak or unrelated terms. Drop any generated tag that describes a different video, and never stuff excessive tags into your description, which is against YouTube's spam policies.",
   },
   {
     q: "Does tag order matter on YouTube?",
     a: "It is safest to place your most important tags first. Start with the exact topic and close variants, then add specific and long-tail phrases.",
   },
   {
-    q: "What is the 500-character tag limit?",
-    a: "YouTube's tag field supports up to 500 characters total. That includes all tags and separators. The counter under your result follows your selection, so you can see what fits before you paste.",
+    q: "What is the YouTube tag character limit?",
+    a: "YouTube's tag field supports up to 500 characters total. That includes all tags and separators, and a tag with a space counts as quoted. The counter under your result follows your selection, so you can see what fits before you paste.",
   },
   {
-    q: "Can this generate tags for YouTube Shorts?",
+    q: "Does this YouTube tag generator work for Shorts?",
     a: "Yes. Enter the Shorts topic the same way you would describe a regular video. Keep in mind that Shorts discovery relies heavily on viewer behavior, captions, audio, and topic relevance, so tags are only a supporting signal.",
   },
   {
@@ -140,8 +140,8 @@ const FAQS = [
     a: "No. Use competitor tags as research, not as a list to copy blindly. Copy only terms that accurately match your own video, and combine them with tags generated from your actual topic.",
   },
   {
-    q: "What is the difference between tags and hashtags?",
-    a: "Tags are hidden metadata entered in YouTube Studio. Hashtags are visible clickable terms in the description or title. Use Tag Generator for hidden tags and Hashtag Generator for visible hashtags.",
+    q: "What is the difference between tags and hashtags on YouTube?",
+    a: "Tags are hidden metadata entered in YouTube Studio, and they are not shown on the watch page. Hashtags are visible clickable terms in the description or title. Use this YouTube tag generator for hidden tags and the Hashtag Generator for visible hashtags.",
   },
 ];
 
@@ -167,8 +167,7 @@ export default function YouTubeTagGeneratorPage() {
             What a good YouTube tag list looks like
           </h2>
           <p className="mt-3 max-w-2xl text-base text-gray-600 leading-relaxed">
-            Tags support your title and description. The generator builds them in four groups, in
-            the order you paste them.
+            Tags support your title and description. This YouTube tag generator builds them in four groups, in the order you paste them.
           </p>
           <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {GOOD_LIST.map((g) => (
@@ -198,7 +197,7 @@ export default function YouTubeTagGeneratorPage() {
             YouTube tag examples by topic
           </h2>
           <p className="mt-3 text-base text-gray-600">
-            Built the same way the generator builds yours, in paste order.
+            Built the same way this YouTube tags generator builds yours, in paste order.
           </p>
           <div className="mt-8 grid gap-4 lg:grid-cols-3">
             {TAG_EXAMPLES.map((ex) => {
@@ -245,14 +244,13 @@ export default function YouTubeTagGeneratorPage() {
             <div className="rounded-xl border border-gray-200 p-6">
               <h3 className="text-lg font-semibold text-gray-900">Not much for ranking</h3>
               <p className="mt-2 text-base text-gray-600 leading-relaxed">
-                Title, thumbnail, topic fit and how viewers respond carry the weight. Tags will not
-                save a weak video or make an unrelated topic rank.
+                YouTube states that tags play a minimal role in a video's discovery. Title, thumbnail and description are more important metadata. Tags will not save a weak video or make an unrelated topic rank.
               </p>
             </div>
             <div className="rounded-xl border border-gray-200 p-6">
               <h3 className="text-lg font-semibold text-gray-900">They still help with</h3>
               <ul className="mt-2 list-disc space-y-1 pl-5 text-base text-gray-600">
-                <li>misspellings and acronyms</li>
+                <li>commonly misspelled topics, acronyms and alternate spacing</li>
                 <li>ambiguous topics and alternate wording</li>
                 <li>product names and search edge cases</li>
               </ul>
@@ -273,9 +271,7 @@ export default function YouTubeTagGeneratorPage() {
             <div className="rounded-xl border border-gray-200 p-6">
               <h3 className="text-lg font-semibold text-gray-900">Order and the 500-character limit</h3>
               <p className="mt-2 text-base text-gray-600 leading-relaxed">
-                YouTube allows 500 characters in the tag field, commas included. Put the exact topic
-                first, spelling variants and broad terms last. Do not spend the first tags on your
-                channel name.
+                YouTube allows 500 characters in the tag field, commas included. Put your main keyword first, then specific long-tail tags, with spelling variants and broad terms last. Do not spend the first tags on your channel name.
               </p>
             </div>
           </div>
@@ -314,7 +310,7 @@ export default function YouTubeTagGeneratorPage() {
         {/* FAQ */}
         <section className="border-t border-gray-100 py-14 sm:py-16">
           <h2 className="text-2xl font-bold tracking-tight text-gray-900 sm:text-3xl">
-            Frequently asked questions
+            YouTube tag generator FAQ
           </h2>
           <div className="mt-6 max-w-3xl divide-y divide-gray-200 border-y border-gray-200">
             {FAQS.map((item, i) => (
@@ -377,10 +373,10 @@ export default function YouTubeTagGeneratorPage() {
         {/* Final CTA */}
         <section className="border-t border-gray-100 py-14 text-center sm:py-16">
           <h2 className="text-2xl font-bold tracking-tight text-gray-900 sm:text-3xl">
-            Ready to generate your YouTube tags?
+            Ready to generate YouTube tags?
           </h2>
           <p className="mt-3 text-base text-gray-600">
-            Enter your topic and keep the tags that fit your video.
+            Enter your topic, keep the tags that fit your video and paste them into YouTube Studio.
           </p>
           <a
             href="#tag-tool"

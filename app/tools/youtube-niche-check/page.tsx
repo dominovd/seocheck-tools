@@ -48,10 +48,10 @@ export const metadata = {
 };
 
 const HERO_SUBTITLE =
-  "Before you script, record, or brief an editor, check whether the topic has a real opening. Get a plain-English verdict category, factual signals from the top-20 results, and evidence you can act on.";
+  "This YouTube niche checker runs before you script, record, or brief an editor. Check whether the topic has a real opening, and get a plain-English verdict plus the raw evidence from the top-20 results, not a score.";
 
 const ABOVE_FOLD_BULLETS = [
-  "Know when a topic deserves production time.",
+  "Use the niche checker to know when a topic deserves production time.",
   "Find openings where smaller channels can still break through.",
   "Walk away from stale or crowded ideas before they eat your week.",
 ];
@@ -156,7 +156,7 @@ const WORKFLOW_STEPS = [
   },
   {
     title: "If the result shows a gap, inspect the top videos and ask what a better, fresher version would look like.",
-    body: "Look at title structures, video length, framing, and audience promise. Aim for a sharper version of the winning pattern, not a copy.",
+    body: "Look at title structures, video length, framing, and audience promise. Aim for a sharper version of the winning pattern, not a copy. Note the content formats and video ideas already working in the niche.",
   },
   {
     title: "Move only the strongest topics into keyword research, competitor review, and title development.",
@@ -225,10 +225,10 @@ const RELATED_TOOLS = [
 const FAQS = [
   {
     q: "What is a YouTube niche checker?",
-    a: "A YouTube niche checker helps you evaluate whether a topic is worth entering before you create content. It looks at public YouTube results for a keyword and estimates demand, competition, freshness, and whether smaller channels can break through.",
+    a: "A YouTube niche checker helps you evaluate whether a topic is worth entering before you create content. It looks at public YouTube results for a keyword and estimates demand, competition, freshness, and whether smaller channels can break through. It gives a verdict and the raw evidence, not a 0-100 score.",
   },
   {
-    q: "Is this YouTube niche checker free?",
+    q: "Is this YouTube niche finder free?",
     a: "Yes. You can run 5 niche checks per IP per day for free. Cached results refresh every 24 hours and help keep the tool available without signup or payment.",
   },
   {
@@ -252,8 +252,8 @@ const FAQS = [
     a: "WEAK DEMAND means the top videos do not show enough view activity to justify the effort for most creators. It may still work for a very specific audience, but it is not a broad opportunity.",
   },
   {
-    q: "How is the verdict computed?",
-    a: "The verdict category is based on rule-based signals from the top 20 YouTube results: median views, small-channel outliers, big-channel share, freshness, and topic direction. It is designed to be consistent rather than subjective, and does not surface a numeric score.",
+    q: "How does the niche analyzer decide the verdict?",
+    a: "The verdict category is based on rule-based signals from the top 20 YouTube results: median views, small-channel outliers, big-channel share, freshness, and topic direction. It is designed to be consistent rather than subjective, and does not surface a numeric score. The numbers come from the YouTube Data API.",
   },
   {
     q: "Is this the same as a YouTube keyword tool?",
@@ -264,8 +264,8 @@ const FAQS = [
     a: "Yes. The tool analyzes public YouTube results for the query you enter. Autocomplete suggestions may lean US English, but the niche verdict works with topics YouTube can index.",
   },
   {
-    q: "Do you store the topics I search?",
-    a: "Results are cached by normalized query for 24 hours. The tool does not keep a per-user search history.",
+    q: "How do I check a YouTube niche before starting a channel?",
+    a: "Enter the topic you are considering and read the verdict and the raw evidence behind it. If the result is crowded, test a narrower sub-niche before you commit. Results are cached by normalized query for 24 hours, and the tool does not keep a per-user search history.",
   },
 ];
 
@@ -311,7 +311,7 @@ export default function YouTubeNicheCheckPage() {
       <section className="border-t border-gray-100 bg-gray-50/40 py-16 sm:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl font-semibold tracking-tight text-gray-900 sm:text-3xl">
-            Make the topic decision before you make the video
+            How to choose a YouTube niche before you make the video
           </h2>
           <p className="mt-5 text-base text-gray-700 leading-relaxed">
             The expensive part of YouTube is not the upload. It is the hours
@@ -319,16 +319,16 @@ export default function YouTubeNicheCheckPage() {
             video that never had a fair chance.
           </p>
           <p className="mt-4 text-base text-gray-700 leading-relaxed">
-            Niche Check is a pre-production filter. Enter a topic and it
+            The niche checker is a pre-production filter. Enter a topic and it
             reads the current YouTube result set like a market: is there
-            demand, are smaller channels getting traction, are fresh videos
-            still winning, or is the page already crowded with large
+            search demand, are smaller channels getting traction, are fresh
+            videos still winning, or is the page already crowded with large
             channels and stale interest?
           </p>
           <p className="mt-4 text-base text-gray-700 leading-relaxed">
             Use it when you are choosing a channel direction, deciding
             whether to make a specific video, or narrowing a broad idea into
-            a topic with a cleaner opening.
+            a sub-niche with a cleaner opening.
           </p>
         </div>
       </section>
@@ -366,7 +366,8 @@ export default function YouTubeNicheCheckPage() {
               <p className="text-base font-semibold text-gray-900">Verdict</p>
               <p className="mt-1.5 text-sm text-gray-700 leading-relaxed">
                 The tool turns those signals into one clear decision label
-                and a categorical verdict from the top-20 results.
+                and a categorical verdict from the top-20 results. It gives a
+                verdict and the raw evidence, not a 0-100 viability score.
               </p>
             </div>
           </div>
@@ -388,7 +389,10 @@ export default function YouTubeNicheCheckPage() {
             The useful signal is small-channel outperformance. If a channel
             with a modest subscriber base is getting outsized views in the
             current results, YouTube may be rewarding the topic, timing, or
-            packaging rather than only the channel&apos;s authority.
+            packaging rather than only the channel&apos;s authority. Public
+            subscriber counts are rounded down to three significant figures,
+            and some channels hide them, so treat channel size as a rough
+            guide.
           </p>
           <p className="mt-4 text-base text-gray-700 leading-relaxed">
             That does not guarantee your video will win, but it changes the
@@ -407,7 +411,8 @@ export default function YouTubeNicheCheckPage() {
             </h2>
             <p className="mt-3 text-base text-gray-600 leading-relaxed">
               Every check returns one of these verdicts. Each one tells you
-              what to do next: enter, narrow, wait, or walk away.
+              what to do next: enter, narrow, wait, or walk away. None of them
+              is a score.
             </p>
           </div>
 
@@ -504,13 +509,14 @@ export default function YouTubeNicheCheckPage() {
       <section className="border-t border-gray-100 bg-gray-50/40 py-16 sm:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl font-semibold tracking-tight text-gray-900 sm:text-3xl">
-            How the YouTube niche check works
+            How the YouTube niche research tool works
           </h2>
           <p className="mt-5 text-base text-gray-700 leading-relaxed">
             The tool starts with your topic, pulls related query signals,
             then analyzes the top 20 YouTube videos for that query. It
             checks view counts, publish dates, channel sizes, big-channel
-            share, small-channel outliers, and freshness.
+            share, small-channel outliers, and freshness. All numbers come
+            from the YouTube Data API, so they reflect live public data.
           </p>
           <p className="mt-4 text-base text-gray-700 leading-relaxed">
             The verdict is rule-based, not a loose AI opinion. The same
@@ -531,7 +537,7 @@ export default function YouTubeNicheCheckPage() {
       <section className="border-t border-gray-100 bg-white py-16 sm:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl font-semibold tracking-tight text-gray-900 sm:text-3xl text-center">
-            Frequently asked
+            YouTube niche checker FAQ
           </h2>
           <dl className="mt-10 divide-y divide-gray-200 rounded-2xl border border-gray-200 bg-white">
             {FAQS.map((item) => (
@@ -615,11 +621,10 @@ export default function YouTubeNicheCheckPage() {
       <section className="border-t border-gray-100 bg-white py-20 sm:py-24">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl font-semibold tracking-tight text-gray-900 sm:text-4xl">
-            Ready to check a YouTube topic?
+            Ready to check a YouTube niche?
           </h2>
           <p className="mt-4 text-base text-gray-600 sm:text-lg leading-relaxed">
-            Type the topic and get a free verdict before you commit
-            production time.
+            Type the topic and get a free verdict from the YouTube niche checker before you commit production time.
           </p>
           <div className="mt-10">
             <a

@@ -38,11 +38,11 @@ export const metadata = {
 };
 
 const HERO_SUBTITLE =
-  "Turn your video brief into a publish-ready YouTube description with a strong first line, natural SEO keywords, summary, call to action, links section, chapter placeholder, and hashtags.";
+  "This free YouTube description generator turns your video brief into a publish-ready description: a strong first line, natural SEO keywords, summary, call to action, links, chapter placeholder, and hashtags.";
 
 const ABOVE_FOLD_BULLETS = [
   "Publish-ready structure: intro, summary, CTA, links, chapters, hashtags.",
-  "Strong viewer promise in the first 120 characters.",
+  "Strong viewer promise in the first few lines before Show more.",
   "Built to paste straight into YouTube Studio after editing.",
 ];
 
@@ -102,7 +102,7 @@ const PUBLISH_STEPS: { step: string; tool?: { name: string; href: string } }[] =
     step: "Add your links, affiliate disclosures, sponsor notes, or downloads.",
   },
   {
-    step: "Review the first 120 characters.",
+    step: "Review the first few lines before Show more.",
   },
   {
     step: "Paste into YouTube Studio.",
@@ -154,28 +154,28 @@ const RELATED_TOOLS = [
 
 const FAQS = [
   {
-    q: "Is this YouTube Description Generator free?",
-    a: "Yes. The tool is free to use with a daily fair-use limit. There is no signup or paid account required.",
+    q: "Is this YouTube description generator free?",
+    a: "Yes. This free YouTube description generator runs on a daily fair-use limit of 15 generations per IP per day. There is no signup or paid account required, and a result that is already cached does not use a generation.",
   },
   {
-    q: "How long should a YouTube description be?",
-    a: "Many strong descriptions are between 800 and 2,500 characters, but length is less important than usefulness. Write enough to summarize the video, add context, include links, and support the title naturally.",
+    q: "How long can a YouTube description be?",
+    a: "A video description can be up to 5,000 characters. Length matters less than usefulness: write enough to summarize the video, add context, include links, and support the title naturally, and keep the key information in the first few lines before Show more.",
   },
   {
-    q: "Does the YouTube description affect SEO?",
-    a: "Yes, as a support signal. The description helps YouTube understand the topic and gives viewers extra context, but it works alongside the title, thumbnail, retention, viewer satisfaction, and traffic source.",
+    q: "How do I write an SEO-friendly YouTube description?",
+    a: "Choose 1-2 main words that describe the video and use them in both the title and the description, then write a unique description that reads naturally. The description helps YouTube understand the topic and gives viewers extra context, but it works alongside the title, thumbnail, retention, viewer satisfaction, and traffic source.",
   },
   {
     q: "What should I put in a YouTube description?",
     a: "Include a strong opening, a short summary, important keywords used naturally, chapters if relevant, links or resources, credits, disclosures, a call to action, and a few relevant hashtags.",
   },
   {
-    q: "Where should hashtags go in the description?",
-    a: "Most creators place hashtags at the end of the description. YouTube may display up to 3 hashtags above the title, so choose the first 3 carefully.",
+    q: "Where should hashtags go in a YouTube description?",
+    a: "Most creators place hashtags at the end of the description. Up to three hashtags from the description, the ones YouTube considers most engaging, appear by the video title. Hashtags contain no spaces, and if a video has more than 60 hashtags, YouTube ignores all hashtags on it.",
   },
   {
-    q: "Can this generate descriptions for YouTube Shorts?",
-    a: "Yes. Use a shorter brief and mention that the video is a Short. Shorts descriptions are often shorter, but they can still include a clear topic line, CTA, and hashtags.",
+    q: "Does the YouTube description generator work for Shorts?",
+    a: "Yes. Use a shorter brief and mention that the video is a Short. Shorts descriptions are often shorter, but they can still include a clear topic line, CTA, and hashtags, and the same 5,000-character limit applies.",
   },
   {
     q: "Should I include affiliate links or sponsor disclosures?",
@@ -187,11 +187,15 @@ const FAQS = [
   },
   {
     q: "Is AI-generated description text safe to use?",
-    a: "Yes, as long as you review it and make sure it accurately describes the video. Remove anything exaggerated, false, or not actually covered in the upload.",
+    a: "Yes, as long as you review it and make sure it accurately describes the video. Remove anything exaggerated, false, or not actually covered in the upload, and never add unrelated or misleading hashtags, which may lead to removal of the video.",
   },
   {
     q: "What should I do after generating the description?",
     a: "Replace placeholders, add real links and chapters, check the first lines, then paste it into YouTube Studio. After publishing, use Video Audit to check whether the full metadata package is complete.",
+  },
+  {
+    q: "Is there a YouTube description template I can copy?",
+    a: "The generator builds one for you: an opening hook, a short summary, a chapter placeholder, a call to action, a links section, and hashtags. Paste the output into YouTube Studio and edit it to match the final video.",
   },
 ];
 
@@ -242,14 +246,19 @@ export default function YouTubeDescriptionGeneratorPage() {
             A good YouTube description is not filler under the video. It
             helps viewers understand what they will get, gives YouTube
             more context about the topic, and creates a clean place for
-            chapters, links, credits, disclosures, and hashtags.
+            chapters, links, credits, disclosures, and hashtags. YouTube
+            suggests choosing 1-2 main words that describe the video and
+            using them in both the title and the description, and each
+            video should have a unique description.
           </p>
           <p className="mt-4 text-base text-gray-700 leading-relaxed">
-            The YouTube Description Generator turns a short video brief
+            The YouTube description generator turns a short video brief
             into a structured description you can paste into YouTube
             Studio. It writes the opening lines, summarizes the video
             naturally, leaves room for chapters, adds a call to action,
-            and includes a clean hashtag line.
+            and includes a clean hashtag line. A video description can be
+            up to 5,000 characters, and descriptions may not contain the
+            characters &lt; and &gt;.
           </p>
           <p className="mt-4 text-base text-gray-700 leading-relaxed">
             Use it after the video is mostly finished, when you know what
@@ -286,6 +295,8 @@ export default function YouTubeDescriptionGeneratorPage() {
 
           <p className="mt-8 text-base text-gray-700 leading-relaxed">
             The goal is a useful description, not a block of SEO stuffing.
+            A tag-like list of keywords in a description is against
+            YouTube policy, so keep the wording natural.
           </p>
         </div>
       </section>
@@ -297,9 +308,11 @@ export default function YouTubeDescriptionGeneratorPage() {
             Why the first lines matter
           </h2>
           <p className="mt-5 text-base text-gray-700 leading-relaxed">
-            The first part of a YouTube description can appear in search,
-            previews, and the collapsed &quot;more&quot; area. That means
-            the opening should work like a compact subtitle for the video.
+            Only the first part of a YouTube description shows before
+            &quot;Show more&quot; on desktop or &quot;more&quot; on mobile.
+            That means the opening should work like a compact subtitle for
+            the video, with the main keyword and the viewer promise in the
+            first few lines.
           </p>
           <p className="mt-4 text-base text-gray-700 leading-relaxed">
             A strong opening should answer:
@@ -361,7 +374,8 @@ export default function YouTubeDescriptionGeneratorPage() {
           <p className="mt-8 rounded-2xl border border-brand-100 bg-brand-50/40 p-5 text-sm text-gray-800 leading-relaxed">
             Descriptions should read naturally. Repeating the same keyword
             ten times is not useful. A clear description with specific
-            terms is better than a keyword-stuffed one.
+            terms is better than a keyword-stuffed one, and a unique
+            description per video beats a template you reuse everywhere.
           </p>
         </div>
       </section>
@@ -416,7 +430,10 @@ export default function YouTubeDescriptionGeneratorPage() {
 
           <p className="mt-6 text-base text-gray-700 leading-relaxed">
             Specific briefs create descriptions that sound like the actual
-            video instead of generic channel copy.
+            video instead of generic channel copy. A tutorial, a review, a
+            vlog, a gaming video, and a podcast episode each need their own
+            brief, so treat the output as a YouTube description template
+            you fill in, not a fixed script.
           </p>
         </div>
       </section>
@@ -458,10 +475,12 @@ export default function YouTubeDescriptionGeneratorPage() {
           </ol>
 
           <p className="mt-8 text-base text-gray-700 leading-relaxed">
-            For videos longer than a few minutes, use chapters. For
-            tutorials, reviews, and long explainers, chapters make the
-            video easier to scan and can help viewers jump to the section
-            they need.
+            For videos longer than a few minutes, use chapters. Chapters
+            live in the description as timestamps: the first must be 00:00,
+            you need at least three in ascending order, and each chapter
+            must last at least 10 seconds. For tutorials, reviews, and long
+            explainers, chapters make the video easier to scan and can help
+            viewers jump to the section they need.
           </p>
         </div>
       </section>
@@ -533,7 +552,7 @@ export default function YouTubeDescriptionGeneratorPage() {
       <section className="border-t border-gray-100 bg-gray-50/40 py-16 sm:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl font-semibold tracking-tight text-gray-900 sm:text-3xl text-center">
-            Frequently asked
+            YouTube description generator FAQ
           </h2>
           <dl className="mt-10 divide-y divide-gray-200 rounded-2xl border border-gray-200 bg-white">
             {FAQS.map((item) => (
@@ -617,7 +636,7 @@ export default function YouTubeDescriptionGeneratorPage() {
       <section className="border-t border-gray-100 bg-gray-50/40 py-20 sm:py-24">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl font-semibold tracking-tight text-gray-900 sm:text-4xl">
-            Ready to generate your description?
+            Ready to generate your YouTube description?
           </h2>
           <p className="mt-4 text-base text-gray-600 sm:text-lg leading-relaxed">
             Drop in your video brief and get a publish-ready description

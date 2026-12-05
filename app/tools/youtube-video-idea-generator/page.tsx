@@ -45,12 +45,12 @@ export const metadata = {
 };
 
 const HERO_SUBTITLE =
-  "Enter your niche, audience, or channel topic and get 10 YouTube video ideas you can actually film, each with a clear angle, format direction, and premise for the viewer payoff.";
+  "This YouTube video idea generator takes your niche, audience, or channel topic and returns 10 YouTube video ideas you can actually film, each with a clear angle, format direction, and premise for the viewer payoff.";
 
 const ABOVE_FOLD_BULLETS = [
   "10 filmable video concepts from one niche input.",
   "Each idea ships with a premise, angle, and format direction.",
-  "Built for content planning, not random topic spam.",
+  "Built for content planning, not random topic spam. Works for long-form and YouTube Shorts ideas.",
 ];
 
 const IDEA_PARTS = [
@@ -235,11 +235,11 @@ const RELATED_TOOLS = [
 
 const FAQS = [
   {
-    q: "Is this YouTube Video Idea Generator free?",
+    q: "Is this YouTube video idea generator free?",
     a: "Yes. The tool is free to use with a daily fair-use limit. There is no signup, no subscription, and no credit card required.",
   },
   {
-    q: "How do I get better YouTube video ideas?",
+    q: "How do I come up with ideas for YouTube videos?",
     a: 'Give the tool a specific audience, problem, niche, and constraint. "Cooking" will produce broad ideas. "Cheap high-protein meals for college students with no oven" will produce ideas that are much easier to film.',
   },
   {
@@ -251,8 +251,8 @@ const FAQS = [
     a: 'Yes. Describe the series concept, audience, and repeatable format. For example: "weekly teardown series of failed startup landing pages for solo founders." The output will be closer to episode ideas than random one-off topics.',
   },
   {
-    q: "Are these ideas unique?",
-    a: "Ideas are starting points, not protected inventions. Some angles may resemble videos that already exist because they are based on common YouTube formats. Your execution, examples, experience, and audience positioning make the idea yours.",
+    q: "Will other people get the same ideas?",
+    a: "Ideas are starting points, not protected inventions. Some angles may resemble videos that already exist because they are based on common YouTube formats, and a common topic can produce similar output for different creators. Your execution, examples, experience, and unique angle make the idea yours.",
   },
   {
     q: "How many batches should I generate?",
@@ -271,8 +271,8 @@ const FAQS = [
     a: "Yes. You can turn generated ideas into videos for your channel. The tool does not claim ownership over what it generates.",
   },
   {
-    q: "What should I do after picking an idea?",
-    a: "Validate the topic, write several title options, check the thumbnail concept, and build a simple outline. A good workflow is: Idea Generator, Keyword Tool, Title Generator, Thumbnail Preview, then Video Audit after publishing.",
+    q: "Does YouTube have its own video idea generator?",
+    a: "Yes. The Inspiration tab in YouTube Studio (Content > Get Inspired) gives AI idea and outline suggestions, in English only, on desktop. Starting August 2026 YouTube is gradually deprecating the Inspiration tab and points creators to Ask Studio, an AI partner inside YouTube Studio that can brainstorm video ideas and save them as Idea cards. After picking an idea here, validate the topic, write several title options, check the thumbnail concept, and build a simple outline: Idea Generator, Keyword Tool, Title Generator, Thumbnail Preview, then Video Audit after publishing.",
   },
 ];
 
@@ -327,7 +327,7 @@ export default function YouTubeVideoIdeaGeneratorPage() {
             someone would click now.
           </p>
           <p className="mt-4 text-base text-gray-700 leading-relaxed">
-            The YouTube Video Idea Generator turns your niche or channel
+            The YouTube video idea generator turns your niche or channel
             topic into 10 concrete video concepts. Each idea includes a
             working direction and a short premise, so you can see what the
             video would actually contain before you spend time scripting,
@@ -336,7 +336,8 @@ export default function YouTubeVideoIdeaGeneratorPage() {
           <p className="mt-4 text-base text-gray-700 leading-relaxed">
             Use it when you know the area you want to create in, but need
             sharper angles for your next upload, content calendar, series,
-            or niche test.
+            or niche test. It works the same for gaming, tech, cooking,
+            fitness, finance, travel, and education channels.
           </p>
         </div>
       </section>
@@ -378,7 +379,7 @@ export default function YouTubeVideoIdeaGeneratorPage() {
             filmable. It has an audience, constraint, promise, and format.
           </p>
           <p className="mt-3 text-base text-gray-700 leading-relaxed">
-            That is the difference this tool is designed to create.
+            That is the difference a good video idea generator is designed to create.
           </p>
         </div>
       </section>
@@ -390,7 +391,7 @@ export default function YouTubeVideoIdeaGeneratorPage() {
             How to get better ideas from the tool
           </h2>
           <p className="mt-5 text-base text-gray-700 leading-relaxed">
-            The quality of the input controls the quality of the output.
+            The quality of the input controls the quality of the output. Name the niche, the keywords viewers search, and the working title you have in mind, and the ideas come back closer to something you can film.
           </p>
 
           <div className="mt-8 grid gap-4 sm:grid-cols-2">
@@ -450,8 +451,8 @@ export default function YouTubeVideoIdeaGeneratorPage() {
           </ul>
 
           <p className="mt-6 text-base text-gray-700 leading-relaxed">
-            Specific inputs create ideas that sound like real uploads
-            instead of generic prompts.
+            Specific inputs create YouTube content ideas that sound like
+            real uploads instead of generic prompts.
           </p>
         </div>
       </section>
@@ -506,8 +507,9 @@ export default function YouTubeVideoIdeaGeneratorPage() {
           </h2>
           <p className="mt-5 text-base text-gray-700 leading-relaxed">
             AI can generate angles, but it cannot guarantee demand. Before
-            you commit to a video, run the idea through a quick validation
-            pass:
+            you commit to a video, search the idea on YouTube, read the
+            search suggestions, and check the comments on similar videos.
+            Then run the idea through a quick validation pass:
           </p>
 
           <ol className="mt-8 space-y-4">
@@ -612,7 +614,7 @@ export default function YouTubeVideoIdeaGeneratorPage() {
       <section className="border-t border-gray-100 bg-gray-50/40 py-16 sm:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl font-semibold tracking-tight text-gray-900 sm:text-3xl text-center">
-            Frequently asked
+            YouTube video idea generator FAQ
           </h2>
           <dl className="mt-10 divide-y divide-gray-200 rounded-2xl border border-gray-200 bg-white">
             {FAQS.map((item) => (
@@ -652,7 +654,7 @@ export default function YouTubeVideoIdeaGeneratorPage() {
         <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-2xl text-center">
             <h2 className="text-2xl font-semibold tracking-tight text-gray-900 sm:text-3xl">
-              Turn an idea into a ready-to-publish video
+              Turn a YouTube video idea into a ready-to-publish video
             </h2>
             <p className="mt-3 text-base text-gray-600 leading-relaxed">
               After you choose a video concept, validate demand, package
@@ -697,11 +699,11 @@ export default function YouTubeVideoIdeaGeneratorPage() {
       <section className="border-t border-gray-100 bg-gray-50/40 py-20 sm:py-24">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl font-semibold tracking-tight text-gray-900 sm:text-4xl">
-            Ready to plan your next 10 videos?
+            Ready to plan your next 10 YouTube videos?
           </h2>
           <p className="mt-4 text-base text-gray-600 sm:text-lg leading-relaxed">
-            Enter a niche and get 10 filmable concepts with angles and
-            premises in seconds.
+            Enter a niche and the YouTube video idea generator returns 10
+            filmable concepts with angles and premises in seconds.
           </p>
           <div className="mt-10">
             <a

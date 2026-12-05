@@ -39,12 +39,12 @@ export const metadata = {
 };
 
 const HERO_SUBTITLE =
-  "Paste a YouTube title to get editorial signals on length, clarity, angle, keyword placement, truncation risk, and clickbait cues. Compare up to 5 title variants before you publish.";
+  "Paste a YouTube title into this free YouTube title analyzer to get editorial signals on length, clarity, angle, keyword placement, truncation risk, and clickbait cues. Compare up to 5 title variants before you publish.";
 
 const ABOVE_FOLD_BULLETS = [
-  "Editorial signals for any YouTube title.",
+  "Editorial signals for any YouTube title, from a title analyzer that never gives a score.",
   "Compare up to 5 variants side by side before publishing.",
-  "Catches truncation, clickbait risk, vague angle, and weak keyword placement.",
+  "Catches truncation, clickbait risk, vague angle, and weak keyword placement, the same checks a YouTube title checker should run.",
 ];
 
 const SIGNALS = [
@@ -99,7 +99,7 @@ const BAND_CLASSES: Record<string, { ring: string; bg: string; label: string }> 
 const SCORE_CATCHES = [
   "titles that are too long",
   "vague titles with no angle",
-  "titles that rely on clickbait words",
+  "titles that rely on clickbait words or risk the spam policy on malicious clickbait",
   "titles that repeat the thumbnail instead of adding meaning",
   "titles that bury the keyword or promise",
   "titles that sound generic next to competitors",
@@ -171,7 +171,7 @@ const RELATED_TOOLS = [
 
 const FAQS = [
   {
-    q: "Is this YouTube Title Analyzer free?",
+    q: "Is this YouTube title analyzer free?",
     a: "Yes. The tool is free to use and does not require signup.",
   },
   {
@@ -183,8 +183,8 @@ const FAQS = [
     a: "No. The analyzer does not predict your actual click-through rate. CTR depends on the topic, audience, thumbnail, traffic source, competition, timing, and viewer history. It helps you catch title issues that may hurt performance.",
   },
   {
-    q: "What is the best YouTube title length?",
-    a: "A practical range is 40-70 characters. Shorter titles can lack context, while longer titles are more likely to be truncated in search, browse, mobile, or sidebar layouts.",
+    q: "How long can a YouTube title be?",
+    a: "YouTube titles have a character limit of 100 characters and cannot include the < and > characters. Below that limit, shorter titles can lack context, while longer titles are more likely to be truncated in search, browse, mobile, or sidebar layouts.",
   },
   {
     q: "Should I always use the highest-scoring title?",
@@ -199,16 +199,16 @@ const FAQS = [
     a: "Clickbait risk means the title uses exaggerated wording, excessive punctuation, or a promise that may be bigger than the video can deliver. A strong title can create curiosity without misleading the viewer.",
   },
   {
-    q: "Does YouTube title affect SEO?",
-    a: "Yes. The title helps YouTube and viewers understand the topic. It can influence search relevance, click-through behavior, and how the video is framed, but it works together with the thumbnail, description, retention, and audience satisfaction.",
+    q: "Does a YouTube SEO title checker improve rankings?",
+    a: "It helps you write a clearer title. The title helps YouTube and viewers understand the topic, and it can influence search relevance and click-through behavior, but it works together with the thumbnail, description, retention, and audience satisfaction. No checker guarantees rankings.",
   },
   {
     q: "Are my titles stored?",
     a: "No. The checker runs in the browser. Your title text is not uploaded, logged, or stored.",
   },
   {
-    q: "What should I do after scoring a title?",
-    a: "Rewrite weak variants, choose the strongest title, then preview it with the thumbnail. The title and thumbnail should work together as one viewer promise.",
+    q: "What should I do after checking a title?",
+    a: "Rewrite weak variants, choose the strongest title, then preview it with the thumbnail. The title and thumbnail should work together as one viewer promise. To check a YouTube title against real viewers, Test & compare in YouTube Studio tests up to 3 titles and thumbnails and shows the option with the highest watch time to all viewers; it is desktop Studio only and requires advanced features.",
   },
 ];
 
@@ -265,7 +265,9 @@ export default function YouTubeTitleScoreCheckerPage() {
           <p className="mt-4 text-base text-gray-700 leading-relaxed">
             The YouTube Title Analyzer helps you catch title problems
             before the video goes live. Paste one title or compare several
-            variants side-by-side and review the flagged signals.
+            variants side-by-side and review the flagged signals. A YouTube
+            title length checker is only half the job: the wording has to earn
+            the click too.
           </p>
           <p className="mt-4 text-base text-gray-700 leading-relaxed">
             The signals are not a promise of views. They are a quality check for
@@ -279,11 +281,12 @@ export default function YouTubeTitleScoreCheckerPage() {
       <section className="border-t border-gray-100 bg-white py-16 sm:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl font-semibold tracking-tight text-gray-900 sm:text-3xl">
-            What the analyzer checks
+            What the YouTube title analyzer checks
           </h2>
           <p className="mt-5 text-base text-gray-700 leading-relaxed">
             The checker evaluates signals that affect how a title reads on
-            YouTube:
+            YouTube. It counts characters and flags titles over the
+            100-character limit:
           </p>
 
           <ul className="mt-8 space-y-3">
@@ -315,9 +318,11 @@ export default function YouTubeTitleScoreCheckerPage() {
             Why title length matters
           </h2>
           <p className="mt-5 text-base text-gray-700 leading-relaxed">
-            YouTube titles can be long, but viewers do not always see the
-            full title. Search, home, suggested videos, mobile, and
-            sidebar layouts can truncate titles differently.
+            YouTube titles have a character limit of 100 characters. Even
+            below that limit, viewers do not always see the full title:
+            search, home, suggested videos, mobile, and sidebar layouts can
+            truncate titles differently. That truncation is the main reason
+            to run a length check.
           </p>
           <p className="mt-4 text-base text-gray-700 leading-relaxed">
             As a practical rule:
@@ -345,8 +350,9 @@ export default function YouTubeTitleScoreCheckerPage() {
           </div>
 
           <p className="mt-8 text-base text-gray-700 leading-relaxed">
-            Do not hide the important part at the end. If the title only
-            makes sense after the final phrase, many viewers will never
+            Do not hide the important part at the end. Front-loading the
+            keyword and the promise helps search relevance, and if the title
+            only makes sense after the final phrase, many viewers will never
             see it.
           </p>
         </div>
@@ -362,7 +368,8 @@ export default function YouTubeTitleScoreCheckerPage() {
             The tool rewards titles that follow strong YouTube packaging
             habits. But a title can read cleanly through the analyzer and still be
             wrong for the video. It can also flag several signals and still work because the
-            idea is specific, honest, or intentionally unusual.
+            idea is specific, honest, or intentionally unusual. No analyzer can
+            predict views: it only catches issues that are cheap to fix now.
           </p>
           <p className="mt-4 text-base text-gray-700 leading-relaxed">
             Use the analyzer to catch:
@@ -419,7 +426,8 @@ export default function YouTubeTitleScoreCheckerPage() {
           <p className="mt-8 text-base text-gray-700 leading-relaxed">
             If two titles flag similar signals, choose the one that better
             matches the thumbnail and makes the payoff easier to
-            understand.
+            understand. Title and thumbnail are judged as one package, so
+            preview them together before you commit.
           </p>
         </div>
       </section>
@@ -453,13 +461,13 @@ export default function YouTubeTitleScoreCheckerPage() {
             </div>
             <div className="rounded-2xl border border-brand-100 bg-brand-50/30 p-5">
               <p className="text-[11px] font-semibold uppercase tracking-wider text-brand-700">
-                TITLE SCORE CHECKER
+                TITLE ANALYZER
               </p>
               <p className="mt-2 text-base font-semibold text-gray-900">
                 When you have candidates to compare
               </p>
               <p className="mt-3 text-sm text-gray-700 leading-relaxed">
-                Use Title Analyzer when you already have title
+                Use the YouTube title analyzer when you already have title
                 candidates and want to choose or improve one.
               </p>
             </div>
@@ -502,7 +510,7 @@ export default function YouTubeTitleScoreCheckerPage() {
       <section className="border-t border-gray-100 bg-gray-50/40 py-16 sm:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl font-semibold tracking-tight text-gray-900 sm:text-3xl text-center">
-            Frequently asked
+            YouTube title analyzer FAQ
           </h2>
           <dl className="mt-10 divide-y divide-gray-200 rounded-2xl border border-gray-200 bg-white">
             {FAQS.map((item) => (
@@ -586,7 +594,7 @@ export default function YouTubeTitleScoreCheckerPage() {
       <section className="border-t border-gray-100 bg-gray-50/40 py-20 sm:py-24">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl font-semibold tracking-tight text-gray-900 sm:text-4xl">
-            Ready to analyze your title?
+            Ready to run the YouTube title analyzer?
           </h2>
           <p className="mt-4 text-base text-gray-600 sm:text-lg leading-relaxed">
             Paste up to 5 title variants and pick the strongest one
@@ -597,7 +605,7 @@ export default function YouTubeTitleScoreCheckerPage() {
               href="#"
               className="inline-flex items-center gap-1.5 rounded-md bg-brand-500 px-6 py-3 text-sm font-medium text-white shadow-sm hover:bg-brand-600 transition"
             >
-              Score a title
+              Analyze a title
               <ArrowRight className="h-4 w-4" strokeWidth={2} />
             </a>
           </div>

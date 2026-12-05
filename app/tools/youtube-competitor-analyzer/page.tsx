@@ -47,12 +47,12 @@ export const metadata = {
 };
 
 const HERO_SUBTITLE =
-  "Paste any competitor channel for free and see what is already working: their top videos by views, latest uploads, title angles, engagement signals, and 3 AI-backed patterns you can use for your next content bet.";
+  "Run a free YouTube competitor analysis on any channel and see what is already working: their top videos by views, latest uploads, title angles, engagement signals, and 3 AI-backed patterns you can use for your next content bet.";
 
 const ABOVE_FOLD_BULLETS = [
-  "See the competitor's best-performing videos, not just their newest uploads.",
+  "See the competitor's best-performing videos by views, not just their newest uploads.",
   "Compare historical winners with current publishing direction.",
-  "Find repeatable title and format patterns before you script your next video.",
+  "Find repeatable title, thumbnail, and format patterns before you script your next video.",
 ];
 
 type Card = { Icon: typeof Trophy; title: string; body: string };
@@ -61,7 +61,7 @@ const WHAT_YOU_GET: Card[] = [
   {
     Icon: Trophy,
     title: "Top 10 videos by views",
-    body: "Find the videos that proved demand in the niche. These are the competitor's strongest public signals, useful for topic research and format discovery.",
+    body: "Find the videos that proved demand in the niche, sorted by views. These are the competitor's strongest public signals, useful for topic research and format discovery.",
   },
   {
     Icon: Calendar,
@@ -71,7 +71,7 @@ const WHAT_YOU_GET: Card[] = [
   {
     Icon: Heading,
     title: "Title angles",
-    body: "Each title is classified by angle (how-to, listicle, curiosity, comparison, story, contrarian) so you can spot which formats the channel keeps winning with.",
+    body: "Each title is classified by angle (how-to, listicle, curiosity, comparison, story, contrarian) so you can spot which formats the channel keeps winning with, and what thumbnail promises to pair with them.",
   },
   {
     Icon: BarChart3,
@@ -88,11 +88,11 @@ const WHAT_YOU_GET: Card[] = [
 const HOW_TO_STEPS = [
   {
     title: "Paste a competitor channel in your niche.",
-    body: "Use a public channel that already gets meaningful views in the topic you want to enter or grow.",
+    body: "Use a public channel that already gets meaningful views in the topic you want to enter or grow. Search results and same-niche channels with a similar audience are the best starting points.",
   },
   {
     title: "Scan the top videos by views.",
-    body: "Note repeated topics, formats, promise types, title structures, and audience pains. These are public signals of what works.",
+    body: "Note repeated topics, formats, promise types, title structures, video length, and audience pains. These are public signals of what works.",
   },
   {
     title: "Switch to the latest uploads.",
@@ -100,11 +100,11 @@ const HOW_TO_STEPS = [
   },
   {
     title: "Compare 3-5 competitors before choosing your next topic cluster.",
-    body: "A single channel can be lucky. Patterns that repeat across multiple competitors are stronger evidence of demand.",
+    body: "A single channel can be lucky. Patterns that repeat across multiple competitors are stronger evidence of demand, and the gaps between them show where you can enter.",
   },
   {
     title: "Use the related tools to turn patterns into publish-ready metadata.",
-    body: "Move into the YouTube keyword tool, title scorer, tag extractor, and video audit to build the upload package.",
+    body: "Move into the YouTube keyword tool, title analyzer, tag extractor, and video audit to build the upload package.",
   },
 ];
 
@@ -119,7 +119,7 @@ const USE_CASES: UseCase[] = [
   {
     Icon: Briefcase,
     title: "YouTube SEO specialists",
-    body: "Audit competitor positioning before recommending title, topic, or metadata changes.",
+    body: "Audit competitor positioning before recommending title, topic, or metadata changes, and turn the findings into a plan.",
   },
   {
     Icon: Building2,
@@ -163,28 +163,28 @@ const RELATED_TOOLS = [
 
 const FAQS = [
   {
-    q: "What is a YouTube competitor analysis tool?",
-    a: "A YouTube competitor analysis tool helps you study another channel's public performance signals: top videos, recent uploads, titles, views, engagement, and publishing patterns. This tool turns those signals into a quick content research snapshot so you can plan better topics, titles, and formats.",
+    q: "How do I find my YouTube competitors?",
+    a: "Start with search results for your main topics and channels in the same niche with a similar audience. A YouTube competitor analysis tool helps you study their public performance signals: top videos, recent uploads, titles, views, engagement, and publishing patterns. This tool turns those signals into a quick content research snapshot so you can plan better topics, titles, and formats.",
   },
   {
-    q: "Is this YouTube competitor analyzer free?",
+    q: "Is this YouTube competitor analysis tool free?",
     a: "Yes. You can run 3 competitor analyses per day per IP for free. The limit exists because each uncached lookup uses YouTube Data API quota and AI processing.",
   },
   {
-    q: "What can I learn from a competitor's top videos?",
-    a: "Top videos reveal proven demand. Look for repeated topics, title formulas, formats, audience problems, thumbnail promises, and video lengths. If several competitors win with the same pattern, it may be a strong opportunity for your own channel.",
+    q: "What metrics should I compare in a YouTube competitive analysis?",
+    a: "Compare top videos by views, upload frequency, titles and thumbnails, keywords and tags, video length, and content themes. Top videos reveal proven demand. Look for repeated topics, title formulas, formats, audience problems, thumbnail promises, and video lengths. If several competitors win with the same pattern, it may be a strong opportunity for your own channel.",
   },
   {
     q: "Why compare top videos with latest uploads?",
     a: "Top videos show what worked historically. Latest uploads show where the channel is going now. The difference between the two can reveal pivots, experiments, and new content angles before they become obvious.",
   },
   {
-    q: "Can I use this for YouTube SEO?",
-    a: "Yes. The tool helps with YouTube SEO research by showing which topics and title structures already perform in a niche. Pair it with a YouTube keyword tool, title checker, and tag extractor before publishing.",
+    q: "Can I see another YouTuber's analytics?",
+    a: "No. You can only see public data: subscriber count, video count, views, likes, comments, titles, and publish dates. Private metrics like watch time, click-through rate, retention, and earnings are not available. This YouTube competitor analysis tool does not access YouTube Studio analytics.",
   },
   {
-    q: "Does this show private analytics?",
-    a: "No. The analyzer only uses public channel and video data available through YouTube's official systems. It does not access private YouTube Studio analytics.",
+    q: "What are the best YouTube competitor analysis tools?",
+    a: "The best YouTube competitor analysis tools combine public channel data with video-level signals. This one shows top videos by views, latest uploads, title angles, and AI patterns. Pair it with a keyword tool and tag extractor for a full workflow.",
   },
   {
     q: "What channel formats can I paste?",
@@ -199,8 +199,8 @@ const FAQS = [
     a: "Not on this page yet. YouTube does not expose all video tags for non-owners through the official API. Use the standalone YouTube Tag Extractor for a single video URL.",
   },
   {
-    q: "Do you store the channels I analyze?",
-    a: "Results are cached by channel ID for 24 hours. The tool does not keep a per-user history of who searched for which channel.",
+    q: "How often should I analyze competitors?",
+    a: "Re-run a YouTube competitor analysis when you plan a new topic cluster, and check their latest uploads again before each new topic. Results are cached by channel ID for 24 hours. The tool does not keep a per-user history of who searched for which channel.",
   },
 ];
 
@@ -246,7 +246,7 @@ export default function YouTubeCompetitorAnalyzerPage() {
       <section className="border-t border-gray-100 bg-gray-50/40 py-16 sm:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl font-semibold tracking-tight text-gray-900 sm:text-3xl">
-            Find the YouTube videos your competitors are winning with
+            What a YouTube competitor analysis shows you
           </h2>
           <p className="mt-5 text-base text-gray-700 leading-relaxed">
             Most YouTube SEO tools stop at keywords, tags, or surface-level
@@ -444,7 +444,7 @@ export default function YouTubeCompetitorAnalyzerPage() {
       <section className="border-t border-gray-100 bg-gray-50/40 py-16 sm:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl font-semibold tracking-tight text-gray-900 sm:text-3xl text-center">
-            Frequently asked
+            YouTube competitor analysis FAQ
           </h2>
           <dl className="mt-10 divide-y divide-gray-200 rounded-2xl border border-gray-200 bg-white">
             {FAQS.map((item) => (

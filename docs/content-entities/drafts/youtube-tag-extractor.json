@@ -1,0 +1,229 @@
+{
+  "slug": "youtube-tag-extractor",
+  "model": "deepseek-chat",
+  "keyword": "youtube tag extractor",
+  "usage": {
+    "prompt_tokens": 8582,
+    "completion_tokens": 2439,
+    "total_tokens": 11021,
+    "prompt_tokens_details": {
+      "cached_tokens": 1664
+    },
+    "prompt_cache_hit_tokens": 1664,
+    "prompt_cache_miss_tokens": 6918
+  },
+  "counts": {
+    "before": {
+      "words_approx": 1304,
+      "exact": 7,
+      "per1000": 5.4,
+      "variants": {
+        "free youtube tag extractor": 3,
+        "youtube tags extractor": 0,
+        "extract tags from youtube video": 0,
+        "see any video's tags": 0,
+        "youtube video tag finder": 0,
+        "check youtube video tags": 0
+      }
+    },
+    "after": {
+      "words_approx": 1358,
+      "exact": 12,
+      "per1000": 8.8,
+      "variants": {
+        "free youtube tag extractor": 6,
+        "youtube tags extractor": 0,
+        "extract tags from youtube video": 0,
+        "see any video's tags": 0,
+        "youtube video tag finder": 0,
+        "check youtube video tags": 1
+      }
+    }
+  },
+  "edits": [
+    {
+      "find": "Paste any YouTube video URL to reveal the hidden tags behind it. Use competitor tags to understand the topic map, spot missing keyword angles, and build a cleaner tag list for your next upload.",
+      "replace": "Paste any YouTube video URL into this free YouTube tag extractor to see the tags behind it. Use competitor tags to understand the topic map, spot missing keyword angles, and build a cleaner tag list for your next upload.",
+      "why": "Adds exact keyword to subtitle for 2 uses in first 120 words.",
+      "flags": []
+    },
+    {
+      "find": "YouTube tags are no longer visible on the public video page,\n            which makes competitor research harder than it used to be. But\n            tags can still appear in a video&apos;s public metadata, and\n            they still reveal how the uploader tried to describe the topic\n            to YouTube.",
+      "replace": "YouTube tags are not shown on the watch page, which makes competitor research harder than it used to be. But tags can still appear in a video&apos;s public metadata, and they still reveal how the uploader tried to describe the topic to YouTube.",
+      "why": "Aligns with verified fact that tags are not displayed on watch page; removes 'no longer visible' claim.",
+      "flags": []
+    },
+    {
+      "find": "The YouTube Tag Extractor reads that metadata and gives you\n            the tag list in a clean, copy-friendly view. Use it to\n            inspect a competitor&apos;s video, compare tag choices across\n            several videos, or check whether your own upload uses the\n            right mix of primary terms, alternate wording, and common\n            misspellings.",
+      "replace": "The YouTube Tag Extractor reads that metadata from the official YouTube Data API and gives you the tag list in a clean, copy-friendly view. Use it to inspect a competitor&apos;s video, compare tag choices across several videos, or check whether your own upload uses the right mix of primary terms, alternate wording, and common misspellings.",
+      "why": "Adds entity: public video metadata / YouTube Data API.",
+      "flags": []
+    },
+    {
+      "find": "Frequently asked",
+      "replace": "YouTube tag extractor FAQ",
+      "why": "Adds exact keyword to FAQ heading.",
+      "flags": []
+    },
+    {
+      "find": "Turn extracted tags into better metadata",
+      "replace": "Turn extracted tags into better metadata with these tools",
+      "why": "Keeps CTA heading, adds context.",
+      "flags": []
+    },
+    {
+      "find": "Ready to check a YouTube video&apos;s tags?",
+      "replace": "Ready to check YouTube video tags?",
+      "why": "Reword final CTA to include variant.",
+      "flags": []
+    },
+    {
+      "find": "Paste a video URL and get the hidden tag list in seconds.",
+      "replace": "Paste a video URL and get the tag list in seconds.",
+      "why": "Removes 'hidden' claim per rules.",
+      "flags": []
+    },
+    {
+      "find": "Is this YouTube Tag Extractor free?",
+      "replace": "Is this free YouTube tag extractor free to use?",
+      "why": "Adds variant to FAQ question.",
+      "flags": []
+    },
+    {
+      "find": "Yes. The YouTube Tag Extractor is free to use. There is no signup, no paid account, and no browser extension required.",
+      "replace": "Yes. This free YouTube tag extractor has no signup, no paid account, and no browser extension required.",
+      "why": "Adds variant to FAQ answer.",
+      "flags": []
+    },
+    {
+      "find": "How do I see tags on a YouTube video?",
+      "replace": "How do I see tags on a YouTube video with this extractor?",
+      "why": "Adds core phrase to FAQ question.",
+      "flags": []
+    },
+    {
+      "find": "Paste the video URL into the extractor. The tool checks the public video metadata and shows any tags that are available. You can use regular YouTube URLs, shortened youtu.be links, and Shorts URLs.",
+      "replace": "Paste the video URL into the extractor. The tool checks the public video metadata and shows any tags that are available. You can use regular YouTube URLs, shortened youtu.be links, Shorts URLs, embed links, or an 11-character video ID.",
+      "why": "Adds entity: supported inputs (embed, video ID).",
+      "flags": [
+        "new numbers: 11"
+      ]
+    },
+    {
+      "find": "Can I extract tags from YouTube Shorts?",
+      "replace": "Does the YouTube tag extractor work on Shorts?",
+      "why": "Reword FAQ question to include exact keyword and match search query.",
+      "flags": []
+    },
+    {
+      "find": "Yes. Shorts URLs work the same way. Some Shorts may have fewer tags than long-form videos because many creators rely more on topic, audio, captions, and viewer behavior for Shorts discovery.",
+      "replace": "Yes. Shorts URLs work the same way. Shorts carry tags too, though some may have fewer tags than long-form videos because many creators rely more on topic, audio, captions, and viewer behavior for Shorts discovery.",
+      "why": "Adds entity: YouTube Shorts carry tags.",
+      "flags": []
+    },
+    {
+      "find": "Do YouTube tags still help with SEO?",
+      "replace": "Do YouTube tags still matter for SEO?",
+      "why": "Reword FAQ question to match search query.",
+      "flags": []
+    },
+    {
+      "find": "Tags have a limited role in YouTube SEO. They are useful for clarifying the topic, alternate spellings, acronyms, and misspellings, but they are much less important than the title, thumbnail, description, and viewer engagement signals.",
+      "replace": "Tags play a minimal role in discovery, but they can help when content is commonly misspelled. They are useful for clarifying the topic, alternate spellings, and acronyms, but they are much less important than the title, thumbnail, description, and viewer engagement signals.",
+      "why": "Aligns with verified fact about tags playing a minimal role.",
+      "flags": []
+    },
+    {
+      "find": "Should I copy competitor tags exactly?",
+      "replace": "Should I copy a competitor&apos;s YouTube tags?",
+      "why": "Reword FAQ question to match search query.",
+      "flags": []
+    },
+    {
+      "find": "No. Use competitor tags as research, not as a list to paste blindly. Keep only tags that accurately describe your own video. Copying unrelated tags can look like keyword stuffing or misleading metadata.",
+      "replace": "No. Use competitor tags as research, not as a list to paste blindly. Keep only tags that accurately describe your own video, and skip their branded tags. Copying unrelated tags can look like keyword stuffing or misleading metadata.",
+      "why": "Adds entity: skip branded tags.",
+      "flags": []
+    },
+    {
+      "find": "Why does a video show no tags?",
+      "replace": "Why does a YouTube video show no tags?",
+      "why": "Adds variant to FAQ question.",
+      "flags": []
+    },
+    {
+      "find": "The uploader may not have added tags, YouTube may not expose the metadata for that video, the video may be region-limited, or the page may return limited data. A \"no tags\" result does not always mean the tool failed.",
+      "replace": "Tags are optional, so the uploader may not have added any. YouTube may not expose the metadata for that video, the video may be region-limited, or the page may return limited data. A \"no tags\" result does not always mean the tool failed.",
+      "why": "Adds entity: videos with no tags, tags are optional.",
+      "flags": []
+    },
+    {
+      "find": "YouTube allows up to 500 characters total in the tag field, including commas and spaces. Most videos do better with a focused set of accurate tags than with a stuffed list of weak variations.",
+      "replace": "snippet.tags[] has a maximum total length of 500 characters, including commas and spaces. Most videos do better with a focused set of accurate tags than with a stuffed list of weak variations.",
+      "why": "Aligns with verified fact wording.",
+      "flags": []
+    },
+    {
+      "find": "What is the difference between Tag Extractor and Tag Generator?",
+      "replace": "What is the difference between the YouTube tag extractor and the tag generator?",
+      "why": "Adds exact keyword to FAQ question.",
+      "flags": []
+    },
+    {
+      "find": "Tag Extractor pulls tags from an existing YouTube video. Tag Generator creates new tag ideas from your topic. Use Extractor for competitor research, then use Generator to build a cleaner list for your own upload.",
+      "replace": "The YouTube tag extractor pulls tags from an existing YouTube video. The Tag Generator creates new tag ideas from your topic. Use the extractor for competitor research, then use the generator to build a cleaner list for your own upload.",
+      "why": "Adds exact keyword to FAQ answer.",
+      "flags": []
+    },
+    {
+      "find": "Is extracting YouTube tags allowed?",
+      "replace": "Is it allowed to see other YouTubers&apos; tags?",
+      "why": "Reword FAQ question to match search query.",
+      "flags": []
+    },
+    {
+      "find": "The tool reads public metadata from public videos. Use the results responsibly: study how creators describe their videos, but do not add unrelated or misleading tags to your own uploads.",
+      "replace": "The tool reads public metadata from public videos via the official YouTube Data API. Use the results responsibly: study how creators describe their videos, but do not add unrelated or misleading tags to your own uploads.",
+      "why": "Adds entity: YouTube Data API trust.",
+      "flags": []
+    }
+  ],
+  "rejected": [
+    {
+      "find": "See the tags YouTube does not show in the interface",
+      "replace": "How to see tags on a YouTube video",
+      "why": "Reword H2 to include a variant and match search query.",
+      "reason": "find occurs 2 times"
+    },
+    {
+      "find": "What this tool helps you find",
+      "replace": "What the YouTube tag extractor helps you find",
+      "why": "Adds exact keyword to H2.",
+      "reason": "find occurs 2 times"
+    },
+    {
+      "find": "How to use extracted tags",
+      "replace": "How to use tags you extract from a YouTube video",
+      "why": "Reword H2 to include a variant.",
+      "reason": "find occurs 2 times"
+    },
+    {
+      "find": "What to copy, what to ignore",
+      "replace": "What to copy from competitor tags, what to ignore",
+      "why": "Reword H2 to include core phrase.",
+      "reason": "find occurs 2 times"
+    },
+    {
+      "find": "Do YouTube tags still matter in 2026?",
+      "replace": "Do YouTube tags still matter for SEO?",
+      "why": "Reword H2 to match search query.",
+      "reason": "find occurs 2 times"
+    },
+    {
+      "find": "How the extractor works",
+      "replace": "How the YouTube tag extractor works",
+      "why": "Adds exact keyword to H2.",
+      "reason": "find occurs 2 times"
+    }
+  ]
+}

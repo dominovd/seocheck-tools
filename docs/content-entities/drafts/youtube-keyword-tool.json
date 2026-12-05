@@ -1,0 +1,171 @@
+{
+  "slug": "youtube-keyword-tool",
+  "model": "deepseek-chat",
+  "keyword": "youtube keyword tool",
+  "usage": {
+    "prompt_tokens": 7605,
+    "completion_tokens": 1502,
+    "total_tokens": 9107,
+    "prompt_tokens_details": {
+      "cached_tokens": 1664
+    },
+    "prompt_cache_hit_tokens": 1664,
+    "prompt_cache_miss_tokens": 5941
+  },
+  "counts": {
+    "before": {
+      "words_approx": 1125,
+      "exact": 10,
+      "per1000": 8.9,
+      "variants": {
+        "free youtube keyword tool": 1,
+        "youtube keyword research tool": 1,
+        "youtube keyword generator": 3,
+        "youtube keyword search volume": 0,
+        "youtube keyword research": 7,
+        "keywords for youtube videos": 1
+      }
+    },
+    "after": {
+      "words_approx": 1286,
+      "exact": 14,
+      "per1000": 10.9,
+      "variants": {
+        "free youtube keyword tool": 4,
+        "youtube keyword research tool": 2,
+        "youtube keyword generator": 3,
+        "youtube keyword search volume": 2,
+        "youtube keyword research": 7,
+        "keywords for youtube videos": 2
+      }
+    }
+  },
+  "edits": [
+    {
+      "find": "Find what people are searching for on YouTube. Enter a seed keyword and get keyword ideas, autocomplete suggestions, long-tail topics, questions, comparisons, and video angles.",
+      "replace": "Find what people are searching for on YouTube. This free YouTube keyword tool turns a seed keyword into keyword ideas, autocomplete suggestions, long-tail topics, questions, comparisons, and video angles.",
+      "why": "Second keyword use in first 120 words, adds 'free youtube keyword tool' variant.",
+      "flags": []
+    },
+    {
+      "find": "title: \"Keyword ideas\",\n    body: \"Find YouTube search terms related to your seed topic.\",",
+      "replace": "title: \"Keyword ideas\",\n    body: \"Find YouTube search terms related to your seed topic, from broad phrases to long-tail keywords.\",",
+      "why": "Covers seed to long-tail entity.",
+      "flags": []
+    },
+    {
+      "find": "body: \"Use YouTube's own search suggestions to discover what viewers are typing.\",",
+      "replace": "body: \"YouTube autocomplete is the main seed source: use YouTube's own search suggestions to discover what viewers are typing.\",",
+      "why": "Covers YouTube autocomplete entity.",
+      "flags": []
+    },
+    {
+      "find": "body: \"Compare keyword ideas across audience regions to find local gaps and content angles.\",",
+      "replace": "body: \"Compare keyword ideas across audience regions to find content gaps and local angles.\",",
+      "why": "Covers content gaps entity.",
+      "flags": []
+    },
+    {
+      "find": "title: \"Enter a seed keyword\",",
+      "replace": "title: \"Enter a seed keyword in the keyword tool\",",
+      "why": "Heading with core phrase.",
+      "flags": []
+    },
+    {
+      "find": "body: \"Use expanded variants to find more specific phrases, questions, comparisons, and niche topics that many creators miss.\",",
+      "replace": "body: \"Use expanded variants to turn one seed keyword into long-tail keywords: more specific phrases, questions, comparisons, and niche topics that many creators miss.\",",
+      "why": "Covers seed to long-tail entity, variant use.",
+      "flags": []
+    },
+    {
+      "find": "body: 'Use questions for tutorials, comparisons for review videos, \"best\" searches for list videos, and long-tail phrases for focused uploads.',",
+      "replace": "body: 'Use questions for tutorials, comparisons for review videos, \"best\" searches for list videos, and long-tail phrases for focused uploads. Then place the keywords in the title, description, tags, hashtags, chapters, and captions.',",
+      "why": "Covers where to place keywords entity.",
+      "flags": []
+    },
+    {
+      "find": "\"Use keywords naturally in titles and descriptions. Put the main phrase where it helps clarity. Avoid repeating the same keyword unnaturally.\",",
+      "replace": "\"Use keywords naturally in titles and descriptions. Put the main phrase where it helps clarity. Avoid repeating the same keyword unnaturally. Tags play a minimal role in discovery, so title, thumbnail and description matter more.\",",
+      "why": "Covers where to place keywords and verified tags fact.",
+      "flags": []
+    },
+    {
+      "find": "About the YouTube Keyword Tool",
+      "replace": "About this free YouTube keyword tool",
+      "why": "Heading with variant.",
+      "flags": []
+    },
+    {
+      "find": "It does not replace paid keyword research tools with search\n            volume, CPC, or rank tracking. Instead, it gives fast\n            YouTube-native keyword ideas you can use for content planning,\n            titles, tags, descriptions, and topic clusters.",
+      "replace": "It does not show YouTube keyword search volume, CPC, or rank tracking, because YouTube publishes no per-keyword volume. Instead, it gives fast YouTube-native keyword ideas you can use for content planning, titles, tags, descriptions, and topic clusters.",
+      "why": "Covers search volume entity with honest data-source wording.",
+      "flags": []
+    },
+    {
+      "find": "How creators use YouTube keyword research",
+      "replace": "How creators use a YouTube keyword research tool",
+      "why": "Heading with variant.",
+      "flags": []
+    },
+    {
+      "find": "body: \"Use keyword suggestions to choose topics people already search for instead of guessing from scratch.\",",
+      "replace": "body: \"Use keyword suggestions to choose video topic ideas people already search for instead of guessing from scratch.\",",
+      "why": "Covers video topic ideas entity.",
+      "flags": []
+    },
+    {
+      "find": "Frequently asked",
+      "replace": "YouTube keyword tool FAQ",
+      "why": "FAQ heading with keyword.",
+      "flags": []
+    },
+    {
+      "find": "q: \"Where do the keyword suggestions come from?\",\n    a: \"The suggestions are based on YouTube autocomplete-style keyword ideas. These are useful because they reflect how viewers phrase searches on YouTube.\",",
+      "replace": "q: \"Where do the keyword suggestions come from?\",\n    a: \"The suggestions are based on YouTube autocomplete-style keyword ideas. These are useful because they reflect how viewers phrase searches on YouTube. YouTube keywords also differ from Google keywords: viewers search YouTube with how-to, review and entertainment intent.\",",
+      "why": "Covers YouTube vs Google keywords entity.",
+      "flags": []
+    },
+    {
+      "find": "q: \"Why doesn't this show search volume?\",\n    a: \"This tool focuses on YouTube-native keyword discovery rather than estimated search volume. Paid SEO platforms may estimate volume, but autocomplete-style suggestions are useful for finding real phrasing and content angles.\",",
+      "replace": "q: \"How do I see YouTube keyword search volume?\",\n    a: \"YouTube publishes no per-keyword search volume. This tool focuses on YouTube-native keyword discovery rather than estimated volume. Paid SEO platforms may estimate volume, but autocomplete-style suggestions are useful for finding real phrasing and content angles.\",",
+      "why": "FAQ question with variant, covers search volume entity.",
+      "flags": []
+    },
+    {
+      "find": "q: \"Does audience region matter?\",",
+      "replace": "q: \"How does this compare with the YouTube Studio Trends tab?\",\n    a: \"YouTube Studio > Analytics > Trends tab shows top searches based on your audience and saves over the last 28 days, breakout videos, and content gaps for Shorts. Some Trends insights are limited to certain countries, languages and devices. This keyword tool works from autocomplete-style suggestions for any seed you type, so the two complement each other.\",\n  },\n  {\n    q: \"Does audience region matter?\",",
+      "why": "New FAQ comparing with Trends tab using verified facts.",
+      "flags": [
+        "new numbers: 28"
+      ]
+    },
+    {
+      "find": "q: \"Can I use this as a YouTube keyword generator?\",",
+      "replace": "q: \"Can I use this free YouTube keyword tool as a YouTube keyword generator?\",",
+      "why": "FAQ question with variants.",
+      "flags": []
+    },
+    {
+      "find": "q: \"How should I use keywords in a YouTube title?\",\n    a: \"Use the main keyword naturally if it helps viewers understand the video. The title should still sound human, specific, and clickable. Do not stuff multiple keyword variations into one title.\",",
+      "replace": "q: \"Where do I put keywords for YouTube videos?\",\n    a: \"Use the main keyword naturally in the title, description, tags, hashtags, chapters, and captions. The title should still sound human, specific, and clickable. Do not stuff multiple keyword variations into one title. The title max is 100 characters and the description max is 5,000 characters.\",",
+      "why": "FAQ question with variant, covers where to place keywords entity.",
+      "flags": [
+        "new numbers: 100, 5,000"
+      ]
+    },
+    {
+      "find": "Ready to find YouTube keywords?",
+      "replace": "Ready to run the YouTube keyword tool?",
+      "why": "Final CTA heading with keyword.",
+      "flags": []
+    }
+  ],
+  "rejected": [
+    {
+      "find": "YouTube keyword research tips",
+      "replace": "YouTube keyword research tips for the keyword tool",
+      "why": "Heading with keyword and core phrase.",
+      "reason": "find occurs 2 times"
+    }
+  ]
+}

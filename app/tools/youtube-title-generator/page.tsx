@@ -27,7 +27,7 @@ export const metadata = buildMetadata({
 });
 
 const HERO_SUBTITLE =
-  "Generate 10 click-worthy YouTube title ideas for any video topic. Pick a style, compare angles, and copy a title built for search, browse, and suggested videos.";
+  "Generate 10 click-worthy YouTube title ideas for any video topic. This free YouTube title generator lets you pick a style, compare angles, and copy a title built for search, browse, and suggested videos.";
 
 type Card = { Icon: typeof ListChecks; title: string; body: string };
 
@@ -45,12 +45,12 @@ const WHAT_YOU_GET: Card[] = [
   {
     Icon: Search,
     title: "SEO-ready phrasing",
-    body: "Work your main topic into the title naturally without keyword stuffing.",
+    body: "Work your main keyword early in the title naturally, without keyword stuffing.",
   },
   {
     Icon: MousePointerClick,
     title: "Click-focused options",
-    body: "Get titles that lead with value, tension, specificity, or a clear viewer outcome.",
+    body: "Get catchy YouTube titles that lead with value, tension, specificity, or a clear viewer outcome.",
   },
   {
     Icon: Smartphone,
@@ -79,7 +79,7 @@ const HOW_TO_STEPS = [
   },
   {
     title: "Choose the honest title, not just the loudest one",
-    body: "The best YouTube title makes a clear promise the video actually delivers. Clickbait can raise CTR once, but it hurts retention and trust.",
+    body: "The best YouTube title makes a clear promise the video actually delivers. Misleading clickbait can raise impressions CTR once, but it hurts retention and trust, and YouTube's spam policy prohibits it.",
   },
   {
     title: "Check the title before publishing",
@@ -88,13 +88,14 @@ const HOW_TO_STEPS = [
 ];
 
 const SEO_TIPS = [
-  "Put the main topic early. The first few words matter most in search results, browse feeds, and suggested videos.",
+  "Put the main keyword early. The first few words matter most in search results, browse feeds, and suggested videos.",
   'Use the viewer outcome. "How to edit faster in Premiere Pro" is stronger than "Premiere Pro tutorial" because it promises a result.',
   'Add specificity. Numbers, timeframes, audiences, and constraints make titles feel more concrete: "after 30 days," "for beginners," "under $500."',
-  "Match the thumbnail. The title and thumbnail should create one clear idea together. Do not repeat the exact same words in both.",
+  "Match the thumbnail. The title and thumbnail should create one clear promise together. Do not repeat the exact same words in both.",
   "Avoid empty curiosity. Curiosity works when the video delivers. Vague titles may get clicks but can hurt retention.",
-  "Keep most titles readable. Many YouTube titles work best around 40-70 characters, but clarity matters more than hitting an exact length.",
+  "Respect the 100-character limit. Video titles can be up to 100 characters, and clarity matters more than filling that space.",
   "Use keywords naturally. Include the search phrase if it fits, but do not stuff the title with repeated keywords.",
+  "Match search intent or curiosity. Search-driven videos need the query in the title; browse and suggested traffic can lean on curiosity instead.",
 ];
 
 const TOPIC_TIPS = [
@@ -176,15 +177,15 @@ const FAQS = [
   },
   {
     q: "Should I always pick the most clickable title?",
-    a: "No. Pick the most accurate clickable title. A title that overpromises may get clicks but can hurt retention, satisfaction, and long-term channel trust.",
+    a: "No. Pick the most accurate clickable title. A title that overpromises may get clicks but can hurt retention, satisfaction, and long-term channel trust. YouTube's spam policy prohibits maliciously misleading titles meant to trick viewers.",
   },
   {
     q: "How long should a YouTube title be?",
-    a: "Many YouTube titles work well around 40-70 characters because they are easier to scan and less likely to feel bloated. But the best length depends on clarity. A shorter title that communicates the idea is better than a long title stuffed with keywords.",
+    a: "Video titles can be up to 100 characters. Clarity matters more than filling that space, so a shorter title that communicates the idea is better than a long title stuffed with keywords.",
   },
   {
-    q: "Does a YouTube title help SEO?",
-    a: "Yes. The title is one of the clearest signals YouTube and viewers use to understand the video. A good YouTube SEO title includes the topic naturally, matches search intent, and gives viewers a reason to click.",
+    q: "How do I optimize a YouTube title for SEO?",
+    a: "Put the main keyword early, match the search intent, and give viewers a reason to click. Title, thumbnail and description are more important metadata for discovery than tags, so a clear YouTube SEO title does more for discovery than a long tag list.",
   },
   {
     q: "Can I use the generated titles commercially?",
@@ -197,6 +198,10 @@ const FAQS = [
   {
     q: "Which AI model powers this?",
     a: "The tool uses an AI model to generate title ideas from your topic and selected style. The goal is to produce useful, copy-ready options while keeping the workflow fast and simple.",
+  },
+  {
+    q: "Can I change a YouTube title after publishing?",
+    a: "Yes. You can edit the title in YouTube Studio at any time, and you can A/B test up to 3 titles or thumbnails on desktop with advanced features. The test is not for Shorts and can take up to 2 weeks.",
   },
 ];
 
@@ -437,7 +442,7 @@ export default function YouTubeTitleGeneratorPage() {
       <section className="border-t border-gray-100 bg-gray-50/40 py-20 sm:py-24">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl font-semibold tracking-tight text-gray-900 sm:text-4xl">
-            Ready to generate YouTube titles?
+            Ready to try the free YouTube title generator?
           </h2>
           <p className="mt-4 text-base text-gray-600 sm:text-lg leading-relaxed">
             Enter your video topic and get 10 free AI YouTube title ideas in

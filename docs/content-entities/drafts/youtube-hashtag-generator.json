@@ -1,0 +1,227 @@
+{
+  "slug": "youtube-hashtag-generator",
+  "model": "deepseek-chat",
+  "keyword": "youtube hashtag generator",
+  "usage": {
+    "prompt_tokens": 8800,
+    "completion_tokens": 2110,
+    "total_tokens": 10910,
+    "prompt_tokens_details": {
+      "cached_tokens": 1664
+    },
+    "prompt_cache_hit_tokens": 1664,
+    "prompt_cache_miss_tokens": 7136
+  },
+  "counts": {
+    "before": {
+      "words_approx": 1075,
+      "exact": 6,
+      "per1000": 5.6,
+      "variants": {
+        "free youtube hashtag generator": 2,
+        "ai youtube hashtag generator": 1,
+        "generate youtube hashtags": 0,
+        "youtube hashtags for shorts": 0,
+        "hashtags for youtube videos": 1,
+        "youtube hashtag and tag generator": 0
+      }
+    },
+    "after": {
+      "words_approx": 1242,
+      "exact": 10,
+      "per1000": 8.1,
+      "variants": {
+        "free youtube hashtag generator": 5,
+        "ai youtube hashtag generator": 2,
+        "generate youtube hashtags": 1,
+        "youtube hashtags for shorts": 0,
+        "hashtags for youtube videos": 1,
+        "youtube hashtag and tag generator": 1
+      }
+    }
+  },
+  "edits": [
+    {
+      "find": "\"Enter your video topic and get relevant YouTube hashtags for videos and Shorts. Pick the best 3 visible hashtags for your description, plus extra niche options if you want broader coverage.\"",
+      "replace": "\"This free YouTube hashtag generator turns your video topic into relevant hashtags for videos and Shorts. Pick the best 3 visible hashtags for your description, plus extra niche options if you want broader coverage.\"",
+      "why": "Second exact use in the first 120 words (subtitle).",
+      "flags": []
+    },
+    {
+      "find": "\"Top 3 picked for the slot YouTube displays above the title.\"",
+      "replace": "\"Top 3 picked for the slot YouTube displays above the title, out of the hashtags in the description.\"",
+      "why": "Covers the up-to-three-by-the-title entity with the verified fact.",
+      "flags": []
+    },
+    {
+      "find": "This YouTube Hashtag Generator takes your video topic and\n            creates relevant hashtags for the visible part of your\n            metadata.",
+      "replace": "This AI YouTube hashtag generator takes your video topic and\n            creates relevant hashtags for the visible part of your\n            metadata.",
+      "why": "Variant 'ai youtube hashtag generator' in body.",
+      "flags": []
+    },
+    {
+      "find": "YouTube may display up to 3 hashtags above the video title.\n            Those are the hashtags viewers actually see before they open\n            or watch the video.",
+      "replace": "Out of the hashtags in the description, up to three considered\n            most engaging appear by the video title. All of them still\n            show in the description, but those three are what viewers see\n            before they open or watch the video.",
+      "why": "Aligns with the verified fact and covers the visible-payoff entity.",
+      "flags": []
+    },
+    {
+      "find": "Use the Hashtag Generator for visible hashtags. Use the{\" \"}",
+      "replace": "Use this hashtag generator for visible hashtags. Use the{\" \"}",
+      "why": "Core phrase use in body.",
+      "flags": []
+    },
+    {
+      "find": "YouTube allows up to 15 hashtags across the title and\n            description. If you use more than 15, YouTube may ignore all\n            hashtags on the video.",
+      "replace": "If a video or playlist has more than 60 hashtags, YouTube\n            ignores each hashtag on that content. That is the only hard\n            limit, and going over it voids every hashtag at once.",
+      "why": "Replaces the unverified 15-hashtag claim with the official 60 rule.",
+      "flags": [
+        "new numbers: 60"
+      ]
+    },
+    {
+      "find": "In practice, most videos should use 3 to 5 relevant hashtags:",
+      "replace": "In practice, 3 to 5 relevant hashtags cover most videos. A good\n            set mixes broad and niche hashtags:",
+      "why": "Covers recommended count and broad vs niche entities.",
+      "flags": []
+    },
+    {
+      "find": "Do not add hashtags that do not match the video. Unrelated\n            trending hashtags can make the metadata look misleading.",
+      "replace": "Do not add hashtags that do not match the video. Too many\n            hashtags, misleading or unrelated hashtags, or plain\n            descriptive tags in the description can lead to removal from\n            uploads or search.",
+      "why": "Covers the misleading-hashtag policy entity with verified wording.",
+      "flags": []
+    },
+    {
+      "find": "Shorts often rely on hashtags more than long-form videos\n            because they give the short clip quick topical context.",
+      "replace": "Shorts often rely on hashtags more than long-form videos\n            because they give the short clip quick topical context.\n            Videos uploaded after Oct 15, 2024 with a square or vertical\n            aspect ratio up to three minutes long are categorized as\n            Shorts.",
+      "why": "Covers the Shorts entity with the verified fact.",
+      "flags": [
+        "new numbers: 15, 2024"
+      ]
+    },
+    {
+      "find": "\"Keep the total under 15 hashtags.\",",
+      "replace": "\"Keep the total well under 60 hashtags, since more than 60 voids all of them.\",",
+      "why": "Removes the unverified 15 limit from the steps.",
+      "flags": [
+        "new numbers: 60"
+      ]
+    },
+    {
+      "find": "Frequently asked",
+      "replace": "YouTube hashtag generator FAQ",
+      "why": "FAQ heading with the exact keyword.",
+      "flags": []
+    },
+    {
+      "find": "\"Yes. The tool is free to use with a daily fair-use limit. There is no signup or paid account required.\"",
+      "replace": "\"Yes. This free YouTube hashtag generator has a daily fair-use limit of 15 generations per IP. There is no signup or paid account required.\"",
+      "why": "FAQ answer with the keyword and the real limit.",
+      "flags": [
+        "new numbers: 15"
+      ]
+    },
+    {
+      "find": "\"Most creators put hashtags at the end of the description. You can also place them in the title, but that can make the title look cluttered. YouTube may display up to 3 hashtags above the video title.\"",
+      "replace": "\"Most creators put hashtags at the end of the description. To add one, type # in the title or description and YouTube suggests hashtags as you type. Hashtags in the title or description link to a results page of other content using that hashtag. Up to three of the description hashtags appear by the video title.\"",
+      "why": "Covers description vs title placement and the hashtag results page entities.",
+      "flags": []
+    },
+    {
+      "find": "\"Use 3 to 5 strong hashtags for most videos. YouTube allows up to 15, but if you go beyond 15, YouTube may ignore all hashtags on the video.\"",
+      "replace": "\"Use 3 to 5 strong hashtags for most videos. If a video or playlist has more than 60 hashtags, YouTube ignores each hashtag on that content, so a small set is safer than a long list.\"",
+      "why": "Fixes the count FAQ with the verified 60 rule.",
+      "flags": [
+        "new numbers: 60"
+      ]
+    },
+    {
+      "find": "\"YouTube limits the visible hashtag display above the title. Extra hashtags can still exist in the description, but the first 3 are the most visible and should be chosen carefully.\"",
+      "replace": "\"Out of the hashtags in the description, up to three considered most engaging appear by the video title. The rest still show in the description, but those three are the most visible and should be chosen carefully.\"",
+      "why": "Aligns the answer with the verified fact.",
+      "flags": []
+    },
+    {
+      "find": "\"Use #shorts when the video is actually a YouTube Short. Do not add it to regular long-form videos just to chase Shorts traffic.\"",
+      "replace": "\"Use #shorts when the video is actually a YouTube Short. Videos uploaded after Oct 15, 2024 with a square or vertical aspect ratio up to three minutes long are categorized as Shorts. Do not add the tag to regular long-form videos just to chase Shorts traffic.\"",
+      "why": "Covers the Shorts entity in the FAQ.",
+      "flags": [
+        "new numbers: 15, 2024"
+      ]
+    },
+    {
+      "find": "\"Tags are hidden metadata entered in YouTube Studio. Hashtags are visible clickable labels placed in the title or description. Use tags for metadata support and hashtags for visible topic labels.\"",
+      "replace": "\"Tags are hidden metadata entered in YouTube Studio and are not displayed on the watch page. Hashtags are visible clickable labels placed in the title or description. Tags play a minimal role in discovery, so use hashtags for visible topic labels.\"",
+      "why": "Covers tags vs hashtags entity with verified facts.",
+      "flags": []
+    },
+    {
+      "find": "\"No. Use only hashtags that accurately describe the video. Misleading hashtags can hurt trust and may trigger YouTube's misleading-metadata enforcement.\"",
+      "replace": "\"No. Use only hashtags that accurately describe the video. Misleading or unrelated hashtags can lead to removal from uploads or search.\"",
+      "why": "Uses the verified policy wording.",
+      "flags": []
+    },
+    {
+      "find": "\"Use a mix. One broad hashtag can help categorize the video, but specific niche hashtags are usually more useful for relevance. The top 3 should make the topic clear at a glance.\"",
+      "replace": "\"Use a mix. One broad hashtag can help categorize the video, but niche and long-tail hashtags are usually more useful for relevance. The top 3 should make the topic clear at a glance.\"",
+      "why": "Covers broad vs niche entity.",
+      "flags": []
+    },
+    {
+      "find": "\"Yes. Enter the Shorts topic and include that it is a Short if relevant. The tool can generate Shorts-friendly hashtags alongside normal topic hashtags.\"",
+      "replace": "\"Yes. Enter the Shorts topic and include that it is a Short if relevant. This YouTube hashtag and tag generator can produce Shorts-friendly hashtags alongside normal topic hashtags.\"",
+      "why": "Variant 'youtube hashtag and tag generator' in FAQ.",
+      "flags": []
+    },
+    {
+      "find": "Ready to pick your top 3 hashtags?",
+      "replace": "Ready to generate YouTube hashtags?",
+      "why": "Final CTA heading with the keyword.",
+      "flags": []
+    },
+    {
+      "find": "Enter a video or Shorts topic and get a relevant hashtag mix\n            in seconds.",
+      "replace": "Enter a video or Shorts topic and this free YouTube hashtag\n            generator returns a relevant hashtag mix in seconds.",
+      "why": "Variant 'free youtube hashtag generator' in final CTA.",
+      "flags": []
+    }
+  ],
+  "rejected": [
+    {
+      "find": "Generate visible hashtags for YouTube videos and Shorts",
+      "replace": "How the YouTube hashtag generator works",
+      "why": "H2 with the exact keyword.",
+      "reason": "find occurs 2 times"
+    },
+    {
+      "find": "Why the top 3 hashtags matter most",
+      "replace": "Why the top 3 hashtags show by the video title",
+      "why": "Heading with core phrase and title-display entity.",
+      "reason": "find occurs 2 times"
+    },
+    {
+      "find": "Hashtags vs tags on YouTube",
+      "replace": "Hashtags vs tags: what goes where",
+      "why": "Heading with core phrase.",
+      "reason": "find occurs 2 times"
+    },
+    {
+      "find": "How many YouTube hashtags should you use?",
+      "replace": "How many hashtags for YouTube videos should you use?",
+      "why": "Heading with variant 'hashtags for youtube videos'.",
+      "reason": "find occurs 2 times"
+    },
+    {
+      "find": "YouTube Shorts hashtags",
+      "replace": "YouTube hashtags for Shorts",
+      "why": "Heading with variant 'youtube hashtags for shorts'.",
+      "reason": "find occurs 2 times"
+    },
+    {
+      "find": "How to use the generated hashtags",
+      "replace": "How to use the YouTube hashtag generator",
+      "why": "How-to H2 with the exact keyword.",
+      "reason": "find occurs 2 times"
+    }
+  ]
+}

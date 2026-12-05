@@ -28,35 +28,35 @@ export const metadata = buildMetadata({
 });
 
 const HERO_SUBTITLE =
-  "Paste any YouTube video URL to check its SEO audit, metadata, title, description, tags, hashtags, and chapters, then see what to fix first.";
+  "Run a free YouTube video audit on any public URL. Check the title, description, tags, hashtags, and chapters, then see what to fix first.";
 
 type Card = { Icon: typeof Gauge; title: string; body: string };
 
 const WHAT_YOU_GET: Card[] = [
   {
     Icon: Gauge,
-    title: "Overall video audit summary",
+    title: "Overall YouTube video audit summary",
     body: "See at a glance how many editorial issues were flagged across the video package.",
   },
   {
     Icon: Heading,
-    title: "Title audit",
-    body: "Check whether the title is clear, specific, clickable, and not too long.",
+    title: "Title check",
+    body: "Check whether the title is clear, specific, clickable, and within the 100-character limit. < and > are not allowed.",
   },
   {
     Icon: FileText,
     title: "Description audit",
-    body: "Find thin descriptions, missing context, weak hooks, and missing calls to action.",
+    body: "Find thin descriptions, missing context, weak hooks, and missing calls to action. The description limit is 5,000 characters.",
   },
   {
     Icon: Hash,
     title: "Tags and hashtags check",
-    body: "See whether tags and hashtags are relevant, useful, and not overstuffed.",
+    body: "See whether tags and hashtags are relevant and not overstuffed. Tags share a 500-character budget, and up to 3 hashtags show by the title.",
   },
   {
     Icon: Bookmark,
     title: "Chapters check",
-    body: "Check whether the video uses helpful timestamps when the format benefits from them.",
+    body: "Check whether the video uses helpful timestamps when the format benefits from them. Chapters need a 00:00 start and at least 3 timestamps.",
   },
   {
     Icon: Wrench,
@@ -80,11 +80,11 @@ const HOW_TO_STEPS = [
   },
   {
     title: "Fix the weakest field first",
-    body: "Do not rewrite everything at once. Start with the field that has the most flagged signals or clearest issue.",
+    body: "Do not rewrite everything at once. Start with the field that has the clearest issue.",
   },
   {
     title: "Re-run the audit after edits",
-    body: "After updating metadata in YouTube Studio, audit the video again to see whether the package improved.",
+    body: "After updating metadata in YouTube Studio, run the YouTube video audit again to see whether the package improved.",
   },
 ];
 
@@ -182,28 +182,28 @@ const RELATED_TOOLS = [
 
 const FAQS = [
   {
-    q: "What is a YouTube Video Audit?",
-    a: "A YouTube Video Audit checks one public video and surfaces editorial signals across its upload package: title, description, tags, hashtags, and chapters. It helps you find weak metadata fields and decide what to fix first.",
+    q: "What does a YouTube video audit check?",
+    a: "A YouTube video audit checks one public video and surfaces editorial signals across its upload package: title, description, tags, hashtags, and chapters. It helps you find weak metadata fields and decide what to fix first.",
   },
   {
-    q: "Is this a YouTube video SEO checker?",
-    a: "Yes. The tool works as a free YouTube video SEO checker. It reviews the metadata and packaging signals that help YouTube and viewers understand what the video is about.",
+    q: "Is this YouTube video SEO checker free?",
+    a: "Yes. The tool is a free YouTube video SEO checker with no signup. It reviews the metadata and packaging signals that help YouTube and viewers understand what the video is about.",
   },
   {
     q: "How does the audit work?",
     a: "The audit runs editorial checks across title, description, chapters, tags, and hashtags. Each check flags a specific signal (bad / warning / good) with an actionable note so you know exactly what to fix. No composite numeric score is produced.",
   },
   {
-    q: "What does the audit actually check?",
-    a: "It checks title length and clarity, description quality, tag relevance, hashtag use, and whether chapters are present and useful. It also points you to the right fix-it tool for each weak field.",
+    q: "How long should a YouTube title and description be?",
+    a: "A video title can be up to 100 characters, and < and > are not allowed. A description can be up to 5,000 characters. The YouTube video audit flags a title or description that is too long or too thin, then points you to the right fix-it tool.",
   },
   {
     q: "Does it work on private or unlisted videos?",
     a: "The audit works on public videos that can be accessed through YouTube's public data. Private videos are not available. Unlisted video support depends on whether the video data can be fetched publicly.",
   },
   {
-    q: "Can I audit a competitor's video?",
-    a: "Yes. You can paste any public YouTube video URL. This is useful for studying competitor metadata, title patterns, tags, and chapters.",
+    q: "Can I audit a YouTube video I do not own?",
+    a: "Yes. You can audit a YouTube video you do not own as long as it is public. Paste the URL to study competitor metadata, title patterns, tags, and chapters.",
   },
   {
     q: "Why doesn't it audit the thumbnail?",
@@ -214,8 +214,8 @@ const FAQS = [
     a: "Views and engagement measure performance after publishing. Video Audit focuses on the upload package you can edit directly. For channel-level patterns and growth signals, use Channel Audit.",
   },
   {
-    q: "Can this improve my YouTube SEO?",
-    a: "The audit can show what to improve, but it does not guarantee views. Fixing weak titles, thin descriptions, missing chapters, or poor tags can make the video easier to understand and more competitive.",
+    q: "Does the YouTube video SEO checker give a score?",
+    a: "No. Some tools show a 0-100 SEO score. This YouTube video audit gives checks and fixes instead: each field is flagged with a note on what to change. It can show what to improve, but it does not guarantee views.",
   },
   {
     q: "Does this use the YouTube Data API?",
@@ -227,7 +227,7 @@ const FAQS = [
   },
   {
     q: "What is the difference between Video Audit and Channel Audit?",
-    a: "Video Audit checks one video in detail. Channel Audit checks recent uploads and finds recurring channel-wide issues. Use Video Audit for a specific upload and Channel Audit for patterns across the channel.",
+    a: "The YouTube video audit checks one video in detail. Channel Audit checks recent uploads and finds recurring channel-wide issues. Use the video audit for a specific upload and Channel Audit for patterns across the channel.",
   },
 ];
 
@@ -278,7 +278,7 @@ export default function YouTubeVideoAuditPage() {
       <section className="border-t border-gray-100 bg-gray-50/40 py-16 sm:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl font-semibold tracking-tight text-gray-900 sm:text-3xl text-center">
-            How to use the YouTube Video Audit
+            How to use the YouTube video audit
           </h2>
 
           <ol className="mt-12 space-y-6">
@@ -305,13 +305,14 @@ export default function YouTubeVideoAuditPage() {
       <section className="border-t border-gray-100 bg-white py-16 sm:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl font-semibold tracking-tight text-gray-900 sm:text-3xl">
-            What the YouTube Video Audit checks
+            What the YouTube video audit checks
           </h2>
           <p className="mt-5 text-base text-gray-700 leading-relaxed">
             Most YouTube SEO tools focus on one field at a time: generate a
-            title, extract tags, or write a description. Video Audit checks
-            the whole upload package in one pass, so you can see whether a
-            specific video is ready for search, browse, and suggested videos.
+            title, extract tags, or write a description. This YouTube video
+            audit checks the whole upload package in one pass, so you can see
+            whether a specific video is ready for search, browse, and suggested
+            videos. It gives checks and fixes, not a 0-100 score.
           </p>
           <p className="mt-4 text-base text-gray-700 leading-relaxed">
             Paste a public YouTube URL and the tool reviews the title,
@@ -429,7 +430,7 @@ export default function YouTubeVideoAuditPage() {
       <section className="border-t border-gray-100 bg-gray-50/40 py-16 sm:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl font-semibold tracking-tight text-gray-900 sm:text-3xl text-center">
-            Frequently asked
+            YouTube video audit FAQ
           </h2>
           <dl className="mt-10 divide-y divide-gray-200 rounded-2xl border border-gray-200 bg-white">
             {FAQS.map((item) => (
@@ -513,10 +514,10 @@ export default function YouTubeVideoAuditPage() {
       <section className="border-t border-gray-100 bg-gray-50/40 py-20 sm:py-24">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl font-semibold tracking-tight text-gray-900 sm:text-4xl">
-            Ready to audit a YouTube video?
+            Ready to run a YouTube video audit?
           </h2>
           <p className="mt-4 text-base text-gray-600 sm:text-lg leading-relaxed">
-            Paste a public YouTube URL and get a free video SEO audit in
+            Paste a public YouTube URL and get a free YouTube video audit in
             seconds.
           </p>
           <div className="mt-10">

@@ -1,0 +1,200 @@
+{
+  "slug": "youtube-channel-name-generator",
+  "model": "deepseek-chat",
+  "keyword": "youtube channel name generator",
+  "usage": {
+    "prompt_tokens": 8286,
+    "completion_tokens": 2255,
+    "total_tokens": 10541,
+    "prompt_tokens_details": {
+      "cached_tokens": 1664
+    },
+    "prompt_cache_hit_tokens": 1664,
+    "prompt_cache_miss_tokens": 6622
+  },
+  "counts": {
+    "before": {
+      "words_approx": 1460,
+      "exact": 11,
+      "per1000": 7.5,
+      "variants": {
+        "youtube name generator": 1,
+        "AI youtube channel name generator": 2,
+        "youtube channel name ideas": 3,
+        "youtube username generator": 0,
+        "youtube handle ideas": 0,
+        "how to choose a youtube channel name": 0
+      }
+    },
+    "after": {
+      "words_approx": 1567,
+      "exact": 10,
+      "per1000": 6.4,
+      "variants": {
+        "youtube name generator": 3,
+        "AI youtube channel name generator": 1,
+        "youtube channel name ideas": 5,
+        "youtube username generator": 0,
+        "youtube handle ideas": 0,
+        "how to choose a youtube channel name": 0
+      }
+    }
+  },
+  "edits": [
+    {
+      "find": "Generate 10 YouTube channel name ideas based on your niche, style, and creator identity. Get brandable names, username-style handles, and a quick way to check availability.",
+      "replace": "Use this YouTube channel name generator to get 10 name ideas based on your niche, style, and creator identity. Get brandable names, username-style handles, and a quick way to check availability.",
+      "why": "Second exact use in the first 120 words (subtitle).",
+      "flags": []
+    },
+    {
+      "find": "title: \"10 channel name ideas\",\n    body: \"Generate a fresh batch of YouTube name ideas from your niche, audience, and style.\",",
+      "replace": "title: \"10 channel name ideas\",\n    body: \"Generate a fresh batch of YouTube channel name ideas from your niche, audience, and style.\",",
+      "why": "Exact use in a content block, covers niche entity.",
+      "flags": []
+    },
+    {
+      "find": "title: \"Brandable options\",\n    body: \"Get short, memorable names that can grow into a recognizable creator brand.\",",
+      "replace": "title: \"Brandable options\",\n    body: \"Get short, memorable names that can grow into a recognizable brand name across platforms.\",",
+      "why": "Covers branding / brand name entity.",
+      "flags": []
+    },
+    {
+      "find": "title: \"Username-style handles\",\n    body: \"See handle-friendly versions you can adapt for YouTube, Instagram, TikTok, or other platforms.\",",
+      "replace": "title: \"Username-style handles\",\n    body: \"See handle-friendly versions you can adapt for YouTube, Instagram, TikTok, or other platforms. A handle starts with @ and becomes your youtube.com/@handle URL.\",",
+      "why": "Covers handle and youtube.com/@ URL entity.",
+      "flags": []
+    },
+    {
+      "find": "title: \"Availability checks\",\n    body: \"Use search links to check whether a name or similar channel already exists before you commit.\",",
+      "replace": "title: \"Availability checks\",\n    body: \"Use search links to check whether a name or similar channel already exists, and try youtube.com/@name for the handle, before you commit.\",",
+      "why": "Covers availability check entity.",
+      "flags": []
+    },
+    {
+      "find": "How to use the YouTube Channel Name Generator",
+      "replace": "How to use the YouTube channel name generator",
+      "why": "Heading with keyword, sentence case.",
+      "flags": []
+    },
+    {
+      "find": "body: \"Look for names that are easy to say, easy to remember, and still make sense after seeing the thumbnail or channel banner.\",",
+      "replace": "body: \"Look for names that are short, memorable, easy to spell, and still make sense after seeing the thumbnail or channel banner.\",",
+      "why": "Covers short, memorable, easy to spell entity.",
+      "flags": []
+    },
+    {
+      "find": "body: \"Search YouTube for your top choices, check the handle, and look for similar names. Name collisions can make your channel harder to find.\",",
+      "replace": "body: \"Search YouTube for your top choices, check the handle, and look for similar names. A display name is not unique, the handle is, so name collisions can make your channel harder to find.\",",
+      "why": "Covers channel name vs handle confusion.",
+      "flags": []
+    },
+    {
+      "find": "YouTube channel naming tips",
+      "replace": "YouTube channel name ideas: naming tips",
+      "why": "Heading with variant 'youtube channel name ideas'.",
+      "flags": []
+    },
+    {
+      "find": "\"Check the YouTube handle separately. Your display name and @handle can differ, but a clean matching handle is easier to remember and promote.\",",
+      "replace": "\"Check the YouTube handle separately. Your channel name and @handle can differ, but a clean matching handle is easier to remember and promote. Handles are 3-30 characters and may use letters, numbers, underscores, hyphens, periods, and Latin middle dots.\",",
+      "why": "Covers handle rules entity.",
+      "flags": [
+        "new numbers: 3, 30"
+      ]
+    },
+    {
+      "find": "\"Avoid names too close to existing channels. Even if a name is technically available, similar names can confuse viewers and weaken search visibility.\",",
+      "replace": "\"Avoid numbers and special characters. They are easy to mistype and hard to say out loud, and they can make the name look less like a brand.\",",
+      "why": "Covers avoid numbers and special characters entity.",
+      "flags": []
+    },
+    {
+      "find": "\"Test it on a banner and thumbnail. A channel name should still look clean in a YouTube banner, profile card, and search result.\",",
+      "replace": "\"Test it on a banner and thumbnail. A channel name should still look clean in a YouTube banner, profile card, and search result. Keep the same name across your other social platforms so viewers can find you.\",",
+      "why": "Covers consistency across social platforms entity.",
+      "flags": []
+    },
+    {
+      "find": "About the AI YouTube Channel Name Generator",
+      "replace": "About the AI YouTube name generator",
+      "why": "Heading with strong variant 'youtube name generator'.",
+      "flags": []
+    },
+    {
+      "find": "Choosing the right channel name style",
+      "replace": "Choosing the right YouTube channel name style",
+      "why": "Heading with keyword.",
+      "flags": []
+    },
+    {
+      "find": "How to check if a YouTube channel name is available",
+      "replace": "How to check if a YouTube channel name is taken",
+      "why": "Heading with keyword, matches search phrasing.",
+      "flags": []
+    },
+    {
+      "find": "Frequently asked",
+      "replace": "YouTube channel name generator FAQ",
+      "why": "FAQ heading with keyword.",
+      "flags": []
+    },
+    {
+      "find": "q: \"Is this YouTube Channel Name Generator free?\",\n    a: \"Yes. The YouTube Channel Name Generator is free to use with no signup required. Some AI usage may have fair-use limits to keep the tool available.\",",
+      "replace": "q: \"Is this YouTube channel name generator free?\",\n    a: \"Yes. The YouTube channel name generator is free to use with no signup required. Some AI usage may have fair-use limits to keep the tool available.\",",
+      "why": "FAQ question with keyword, sentence case.",
+      "flags": []
+    },
+    {
+      "find": "q: \"What is a YouTube channel name generator?\",\n    a: \"A YouTube channel name generator creates name ideas from your niche, audience, style, and optional creator name. It helps you brainstorm brandable, descriptive, playful, professional, or personality-driven names before starting a channel.\",",
+      "replace": "q: \"How do I come up with YouTube channel name ideas?\",\n    a: \"A YouTube name generator creates name ideas from your niche, audience, style, and optional creator name. It helps you brainstorm brandable, descriptive, playful, professional, or personality-driven names before starting a channel.\",",
+      "why": "FAQ question with variant 'youtube channel name ideas' and 'youtube name generator'.",
+      "flags": []
+    },
+    {
+      "find": "q: \"How do I choose a good YouTube channel name?\",\n    a: \"A good YouTube channel name is easy to say, easy to remember, relevant to your niche, and not too close to an existing creator or brand. It should fit your content now while leaving enough room for future topics.\",",
+      "replace": "q: \"What makes a good YouTube channel name?\",\n    a: \"A good YouTube channel name is short, memorable, easy to spell, relevant to your niche, and not too close to an existing creator or brand. It should fit your content now while leaving enough room for future topics.\",",
+      "why": "FAQ question matches search phrasing, covers short/memorable/easy to spell.",
+      "flags": []
+    },
+    {
+      "find": "q: \"Can this generate YouTube usernames and handles?\",\n    a: \"Yes. You can use the results as YouTube username ideas or adapt them into @handles by removing spaces, simplifying spelling, or adding a short modifier related to your niche.\",",
+      "replace": "q: \"Can this generate YouTube username ideas and handles?\",\n    a: \"Yes. You can use the results as YouTube username ideas or adapt them into @handles by removing spaces, simplifying spelling, or adding a short modifier related to your niche. Handles must be unique and follow Community Guidelines.\",",
+      "why": "FAQ question with variant 'youtube username generator' phrasing, covers Community Guidelines entity.",
+      "flags": []
+    },
+    {
+      "find": "q: \"Can you check if a YouTube name is available?\",\n    a: \"The tool can help you search candidate names, but you should verify availability manually. Search YouTube, check the @handle, look for similar channels, and check broader brand or trademark conflicts before committing.\",",
+      "replace": "q: \"How do I check if a YouTube channel name is taken?\",\n    a: \"The tool can help you search candidate names, but you should verify availability manually. Search YouTube, try youtube.com/@name for the handle, look for similar channels, and check broader brand or trademark conflicts before committing.\",",
+      "why": "FAQ question matches search phrasing, covers availability check entity.",
+      "flags": []
+    },
+    {
+      "find": "q: \"What is the difference between a channel name and a YouTube handle?\",\n    a: \"Your channel name is the display name viewers see. Your YouTube handle is the unique @name used for mentions, channel URLs, and identity across YouTube. They can be different, but matching or similar names are easier to remember.\",",
+      "replace": "q: \"What is the difference between a channel name, a handle, and a username?\",\n    a: \"Your channel name is the display name viewers see. Your YouTube handle is the unique @name used for mentions and your youtube.com/@handle URL. They can be different, but matching or similar names are easier to remember.\",",
+      "why": "FAQ question covers channel name vs handle vs username entity.",
+      "flags": []
+    },
+    {
+      "find": "q: \"Can I rename my existing YouTube channel?\",\n    a: \"Yes, YouTube lets creators change channel names, but renaming an established channel can confuse subscribers and weaken brand recall. Before renaming, make sure the new name fits your future content direction.\",",
+      "replace": "q: \"Can I change my YouTube channel name later?\",\n    a: \"Yes. You can change your channel name twice within a 14-day period. Changing the name removes the verification badge, and the new name may take a few days to show across YouTube. If the name won't update, delete any channel name translations first.\",",
+      "why": "FAQ answer uses only verified name change facts.",
+      "flags": [
+        "new numbers: 14"
+      ]
+    },
+    {
+      "find": "q: \"Can I use these names for commercial channels?\",\n    a: \"Yes, you can use generated ideas for personal, client, or commercial channels. You should still edit, verify, and check availability before using a name publicly.\",",
+      "replace": "q: \"Can I use these names for commercial channels?\",\n    a: \"Yes, you can use generated ideas for personal, client, or commercial channels. You should still edit, verify, and check availability before using a name publicly. Names and handles must follow Community Guidelines.\",",
+      "why": "Covers Community Guidelines entity in existing FAQ.",
+      "flags": []
+    },
+    {
+      "find": "Ready to name your YouTube channel?",
+      "replace": "Ready to name your YouTube channel with the name generator?",
+      "why": "Final CTA heading with keyword.",
+      "flags": []
+    }
+  ],
+  "rejected": []
+}

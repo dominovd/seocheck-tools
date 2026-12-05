@@ -1,0 +1,185 @@
+{
+  "slug": "youtube-tag-generator",
+  "model": "deepseek-chat",
+  "keyword": "youtube tag generator",
+  "usage": {
+    "prompt_tokens": 7441,
+    "completion_tokens": 1500,
+    "total_tokens": 8941,
+    "prompt_tokens_details": {
+      "cached_tokens": 7296
+    },
+    "prompt_cache_hit_tokens": 7296,
+    "prompt_cache_miss_tokens": 145
+  },
+  "counts": {
+    "before": {
+      "words_approx": 766,
+      "exact": 5,
+      "per1000": 6.5,
+      "variants": {
+        "free youtube tag generator": 2,
+        "youtube tags generator": 0,
+        "ai youtube tag generator": 1,
+        "generate youtube tags": 0,
+        "seo-friendly youtube tags": 0,
+        "youtube video tags": 0
+      }
+    },
+    "after": {
+      "words_approx": 877,
+      "exact": 10,
+      "per1000": 11.4,
+      "variants": {
+        "free youtube tag generator": 4,
+        "youtube tags generator": 1,
+        "ai youtube tag generator": 1,
+        "generate youtube tags": 1,
+        "seo-friendly youtube tags": 1,
+        "youtube video tags": 0
+      }
+    }
+  },
+  "edits": [
+    {
+      "find": "const HERO_SUBTITLE =\n  \"Get tags grouped by the job each tag does, keep the ones that fit your video and copy them into YouTube Studio.\";",
+      "replace": "const HERO_SUBTITLE =\n  \"This free YouTube tag generator groups tags by the job each one does. Keep the ones that fit your video, then copy the comma list into YouTube Studio.\";",
+      "why": "Second keyword use in first 120 words, variant 'free youtube tag generator'.",
+      "flags": []
+    },
+    {
+      "find": "body: \"Real misspellings, spacing and acronyms. YouTube says this is where tags help most.\",",
+      "replace": "body: \"Real misspellings, spacing and acronyms. YouTube says tags can be useful when the content is commonly misspelled.\",",
+      "why": "Entity: commonly misspelled topics, wording close to verified fact.",
+      "flags": []
+    },
+    {
+      "find": "Tags support your title and description. The generator builds them in four groups, in\n            the order you paste them.",
+      "replace": "Tags play a minimal role in discovery; title, thumbnail and description matter more. Still, a clean set of SEO-friendly YouTube tags helps with misspellings and alternate wording. This YouTube tag generator builds them in four groups, in the order you paste them.",
+      "why": "Entity: minimal role in discovery; variant 'seo-friendly youtube tags'; keyword use in body.",
+      "flags": []
+    },
+    {
+      "find": "Built the same way the generator builds yours, in paste order.",
+      "replace": "Built the same way this YouTube tags generator builds yours, in paste order. Copy all as a comma-separated list.",
+      "why": "Variant 'youtube tags generator'; entity: copy all comma-separated.",
+      "flags": []
+    },
+    {
+      "find": "Title, thumbnail, topic fit and how viewers respond carry the weight. Tags will not\n                save a weak video or make an unrelated topic rank.",
+      "replace": "YouTube states that tags play a minimal role in a video's discovery. Title, thumbnail and description are more important metadata. Tags will not save a weak video or make an unrelated topic rank.",
+      "why": "Entity: minimal role in discovery, verified fact wording.",
+      "flags": []
+    },
+    {
+      "find": "<li>misspellings and acronyms</li>",
+      "replace": "<li>commonly misspelled topics, acronyms and alternate spacing</li>",
+      "why": "Entity: commonly misspelled topics.",
+      "flags": []
+    },
+    {
+      "find": "YouTube allows 500 characters in the tag field, commas included. Put the exact topic\n                first, spelling variants and broad terms last. Do not spend the first tags on your\n                channel name.",
+      "replace": "YouTube allows 500 characters in the tag field, commas included. Put your main keyword first, then specific long-tail tags, with spelling variants and broad terms last. Do not spend the first tags on your channel name.",
+      "why": "Entities: main keyword as first tag, broad vs long-tail, 500-character limit.",
+      "flags": []
+    },
+    {
+      "find": "{ title: \"Paste\", body: \"Copy the comma list into YouTube Studio.\" },",
+      "replace": "{ title: \"Paste\", body: \"Copy the comma list into YouTube Studio: Details, Show more, Tags.\" },",
+      "why": "Entity: YouTube Studio Details > Show more > Tags.",
+      "flags": []
+    },
+    {
+      "find": "Frequently asked questions",
+      "replace": "YouTube tag generator FAQ",
+      "why": "FAQ heading with exact keyword.",
+      "flags": []
+    },
+    {
+      "find": "q: \"Is this YouTube Tag Generator free?\",",
+      "replace": "q: \"Is this free YouTube tag generator free to use?\",",
+      "why": "FAQ question with variant 'free youtube tag generator'.",
+      "flags": []
+    },
+    {
+      "find": "q: \"How many YouTube tags should I use?\",",
+      "replace": "q: \"How many tags should I use on YouTube?\",",
+      "why": "FAQ question phrased like the search.",
+      "flags": []
+    },
+    {
+      "find": "a: \"Use as many accurate tags as you need while staying under YouTube's 500-character limit. A focused set of relevant tags is better than a long list of weak or unrelated terms. Drop any generated tag that describes a different video.\",",
+      "replace": "a: \"Use as many accurate tags as you need while staying under YouTube's 500-character limit. A focused set of relevant tags is better than a long list of weak or unrelated terms. Drop any generated tag that describes a different video, and never stuff excessive tags into your description, which is against YouTube's spam policies.\",",
+      "why": "Entity: spam/excessive tags in description, verified fact.",
+      "flags": []
+    },
+    {
+      "find": "q: \"What is the 500-character tag limit?\",",
+      "replace": "q: \"What is the YouTube tag character limit?\",",
+      "why": "FAQ question phrased like the search.",
+      "flags": []
+    },
+    {
+      "find": "a: \"YouTube's tag field supports up to 500 characters total. That includes all tags and separators. The counter under your result follows your selection, so you can see what fits before you paste.\",",
+      "replace": "a: \"YouTube's tag field supports up to 500 characters total. That includes all tags and separators, and a tag with a space counts as quoted. The counter under your result follows your selection, so you can see what fits before you paste.\",",
+      "why": "Entity: 500-character limit detail from verified facts.",
+      "flags": []
+    },
+    {
+      "find": "q: \"Can this generate tags for YouTube Shorts?\",",
+      "replace": "q: \"Does this YouTube tag generator work for Shorts?\",",
+      "why": "FAQ question with exact keyword and Shorts entity.",
+      "flags": []
+    },
+    {
+      "find": "q: \"What is the difference between tags and hashtags?\",",
+      "replace": "q: \"What is the difference between tags and hashtags on YouTube?\",",
+      "why": "FAQ question phrased like the search.",
+      "flags": []
+    },
+    {
+      "find": "a: \"Tags are hidden metadata entered in YouTube Studio. Hashtags are visible clickable terms in the description or title. Use Tag Generator for hidden tags and Hashtag Generator for visible hashtags.\",",
+      "replace": "a: \"Tags are hidden metadata entered in YouTube Studio, and they are not shown on the watch page. Hashtags are visible clickable terms in the description or title. Use this YouTube tag generator for hidden tags and the Hashtag Generator for visible hashtags.\",",
+      "why": "Entity: tags vs hashtags, tags not displayed; keyword use.",
+      "flags": []
+    },
+    {
+      "find": "Ready to generate your YouTube tags?",
+      "replace": "Ready to generate YouTube tags?",
+      "why": "CTA heading with keyword variant 'generate youtube tags'.",
+      "flags": []
+    },
+    {
+      "find": "Enter your topic and keep the tags that fit your video.",
+      "replace": "Enter your topic, keep the tags that fit your video and paste them into YouTube Studio.",
+      "why": "Entity: YouTube Studio paste step in CTA.",
+      "flags": []
+    }
+  ],
+  "rejected": [
+    {
+      "find": "What a good YouTube tag list looks like",
+      "replace": "What a good YouTube video tags list looks like",
+      "why": "H2 with variant 'youtube video tags'.",
+      "reason": "find occurs 2 times"
+    },
+    {
+      "find": "Do YouTube tags still matter?",
+      "replace": "Do YouTube tags still matter for discovery?",
+      "why": "H2 with keyword variant.",
+      "reason": "find occurs 2 times"
+    },
+    {
+      "find": "The full tag workflow",
+      "replace": "How to use the YouTube tag generator",
+      "why": "H2 how-to step heading with exact keyword.",
+      "reason": "find occurs 2 times"
+    },
+    {
+      "find": "Finish your video metadata",
+      "replace": "Finish your video metadata: title, description, thumbnail",
+      "why": "Entity: metadata (title, description, thumbnail).",
+      "reason": "find occurs 2 times"
+    }
+  ]
+}

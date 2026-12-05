@@ -22,6 +22,11 @@ const base = arg("base", "http://localhost:3000");
 const only = arg("only", "");
 const out = arg("out", "");
 const keywords = JSON.parse(readFileSync("docs/content-entities/keywords.json", "utf8"));
+// Variants from briefs.json count toward headings and FAQ (keyword-rules.md: "keyword, core phrase or a variant").
+let briefs = {};
+try {
+  briefs = JSON.parse(readFileSync("docs/content-entities/briefs.json", "utf8"));
+} catch {}
 const slugs = Object.keys(keywords).filter((s) => !only || only.split(",").includes(s));
 
 const norm = (s) => s.toLowerCase().replace(/[‐-―-]/g, " ").replace(/\s+/g, " ");
@@ -65,7 +70,8 @@ for (const slug of slugs) {
   const exact = count(d.text, keyword);
   const coreN = count(d.text, core);
   const first120 = words.slice(0, 120).join(" ");
-  const has = (s) => count(s, keyword) > 0 || count(s, core) > 0;
+  const variants = (briefs[slug]?.variants || []).filter((v) => !v.includes("?"));
+  const has = (s) => [keyword, core, ...variants].some((p) => count(s, p) > 0);
   rows.push({
     slug,
     keyword,

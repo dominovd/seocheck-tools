@@ -38,10 +38,10 @@ export const metadata = {
 };
 
 const HERO_SUBTITLE =
-  "Paste any YouTube video or Shorts URL and download the thumbnail in every available size, from small preview images to HD and max resolution when YouTube provides it.";
+  "Paste any YouTube video or Shorts URL and this free YouTube thumbnail downloader shows every available size, from small preview images to HD and max resolution when YouTube provides it.";
 
 const ABOVE_FOLD_BULLETS = [
-  "Download in every available size, including maxresdefault when YouTube has it.",
+  "Download a YouTube thumbnail in every available size, including maxresdefault when YouTube has it.",
   "Works with watch URLs, Shorts, youtu.be links, embed URLs, and raw IDs.",
   "Loaded straight from YouTube's image CDN. No signup, no watermark.",
 ];
@@ -164,40 +164,40 @@ const RELATED_TOOLS = [
 
 const FAQS = [
   {
-    q: "Is this YouTube Thumbnail Downloader free?",
-    a: "Yes. The tool is free to use and does not require signup.",
+    q: "Is this YouTube thumbnail downloader free?",
+    a: "Yes. The YouTube thumbnail downloader is free to use and does not require signup, an account, or a browser extension.",
   },
   {
-    q: "Can I download thumbnails from YouTube Shorts?",
-    a: "Yes. Paste the Shorts URL and the tool will extract the video ID. Some Shorts may only have lower-resolution thumbnail versions available.",
+    q: "Can I download YouTube thumbnails from Shorts and live streams?",
+    a: "Yes. Paste the Shorts or live stream URL and the tool will extract the video ID. Shorts custom thumbnails are center-cropped to 9:16, and some Shorts may only have lower-resolution thumbnail versions available.",
   },
   {
-    q: "Why is maxresdefault not available?",
-    a: "YouTube does not create a maxresdefault image for every video. Older uploads, low-resolution videos, and some Shorts may only have hqdefault, mqdefault, or smaller versions.",
+    q: "Why is there no HD or max resolution thumbnail for my video?",
+    a: "YouTube does not create a maxresdefault image for every video. Older uploads, low-resolution videos, and some Shorts may only have hqdefault, mqdefault, or smaller versions. The YouTube Data API lists standard (640 x 480) and maxres (1280 x 720) as available only for some videos.",
   },
   {
-    q: "What is the highest YouTube thumbnail resolution?",
-    a: "The highest common YouTube thumbnail resolution is maxresdefault.jpg, usually 1280 x 720. It is available only when YouTube generated that version for the video.",
+    q: "Can I download YouTube thumbnails in 4K or 1080p?",
+    a: "No. This downloader offers the five public sizes, up to maxresdefault.jpg (usually 1280 x 720) when YouTube created that version. Larger 1080p and 4K versions are not among them.",
   },
   {
-    q: "Can I use someone else's thumbnail?",
+    q: "Can I reuse someone else's YouTube thumbnail?",
     a: "Be careful. Thumbnails are usually copyrighted by the uploader or rights holder. Downloading for reference, commentary, internal research, or moodboards may be reasonable depending on context, but reusing someone else's thumbnail as your own can create copyright and misleading-content issues.",
   },
   {
-    q: "Does this work with youtu.be links?",
-    a: "Yes. The tool supports youtu.be short links, regular watch URLs, Shorts URLs, embed URLs, and raw video IDs.",
+    q: "Does the thumbnail downloader work with youtu.be links?",
+    a: "Yes. The tool supports youtu.be short links, regular watch URLs, Shorts URLs, embed URLs, live URLs, and raw video IDs.",
   },
   {
     q: "Does this download the video too?",
-    a: "No. This tool only downloads thumbnail images. It does not download YouTube videos or audio.",
+    a: "No. This tool only downloads thumbnail images, saved as JPG files. It does not download YouTube videos or audio.",
   },
   {
-    q: "Why are some thumbnails 4:3 instead of 16:9?",
-    a: "Some fallback versions such as hqdefault and sddefault can use 4:3 dimensions or include letterboxing or cropping depending on the source video and YouTube's generated image set.",
+    q: "Why does my downloaded thumbnail have black bars?",
+    a: "Standard video thumbnails are resized without cropping and might include black bars, so some fallback versions such as hqdefault and sddefault can look 4:3 instead of 16:9 depending on the source video and YouTube's generated image set.",
   },
   {
-    q: "Do you store the URLs I paste?",
-    a: "No private account connection is required. The tool extracts the video ID and loads public thumbnail images from YouTube's image CDN.",
+    q: "Can I download thumbnails from private videos?",
+    a: "Private videos are not accessible. The tool extracts the video ID and loads public thumbnail images from YouTube's image CDN, so it only works when the thumbnail is publicly available.",
   },
   {
     q: "What should I do after downloading a thumbnail?",
@@ -247,7 +247,7 @@ export default function YouTubeThumbnailDownloaderPage() {
       <section className="border-t border-gray-100 bg-gray-50/40 py-16 sm:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl font-semibold tracking-tight text-gray-900 sm:text-3xl">
-            Download a YouTube thumbnail from any video URL
+            How to download a YouTube thumbnail from any video URL
           </h2>
           <p className="mt-5 text-base text-gray-700 leading-relaxed">
             Every public YouTube video has thumbnail images stored on
@@ -272,10 +272,10 @@ export default function YouTubeThumbnailDownloaderPage() {
       <section className="border-t border-gray-100 bg-white py-16 sm:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl font-semibold tracking-tight text-gray-900 sm:text-3xl">
-            Available thumbnail sizes
+            YouTube thumbnail sizes
           </h2>
           <p className="mt-5 text-base text-gray-700 leading-relaxed">
-            YouTube commonly serves these thumbnail files:
+            YouTube commonly serves these thumbnail files. The five sizes below are the ones the YouTube Data API documents, and the downloader lists whichever of them exist for your video:
           </p>
 
           <div className="mt-8 space-y-3">
@@ -379,7 +379,7 @@ export default function YouTubeThumbnailDownloaderPage() {
       <section className="border-t border-gray-100 bg-white py-16 sm:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl font-semibold tracking-tight text-gray-900 sm:text-3xl">
-            How to download a YouTube thumbnail
+            How to use the YouTube thumbnail downloader
           </h2>
 
           <ol className="mt-8 space-y-4">
@@ -396,7 +396,7 @@ export default function YouTubeThumbnailDownloaderPage() {
           </ol>
 
           <p className="mt-8 text-base text-gray-700 leading-relaxed">
-            Supported formats:
+            Supported URL formats for the thumbnail downloader:
           </p>
           <div className="mt-3 overflow-hidden rounded-2xl border border-gray-200 bg-gray-50/60">
             <ul className="divide-y divide-gray-100">
@@ -474,10 +474,11 @@ export default function YouTubeThumbnailDownloaderPage() {
             How it works
           </h2>
           <p className="mt-5 text-base text-gray-700 leading-relaxed">
-            The tool extracts the YouTube video ID from the URL you enter
-            and builds the public image URLs YouTube uses for that
-            video&apos;s thumbnails. It then checks which versions are
-            available and shows download options.
+            The YouTube thumbnail downloader extracts the video ID from the
+            URL you enter and builds the public image URLs YouTube uses for
+            that video&apos;s thumbnails. It then checks which versions are
+            available and shows download options. Watch, youtu.be, Shorts,
+            embed and live stream URLs all work.
           </p>
           <p className="mt-4 text-base text-gray-700 leading-relaxed">
             The images are loaded from YouTube&apos;s public{" "}
@@ -506,7 +507,7 @@ export default function YouTubeThumbnailDownloaderPage() {
       <section className="border-t border-gray-100 bg-gray-50/40 py-16 sm:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl font-semibold tracking-tight text-gray-900 sm:text-3xl text-center">
-            Frequently asked
+            YouTube thumbnail downloader FAQ
           </h2>
           <dl className="mt-10 divide-y divide-gray-200 rounded-2xl border border-gray-200 bg-white">
             {FAQS.map((item) => (
@@ -590,7 +591,7 @@ export default function YouTubeThumbnailDownloaderPage() {
       <section className="border-t border-gray-100 bg-gray-50/40 py-20 sm:py-24">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl font-semibold tracking-tight text-gray-900 sm:text-4xl">
-            Ready to download a YouTube thumbnail?
+            Ready to use the YouTube thumbnail downloader?
           </h2>
           <p className="mt-4 text-base text-gray-600 sm:text-lg leading-relaxed">
             Paste a video URL and pick the resolution you need.

@@ -38,7 +38,7 @@ export const metadata = {
 };
 
 const HERO_SUBTITLE =
-  "Paste a YouTube URL and generate clean iframe embed code with autoplay, mute, start/end time, loop, captions, controls, responsive layout, and privacy-enhanced youtube-nocookie mode.";
+  "This YouTube embed code generator turns any video link into clean iframe embed code with autoplay, mute, start/end time, loop, captions, controls, responsive layout, and privacy-enhanced youtube-nocookie mode.";
 
 const ABOVE_FOLD_BULLETS = [
   "Autoplay, mute, captions, loop, controls, and start/end time in one place.",
@@ -104,7 +104,7 @@ const SEO_TIPS = [
   },
   {
     name: "Keep the surrounding page fast",
-    body: "YouTube embeds can add weight to a page. If performance matters, avoid stacking many embeds on one page, use one primary video per section, and consider lazy-loading embeds inside your site template.",
+    body: "YouTube embeds can add weight to a page. If performance matters, avoid stacking many embeds on one page, use one primary video per section, and consider lazy-loading embeds inside your site template with loading='lazy'.",
   },
   {
     name: "Use a responsive wrapper for mobile traffic",
@@ -151,12 +151,12 @@ const RELATED_TOOLS = [
 
 const FAQS = [
   {
-    q: "Is this YouTube Embed Code Generator free?",
+    q: "Is this YouTube embed code generator free?",
     a: "Yes. The tool is free and does not require signup. Paste a YouTube URL, choose your options, preview the player, and copy the generated HTML.",
   },
   {
-    q: "What YouTube URLs can I paste?",
-    a: "You can paste standard watch URLs, youtu.be short links, Shorts URLs, embed URLs, or a raw YouTube video ID.",
+    q: "What YouTube URLs can I paste into the embed code generator?",
+    a: "You can paste standard watch URLs, youtu.be short links, Shorts URLs, embed URLs, or a raw YouTube video ID. The tool extracts the video ID and builds the iframe embed code from it, so any of these formats works.",
   },
   {
     q: "Can I make a responsive YouTube embed?",
@@ -164,30 +164,30 @@ const FAQS = [
   },
   {
     q: "How do I embed a YouTube video with autoplay?",
-    a: "Turn on autoplay in the generator. For better browser support, keep mute enabled too. Most browsers block autoplay with sound.",
+    a: "Turn on autoplay in the embed code generator. For better browser support, keep mute enabled too. Most browsers block autoplay with sound, and autoplayed embeds do not count as views.",
   },
   {
     q: "Why does autoplay require mute?",
     a: "Browsers restrict videos that start automatically with sound because they are disruptive. Muted autoplay is allowed more often, though final behavior still depends on the viewer's browser and device settings.",
   },
   {
-    q: "How do start and end times work?",
+    q: "How do I start an embedded YouTube video at a specific time?",
     a: "The generator converts your timestamp into YouTube embed parameters. You can enter seconds, such as 90, or timestamp format, such as 1:30.",
   },
   {
-    q: "How do I loop a YouTube embed?",
-    a: "Enable loop. The generator adds the required loop parameter and the matching playlist parameter, which YouTube needs when looping a single video.",
+    q: "How do I loop an embedded YouTube video?",
+    a: "Enable loop. The generator adds loop=1 and playlist=VIDEO_ID, which YouTube needs when looping a single video.",
   },
   {
-    q: "What is youtube-nocookie.com?",
+    q: "What is youtube-nocookie.com and privacy-enhanced mode?",
     a: "It is YouTube's privacy-enhanced embed domain. It can reduce cookie behavior before playback starts, but it does not remove all external YouTube requests or replace your site's privacy obligations.",
   },
   {
-    q: "Can I hide related videos completely?",
-    a: "No. YouTube no longer lets embeds fully hide related videos. The available option restricts related videos more narrowly, usually toward the same channel, when supported by YouTube.",
+    q: "Can I hide related videos or the YouTube logo in an embed?",
+    a: "No. Since September 25, 2018, related videos cannot be disabled; rel=0 limits them to the same channel. You also cannot remove the YouTube logo: modestbranding has had no effect since August 15, 2023, and showinfo was removed in 2018.",
   },
   {
-    q: "Does this work with YouTube Shorts?",
+    q: "Does the embed code generator work with YouTube Shorts?",
     a: "Yes. Paste a Shorts URL and the tool extracts the video ID for the embed code. The embed output still uses YouTube's standard iframe player.",
   },
   {
@@ -195,8 +195,8 @@ const FAQS = [
     a: "Use plain iframe if your CMS already makes videos responsive. Use the responsive wrapper if you are pasting into your own HTML and want the embed to resize cleanly on mobile.",
   },
   {
-    q: "Do you store the video URL I paste?",
-    a: "No. The tool only uses the URL to extract the video ID and generate the embed code.",
+    q: "Why is my embedded YouTube video not showing?",
+    a: "The most common causes are that the owner turned off embedding in YouTube Studio (Details > Show more > Allow embedding), that the video is age-restricted and redirects viewers to YouTube, or that your page does not send an HTTP Referer, which shows error 153. Check those first, then re-copy the embed code.",
   },
 ];
 
@@ -242,14 +242,13 @@ export default function YouTubeEmbedCodeGeneratorPage() {
       <section className="border-t border-gray-100 bg-gray-50/40 py-16 sm:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl font-semibold tracking-tight text-gray-900 sm:text-3xl">
-            Generate YouTube embed code without editing iframe parameters
-            by hand
+            How to embed a YouTube video without editing iframe parameters by hand
           </h2>
           <p className="mt-5 text-base text-gray-700 leading-relaxed">
             YouTube&apos;s default Share &gt; Embed button is fine for a
             basic iframe, but it is not built for people who need a
-            specific player behavior. This free YouTube Embed Code
-            Generator gives you the useful options in one place: autoplay,
+            specific player behavior. This free YouTube embed code
+            generator gives you the useful options in one place: autoplay,
             mute, controls, captions, loop, start time, end time,
             responsive sizing, and privacy-enhanced embeds.
           </p>
@@ -257,6 +256,8 @@ export default function YouTubeEmbedCodeGeneratorPage() {
             Paste a video URL, choose the settings you want, preview the
             player, then copy the generated HTML into your website, CMS,
             blog post, documentation page, course page, or landing page.
+            The default Share &gt; Embed code from YouTube is the baseline;
+            this YouTube embedder adds the options that button leaves out.
           </p>
         </div>
       </section>
@@ -334,9 +335,12 @@ export default function YouTubeEmbedCodeGeneratorPage() {
           </h2>
           <p className="mt-5 text-base text-gray-700 leading-relaxed">
             Most modern browsers block autoplay when video starts with
-            sound. That is why this tool pairs autoplay with mute. A muted
-            autoplay embed is much more likely to work, especially inside
-            landing pages, product pages, and documentation pages.
+            sound. That is why this tool pairs autoplay with mute. In Chrome,
+            muted autoplay is always allowed, while autoplay with sound needs
+            prior user interaction or engagement. A muted autoplay embed is
+            much more likely to work, especially inside landing pages,
+            product pages, and documentation pages. Note that autoplayed
+            embedded videos do not increment the view count.
           </p>
           <p className="mt-4 text-base text-gray-700 leading-relaxed">
             Autoplay can still vary by browser, device, power-saving
@@ -378,14 +382,16 @@ export default function YouTubeEmbedCodeGeneratorPage() {
           <p className="mt-5 text-base text-gray-700 leading-relaxed">
             Start and end times are converted into the parameters YouTube
             expects. You can enter seconds or timestamp-style values like{" "}
-            <span className="font-mono text-sm">1:23</span>.
+            <span className="font-mono text-sm">1:23</span>. Both take whole
+            seconds, and a start time may seek to a keyframe up to about 2
+            seconds earlier.
           </p>
           <p className="mt-4 text-base text-gray-700 leading-relaxed">
             Looping a single YouTube video has one awkward detail:
             YouTube requires the same video ID to be passed as the{" "}
             <span className="font-mono text-sm">playlist</span> parameter.
             The generator adds that automatically, so you do not have to
-            remember the syntax.
+            remember the syntax. To loop, set loop=1 plus playlist=VIDEO_ID.
           </p>
         </div>
       </section>
@@ -416,7 +422,7 @@ export default function YouTubeEmbedCodeGeneratorPage() {
       <section className="border-t border-gray-100 bg-white py-16 sm:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl font-semibold tracking-tight text-gray-900 sm:text-3xl">
-            Tips for embedding YouTube on a page
+            Tips for embedding a YouTube video on a website
           </h2>
 
           <div className="mt-8 space-y-4">
@@ -443,7 +449,7 @@ export default function YouTubeEmbedCodeGeneratorPage() {
       <section className="border-t border-gray-100 bg-gray-50/40 py-16 sm:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl font-semibold tracking-tight text-gray-900 sm:text-3xl text-center">
-            Frequently asked
+            YouTube embed code generator FAQ
           </h2>
           <dl className="mt-10 divide-y divide-gray-200 rounded-2xl border border-gray-200 bg-white">
             {FAQS.map((item) => (

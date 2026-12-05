@@ -1,0 +1,209 @@
+{
+  "slug": "youtube-channel-id-finder",
+  "model": "deepseek-chat",
+  "keyword": "youtube channel id finder",
+  "usage": {
+    "prompt_tokens": 8809,
+    "completion_tokens": 2408,
+    "total_tokens": 11217,
+    "prompt_tokens_details": {
+      "cached_tokens": 1664
+    },
+    "prompt_cache_hit_tokens": 1664,
+    "prompt_cache_miss_tokens": 7145
+  },
+  "counts": {
+    "before": {
+      "words_approx": 1050,
+      "exact": 3,
+      "per1000": 2.9,
+      "variants": {
+        "find youtube channel id": 0,
+        "how to find youtube channel id": 0,
+        "youtube channel id lookup": 0,
+        "youtube id finder": 0,
+        "youtube handle to channel id": 0,
+        "youtube user id and channel id": 0
+      }
+    },
+    "after": {
+      "words_approx": 1275,
+      "exact": 6,
+      "per1000": 4.7,
+      "variants": {
+        "find youtube channel id": 0,
+        "how to find youtube channel id": 0,
+        "youtube channel id lookup": 0,
+        "youtube id finder": 0,
+        "youtube handle to channel id": 0,
+        "youtube user id and channel id": 0
+      }
+    }
+  },
+  "edits": [
+    {
+      "find": "const HERO_SUBTITLE =\n  \"Paste a YouTube handle, channel URL, video URL, Shorts link, or legacy /user/ URL and get the permanent UC channel ID, canonical channel URL, and RSS feed link.\";",
+      "replace": "const HERO_SUBTITLE =\n  \"This YouTube channel ID finder turns a handle, channel URL, video URL, Shorts link, or legacy /user/ URL into the permanent channel ID, canonical channel URL, and RSS feed link.\";",
+      "why": "Second keyword use in first 120 words, names the tool.",
+      "flags": []
+    },
+    {
+      "find": "\"Convert handles, custom URLs, video links, and Shorts to UC IDs.\",",
+      "replace": "\"Find a YouTube channel ID from a handle, custom URL, video link, or Shorts URL.\",",
+      "why": "Variant 'find youtube channel id' above the fold.",
+      "flags": []
+    },
+    {
+      "find": "            Find the permanent ID behind any YouTube channel\n          </h2>",
+      "replace": "            How to find a YouTube channel ID\n          </h2>",
+      "why": "Informational variant in an H2.",
+      "flags": []
+    },
+    {
+      "find": "            This YouTube Channel ID Finder converts those public URLs into\n            the permanent{\" \"}",
+      "replace": "            This YouTube channel ID finder converts those public URLs into\n            the permanent{\" \"}",
+      "why": "Keyword use in body block.",
+      "flags": []
+    },
+    {
+      "find": "            When you need a YouTube channel ID\n          </h2>",
+      "replace": "            When you need a channel ID finder\n          </h2>",
+      "why": "Core phrase in an H2.",
+      "flags": []
+    },
+    {
+      "find": "            Use the channel ID when you are setting up:\n          </p>",
+      "replace": "            Use the channel ID when you are setting up:\n          </p>\n          <p className=\"mt-4 text-base text-gray-700 leading-relaxed\">\n            Common cases include API integrations, embeds and feeds,\n            analytics tools, Content ID or ad targeting, and contacting\n            YouTube support about a specific channel.\n          </p>",
+      "why": "Covers the use cases entity.",
+      "flags": [
+        "new numbers: 4, 700"
+      ]
+    },
+    {
+      "find": "            Supported input formats\n          </h2>",
+      "replace": "            Supported input formats for the channel ID finder\n          </h2>",
+      "why": "Core phrase in an H2.",
+      "flags": []
+    },
+    {
+      "find": "            The tool accepts:\n          </p>",
+      "replace": "            The channel ID finder accepts these YouTube URL types:{\" \"}\n            <span className=\"font-mono text-sm\">/channel/UC...</span>,{\" \"}\n            <span className=\"font-mono text-sm\">/@handle</span>, the legacy{\" \"}\n            <span className=\"font-mono text-sm\">/c/</span> custom URL, and the\n            legacy <span className=\"font-mono text-sm\">/user/</span> username\n            URL. New custom URLs can no longer be set up or changed, and\n            usernames are no longer required, but existing ones keep working.\n          </p>",
+      "why": "Covers channel URL types entity with verified facts.",
+      "flags": []
+    },
+    {
+      "find": "            What you get back\n          </h2>",
+      "replace": "            What the channel ID finder returns\n          </h2>",
+      "why": "Core phrase in an H2.",
+      "flags": []
+    },
+    {
+      "find": "            Channel ID vs handle vs video ID\n          </h2>",
+      "replace": "            Channel ID vs handle vs channel name\n          </h2>",
+      "why": "Covers the top confusion entity in an H2.",
+      "flags": []
+    },
+    {
+      "find": "            These identifiers are easy to confuse:\n          </p>",
+      "replace": "            These identifiers are easy to confuse. A handle starts with @,\n            is not case-sensitive, and each channel has one, but YouTube may\n            change, reclaim or remove it. The channel ID stays attached to the\n            same channel.\n          </p>",
+      "why": "Covers handle entity with verified facts.",
+      "flags": []
+    },
+    {
+      "find": "    body: \"A readable public handle. Useful for sharing, but it can change.\",",
+      "replace": "    body: \"A readable public handle, such as @name. Useful for sharing, but YouTube may change, reclaim or remove it.\",",
+      "why": "Handle entity, verified wording.",
+      "flags": []
+    },
+    {
+      "find": "    body: \"Older YouTube URL formats. They may still work, but they are not the underlying channel ID.\",",
+      "replace": "    body: \"Older YouTube URL formats. Existing custom URLs keep working and the /user/ URL still works, but neither is the underlying channel ID.\",",
+      "why": "Legacy URL entity with verified facts.",
+      "flags": []
+    },
+    {
+      "find": "            How it works\n          </h2>",
+      "replace": "            How to find a YouTube channel ID with this tool\n          </h2>",
+      "why": "Informational variant in an H2.",
+      "flags": []
+    },
+    {
+      "find": "            No private account access is required. The channel ID is\n            public metadata.\n          </p>",
+      "replace": "            No private account access is required. The channel ID is\n            public metadata. To find your own channel ID and user ID by hand,\n            sign in as the channel's primary owner, click your profile picture,\n            then Settings, then Advanced settings.\n          </p>",
+      "why": "Covers Settings > Advanced settings and user ID entities.",
+      "flags": []
+    },
+    {
+      "find": "            Frequently asked\n          </h2>",
+      "replace": "            YouTube channel ID finder FAQ\n          </h2>",
+      "why": "Keyword in the FAQ heading.",
+      "flags": []
+    },
+    {
+      "find": "    q: \"What is a YouTube channel ID?\",\n    a: \"A YouTube channel ID is the permanent identifier for a channel. It starts with UC and is used by YouTube APIs, RSS feeds, embeds, analytics tools, and automation workflows.\",",
+      "replace": "    q: \"What is a YouTube channel ID?\",\n    a: \"A YouTube channel ID is the permanent identifier for a channel, for example UCUZHFZ9jIKrLroW8LcyJEQQ in youtube.com/channel/UCUZHFZ9jIKrLroW8LcyJEQQ. It is used by YouTube APIs, RSS feeds, embeds, analytics tools, and automation workflows.\",",
+      "why": "Uses the official example ID instead of the UC prefix claim.",
+      "flags": [
+        "new numbers: 9, 8"
+      ]
+    },
+    {
+      "find": "    q: \"How do I find my YouTube channel ID?\",\n    a: \"Paste your channel handle, channel URL, or any video from your channel into the tool. It will return the permanent UC... channel ID.\",",
+      "replace": "    q: \"How do I find my YouTube channel ID?\",\n    a: \"Paste your channel handle, channel URL, or any video from your channel into the channel ID finder. It returns the permanent channel ID. By hand, sign in as the channel's primary owner, open Settings, then Advanced settings, where the channel ID and user ID are shown.\",",
+      "why": "Informational variant in a FAQ question, covers user ID entity.",
+      "flags": []
+    },
+    {
+      "find": "    q: \"Can I find a channel ID from a YouTube handle?\",\n    a: \"Yes. Paste the full handle URL, such as youtube.com/@MrBeast, or paste the raw handle, such as @MrBeast. The tool resolves it to the permanent channel ID when public metadata is available.\",",
+      "replace": "    q: \"Can I get a channel ID from a handle, username or custom URL?\",\n    a: \"Yes. Paste the full handle URL, such as youtube.com/@MrBeast, the raw handle, a legacy /user/ URL, or a legacy /c/ custom URL. The channel ID finder resolves it to the permanent channel ID when public metadata is available.\",",
+      "why": "Variant 'youtube handle to channel id' and URL types entity.",
+      "flags": []
+    },
+    {
+      "find": "    q: \"Can I find a channel ID from a video URL?\",\n    a: \"Yes. Paste a regular YouTube video URL, Shorts URL, or youtu.be link. The tool extracts the uploader's channel ID from the video metadata.\",",
+      "replace": "    q: \"Can I find a channel ID from a video link?\",\n    a: \"Yes. Paste a regular YouTube video URL, Shorts URL, or youtu.be link. The channel ID finder extracts the uploader's channel ID from the video metadata.\",",
+      "why": "Search-style FAQ wording, keyword use.",
+      "flags": []
+    },
+    {
+      "find": "    q: \"What is the difference between a channel ID and a handle?\",\n    a: \"A handle is the public @name people see and share. A channel ID is the permanent UC... identifier behind the channel. Handles can change; channel IDs stay stable.\",",
+      "replace": "    q: \"What is the difference between a channel ID and a handle?\",\n    a: \"A handle is the public @name people see and share. A channel ID is the permanent identifier behind the channel. YouTube may change, reclaim or remove a handle; the channel ID stays attached to the same channel.\",",
+      "why": "Handle entity with verified wording.",
+      "flags": []
+    },
+    {
+      "find": "    q: \"Why did the tool return no result?\",\n    a: \"The URL may be invalid, the channel may not exist, the video may be private or unavailable, or YouTube may not expose enough metadata for that page. Try a different public video or the channel's handle URL.\",",
+      "replace": "    q: \"Why is the channel not found?\",\n    a: \"Check for a typo, and make sure you pasted a handle or URL rather than a channel name. The channel may also be deleted or terminated, the video may be private or unavailable, or YouTube may not expose enough metadata for that page. Try a different public video or the channel's handle URL.\",",
+      "why": "Channel not found troubleshooting entity in a FAQ.",
+      "flags": []
+    },
+    {
+      "find": "    q: \"Do you store the URLs I paste?\",\n    a: \"Lookup results may be cached temporarily to keep the tool fast and reduce repeated requests. The tool does not need your YouTube login and does not access private channel data.\",",
+      "replace": "    q: \"Is this YouTube channel ID finder free?\",\n    a: \"Yes. It is free with no signup, and you can run up to 50 lookups a day per IP. Lookup results may be cached temporarily to keep the tool fast and reduce repeated requests. The tool does not need your YouTube login and does not access private channel data.\",",
+      "why": "Keyword FAQ question plus our stated daily limit.",
+      "flags": [
+        "new numbers: 50"
+      ]
+    },
+    {
+      "find": "            Ready to find a channel ID?\n          </h2>",
+      "replace": "            Ready to find a YouTube channel ID?\n          </h2>",
+      "why": "Keyword in the final CTA heading.",
+      "flags": []
+    },
+    {
+      "find": "            Paste a handle, channel URL, or video link and get the\n            permanent UC ID in seconds.",
+      "replace": "            Paste a handle, channel URL, or video link and get the\n            permanent channel ID in seconds.",
+      "why": "Keyword use in the CTA paragraph.",
+      "flags": []
+    }
+  ],
+  "rejected": [
+    {
+      "find": "\"Direct /channel/UC... URLs resolve instantly without a network call.\",",
+      "replace": "\"Direct /channel/UC... URLs resolve instantly, so a channel ID lookup from a channel URL needs no network call.\",",
+      "why": "Variant 'youtube channel id lookup'.",
+      "reason": "find not in file"
+    }
+  ]
+}

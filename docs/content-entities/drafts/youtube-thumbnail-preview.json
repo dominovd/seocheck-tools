@@ -1,0 +1,255 @@
+{
+  "slug": "youtube-thumbnail-preview",
+  "model": "deepseek-chat",
+  "keyword": "youtube thumbnail preview",
+  "usage": {
+    "prompt_tokens": 8708,
+    "completion_tokens": 2058,
+    "total_tokens": 10766,
+    "prompt_tokens_details": {
+      "cached_tokens": 1664
+    },
+    "prompt_cache_hit_tokens": 1664,
+    "prompt_cache_miss_tokens": 7044
+  },
+  "counts": {
+    "before": {
+      "words_approx": 1216,
+      "exact": 6,
+      "per1000": 4.9,
+      "variants": {
+        "youtube thumbnail tester": 0,
+        "youtube thumbnail preview tool": 5,
+        "test youtube thumbnail before upload": 0,
+        "youtube thumbnail checker": 0,
+        "preview youtube thumbnail": 1
+      }
+    },
+    "after": {
+      "words_approx": 1325,
+      "exact": 10,
+      "per1000": 7.5,
+      "variants": {
+        "youtube thumbnail tester": 1,
+        "youtube thumbnail preview tool": 7,
+        "test youtube thumbnail before upload": 0,
+        "youtube thumbnail checker": 0,
+        "preview youtube thumbnail": 1
+      }
+    }
+  },
+  "edits": [
+    {
+      "find": "\"Preview your thumbnail and title the way viewers will actually see them: in YouTube search, home feed, sidebar, mobile, and dark mode. Catch weak contrast, tiny text, awkward cropping, and title truncation before you publish.\"",
+      "replace": "\"This YouTube thumbnail tester shows your thumbnail and title the way viewers will actually see them: in YouTube search, home feed, sidebar, mobile, and dark mode. Use the YouTube thumbnail preview to catch weak contrast, tiny text, awkward cropping, and title truncation before you publish.\"",
+      "why": "2 keyword uses in subtitle, tester variant in first block",
+      "flags": []
+    },
+    {
+      "find": "\"Test the thumbnail and title across 5 real YouTube surfaces.\"",
+      "replace": "\"Test the thumbnail and title across 5 real YouTube surfaces in one preview.\"",
+      "why": "core phrase in above-fold bullet",
+      "flags": []
+    },
+    {
+      "find": "\"Catch title truncation, weak contrast, and tiny text at small size.\"",
+      "replace": "\"Catch title truncation, weak contrast, and tiny text at the smallest rendered size.\"",
+      "why": "small rendered size entity",
+      "flags": []
+    },
+    {
+      "find": "\"Toggle dark mode to check contrast for night-time viewers.\"",
+      "replace": "\"Toggle dark mode to check thumbnail contrast on a dark background.\"",
+      "why": "dark mode entity",
+      "flags": []
+    },
+    {
+      "find": "\"Larger thumbnail, title, and surrounding context. The most competitive surface for query-driven discovery.\"",
+      "replace": "\"Larger thumbnail, title, and surrounding context. The most competitive surface for query-driven discovery, and the easiest place to read small text.\"",
+      "why": "text readability entity",
+      "flags": []
+    },
+    {
+      "find": "\"Browse-style card where the thumbnail does most of the work. Viewers scan fast, so the image has to land instantly.\"",
+      "replace": "\"Browse-style card where the thumbnail does most of the work. Viewers scan fast, so the image has to land instantly, and UI overlays like the duration badge can cover a corner.\"",
+      "why": "UI overlays entity",
+      "flags": []
+    },
+    {
+      "find": "\"Small thumbnail and aggressively truncated title. If the key phrase sits past character 60-70, viewers will not see it.\"",
+      "replace": "\"The smallest rendered size on desktop, with an aggressively truncated title. If the key phrase sits past character 60-70, viewers will not see it.\"",
+      "why": "small rendered size entity",
+      "flags": []
+    },
+    {
+      "find": "\"The surface where most viewers first judge the video. The thumbnail dominates, the title shrinks.\"",
+      "replace": "\"The surface where most viewers first judge the video. The thumbnail dominates, the title shrinks, and the progress bar sits along the bottom edge.\"",
+      "why": "mobile feed and overlay entities",
+      "flags": []
+    },
+    {
+      "find": "\"Contrast check for different viewing environments. Dark backgrounds and dark text can blend into the YouTube UI at night.\"",
+      "replace": "\"Contrast check for different viewing environments. Thumbnail contrast changes on a dark background, and dark text can blend into the YouTube UI at night.\"",
+      "why": "dark mode entity",
+      "flags": []
+    },
+    {
+      "find": "\"Paste a YouTube URL, video ID, Shorts URL, or direct image URL.\"",
+      "replace": "\"Paste a YouTube URL, video ID, Shorts URL, or direct image URL into the YouTube thumbnail preview tool.\"",
+      "why": "keyword use in step 1",
+      "flags": []
+    },
+    {
+      "find": "\"Check desktop search, home feed, sidebar, and mobile previews.\"",
+      "replace": "\"Check the desktop search, home feed, sidebar, and mobile previews.\"",
+      "why": "keeps step list natural",
+      "flags": []
+    },
+    {
+      "find": "\"Rewrite the title or adjust the thumbnail until the promise is clear in every view.\"",
+      "replace": "\"Rewrite the title or adjust the thumbnail until the promise is clear in every view, then compare variants side by side before upload.\"",
+      "why": "compare versions entity",
+      "flags": []
+    },
+    {
+      "find": "\"Is this YouTube Thumbnail Preview Tool free?\"",
+      "replace": "\"Is this YouTube thumbnail preview tool free?\"",
+      "why": "keyword FAQ question",
+      "flags": []
+    },
+    {
+      "find": "\"Yes. The tool is free to use and does not require signup.\"",
+      "replace": "\"Yes. The YouTube thumbnail preview tool is free to use and does not require signup.\"",
+      "why": "keyword in FAQ answer",
+      "flags": []
+    },
+    {
+      "find": "\"Can I preview a thumbnail before the video is uploaded?\"",
+      "replace": "\"How do I test a YouTube thumbnail before upload?\"",
+      "why": "searcher phrasing",
+      "flags": []
+    },
+    {
+      "find": "\"Yes, if the thumbnail image is available at a public direct image URL. Paste the image URL and enter the title you plan to use.\"",
+      "replace": "\"Paste a direct image URL for the thumbnail and enter the title you plan to use. The image stays in your browser and is not uploaded, so you can test a YouTube thumbnail before upload.\"",
+      "why": "privacy entity and keyword",
+      "flags": []
+    },
+    {
+      "find": "\"Which preview matters most?\"",
+      "replace": "\"How small does a YouTube thumbnail get in the preview?\"",
+      "why": "small size FAQ question",
+      "flags": []
+    },
+    {
+      "find": "\"Mobile and sidebar are the harshest tests because space is limited. If the packaging works there, it usually works in larger desktop views too.\"",
+      "replace": "\"The sidebar is the smallest rendered size on desktop, and mobile is close. If the thumbnail and title still read there, they usually work in larger desktop views too.\"",
+      "why": "small rendered size entity",
+      "flags": []
+    },
+    {
+      "find": "\"Does dark mode matter?\"",
+      "replace": "\"Does the thumbnail preview show dark mode?\"",
+      "why": "keyword FAQ question",
+      "flags": []
+    },
+    {
+      "find": "\"Yes. Many viewers use YouTube in dark mode. Low-contrast thumbnails, black backgrounds, and dark text can lose clarity against dark UI surfaces.\"",
+      "replace": "\"Yes. Many viewers use YouTube in dark mode, and thumbnail contrast changes on a dark background. Black backgrounds and dark text can lose clarity against dark UI surfaces.\"",
+      "why": "dark mode entity",
+      "flags": []
+    },
+    {
+      "find": "\"Do you store my thumbnail or title?\"",
+      "replace": "\"Are my images uploaded or stored?\"",
+      "why": "searcher phrasing",
+      "flags": []
+    },
+    {
+      "find": "\"No. The preview runs in the browser. YouTube thumbnails are loaded from YouTube's public image URLs, and direct image URLs are loaded from the URL you provide.\"",
+      "replace": "\"No. The YouTube thumbnail preview runs in the browser and the image is not uploaded. YouTube thumbnails are loaded from YouTube's public image URLs, and direct image URLs are loaded from the URL you provide.\"",
+      "why": "privacy entity and keyword",
+      "flags": []
+    }
+  ],
+  "rejected": [
+    {
+      "find": "\"The YouTube Thumbnail Preview Tool lets you test the full\n            package before publishing: thumbnail, title, layout, scale,\n            contrast, and truncation.\"",
+      "replace": "\"The YouTube Thumbnail Preview Tool lets you test the full\n            package before publishing: thumbnail, title, layout, scale,\n            contrast, and truncation. Thumbnails drive impressions\n            click-through rate, so a small fix here can matter more than\n            another edit to the video itself.\"",
+      "why": "CTR entity",
+      "reason": "find not in file"
+    },
+    {
+      "find": "\"What this tool previews\"",
+      "replace": "\"What the YouTube thumbnail preview shows\"",
+      "why": "keyword heading",
+      "reason": "find not in file"
+    },
+    {
+      "find": "\"The tool simulates the places where your video packaging has\n            to compete:\"",
+      "replace": "\"The tool simulates the placements where viewers see the thumbnail\n            and title together:\"",
+      "why": "placements entity",
+      "reason": "find not in file"
+    },
+    {
+      "find": "\"What to check before publishing\"",
+      "replace": "\"What to check in the thumbnail preview\"",
+      "why": "keyword heading",
+      "reason": "find not in file"
+    },
+    {
+      "find": "\"Use the preview to answer five questions:\"",
+      "replace": "\"Use the YouTube thumbnail preview to answer five questions:\"",
+      "why": "keyword use in block intro",
+      "reason": "find not in file"
+    },
+    {
+      "find": "\"Thumbnail and title should work as one idea\"",
+      "replace": "\"Thumbnail and title should work as one package\"",
+      "why": "title plus thumbnail entity",
+      "reason": "find not in file"
+    },
+    {
+      "find": "\"How to use the preview\"",
+      "replace": "\"How to use the YouTube thumbnail preview tool\"",
+      "why": "keyword heading",
+      "reason": "find not in file"
+    },
+    {
+      "find": "\"Not an A/B test\"",
+      "replace": "\"Not a Test &amp; compare A/B test\"",
+      "why": "Test & compare entity",
+      "reason": "find not in file"
+    },
+    {
+      "find": "\"It does not measure real CTR, impressions, or retention.{\" \"}",
+      "replace": "\"It does not measure real CTR, impressions, or retention, and it is not YouTube Studio Test &amp; compare. Test &amp; compare lets creators test up to 3 titles and thumbnails, and the option with the highest watch time is shown to all viewers.{\" \"}",
+      "why": "Test & compare verified facts",
+      "reason": "find not in file"
+    },
+    {
+      "find": "\"Use it before upload, after designing in Canva, Figma, or\n            Photoshop, or when comparing title variants for the same\n            thumbnail.\"",
+      "replace": "\"Use it before upload, after designing in Canva, Figma, or\n            Photoshop, or when comparing title variants for the same\n            thumbnail. The image stays in your browser and is not uploaded,\n            so unreleased thumbnails are safe to check.\"",
+      "why": "privacy entity",
+      "reason": "find not in file"
+    },
+    {
+      "find": "\"Frequently asked\"",
+      "replace": "\"YouTube thumbnail preview FAQ\"",
+      "why": "keyword FAQ heading",
+      "reason": "find not in file"
+    },
+    {
+      "find": "\"Ready to test your packaging?\"",
+      "replace": "\"Ready to run the YouTube thumbnail preview?\"",
+      "why": "keyword CTA heading",
+      "reason": "find not in file"
+    },
+    {
+      "find": "\"Paste your thumbnail and title, then scan five real YouTube\n            layouts.\"",
+      "replace": "\"Paste your thumbnail and title, then scan five real YouTube\n            layouts in the preview.\"",
+      "why": "core phrase in CTA",
+      "reason": "find not in file"
+    }
+  ]
+}
